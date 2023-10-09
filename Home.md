@@ -1,7 +1,7 @@
 # Welcome to the WTools wiki!
 
-### This wiki contains the following materials:
+This wiki contains the following materials:
 
-* ### WTools tutorial
-* ### WTools updates
+* WTools tutorial
+* WTools updates
 
