@@ -1,6 +1,8 @@
 # Intro
 Here, we provide a step-by-step tutorial to execute the WTools pipeline.
+
 Sample data belong to the following publication:
+
 Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signals in 5-month-old infants. _PloS one, 8_(8), e72360. doi: 10.1371/journal.pone.0072360
 
 # Project settings
@@ -137,7 +139,135 @@ Let us have a closer look at our example output. The .mat file " 04_ADS-avWT" co
 * tim = time values for wavelet transformation
 * wavetyp = wavelet type
 
+## Step 2: Perform edges chopping and baseline correction
 
+**Aims**: Chop the edges to cut out distortions. Calculates the baseline at each frequency (average amplitude of the specified pre-stimulus time window) and subtracts it from the whole segment.
 
+**Walkthrough**: Click on "**Chopping & Baseline**".
 
+Select subjects and conditions to analyse.
 
+Enter the settings for chopping the left and right edges of each epoch to cut out distortions introduced by the wavelet transformation. Here, the segment that we retain for later analysis includes 200 ms before and 1200 ms after stimulus onset, resulting in 1400 ms long segments. Given that the original segment lasted [-500 1500] ms, WTools will chop 300 ms at each edge of the epoch.
+
+Specify the pre-stimulus time window to perform baseline correction (here, 200 ms pre-stimulus window). Leave "No Baseline Correction" unticked to perform the correction.
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/6562608e-bf04-48a6-8bcc-35db9213732f)
+
+Outputs will be saved into the subject-specific folders (here: "04", "11", "27").
+
+## Step 3: Compute difference between conditions
+
+**Aims**: Calculate the difference between two conditions. Optional.
+
+**Walkthrough**: Click on "**Difference**".
+
+Select subjects to analyse.
+
+Compute the differences of interest. Differences to be computed are added to the list on the right. If you added a difference by mistake, you can select and delete it using the "Delete difference" button. Here, calculate the differences GD-GA and IDS-ADS:
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/a05ecafa-d042-4a9b-a5c1-dbbf28d482f4)
+
+Outputs will be saved into the subject-specific folders (here: "04", "11", "27").
+
+## Step 4: Compute grand average
+
+**Aims**: Perform grand average of all measures available (individual conditions, differences between conditions) across subjects. Possible only with two or more subjects.
+
+**Walkthrough**: Click on "**Grand Average**".
+
+To make sure to perform the grand average using all the subjects, WTools first asks if new subjects have been imported and should be included in the computation. If you click "Ok", WTools will run the "Subjects Manager" routine (see section "Project setting / Step 5: Add new data to existing project"). If all available subjects have already been added and you are ready to perform the grand average, click "Cancel":
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/75027958-e7e5-468e-a28f-3e6166604eb6)
+
+Enter the settings for the grand average. Tick "Use all transformed subjects?" to include all the available subjects (otherwise WTools will ask to select which subjects must be included).
+
+Tick "Compute SS matrix for SE plotting" if you later want to use standard error (SE) plotting functions (i.e. "X Average SE" and "Channels Average SE"). For each condition, WTools will store a file (with extension .ss) that contains the individual average for each participant, instead of the average of all participants (i.e. the grand average). Individual data are then used to plot the SE bars for a given condition in a time-frequency window. Plotting two conditions on the same graph and looking at the difference between their SE bars helps to highlight likely significant effects. For example, if the SE bars of the two conditions do not overlap between 300 and 500 ms in the frequency range 8-12 Hz on frontal channels, it suggests that there might be a statistically significant difference there.
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/deac7c52-62fb-470c-b853-ff4a0739dab8)
+
+Select the conditions (and, if computed, the condition differences) for which WTools will calculate the grand average. You can select a subset or all (here, we click on "Select all"):
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/eac429aa-19f0-4279-ab9e-21d9d79db4fc)
+
+Outputs will be saved into the "grand" folder.
+
+# Plotting functions
+
+## X Average
+
+**Aims**: Plot time-frequency graphs for all desired channels in a topographical arrangement.
+
+**Walkthrough**: Select the condition to plot. You can select individual data from the corresponding subject-specific folder or average group data from the "grand" folder.
+
+Enter the time and frequency ranges of interest, set the plot scale, tick the box "Draw contours" if you want the plot to show contours, tick the box "Plot all channels" if you want to plot the time-frequency graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select): 
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/14715e48-1e9c-4195-a85d-310095e40d01)
+
+## Channel Average
+
+**Aims**: Plot one time-frequency graph which is the average of the desired subset of channels.
+
+**Walkthrough**: Select the condition to plot. You can select individual data from the corresponding subject-specific folder or average group data from the "grand" folder.
+
+Enter the time and frequency ranges of interest, set the plot scale, and tick the box "Draw contours" if you want the plot to show contours:
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/8d5592f1-a49b-4a39-b4e8-64bb3254b914)
+
+Select the channels to average for the time-frequency graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2 respectively:
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/e3f7201e-fabf-4312-8356-bbe5fa038393)
+
+## Scalp Maps
+
+**Aims**: Plot one scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. Also plot a series of scalp maps, either for time or frequency series.
+
+**Walkthrough**: Select the condition to plot. You can select individual data from the corresponding subject-specific folder or average group data from the "grand" folder. 
+
+Here, we request the scalp map for time point [300] at frequency [25]: 
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/e59eeff0-6d4a-4975-b788-d2912c8dc1a2)
+
+Here, we request the scalp map for the average of time points in range [280 360] at frequency [25]:
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/1d2a6723-a249-4851-af6b-07ea91abff29)
+
+Here, we request the scalp map for the average of frequencies in range [15 30] at time point [300]:
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/bdbe288c-3993-4ba8-862c-7cd3848be73c)
+
+Here, we request a series of scalp maps for the time series [280:10:360] at a certain frequency [25]:
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/1090ced6-ef55-4eaf-809e-79e87ae79dbf)
+
+Here, we request a series of scalp maps for the frequency series [10:5:50] at a certain time point [300]:
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/74cc7867-a9b3-46bc-9260-c4f82eb97b5c)
+
+## 3D Scalp Maps
+
+**Aims**: Plot one 3D scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. No possibility of scalp map series.
+
+**Walkthrough**: Select the condition to plot. You can select individual data from the corresponding subject-specific folder or average group data from the "grand" folder.
+
+The GUI follow the same logic as 2D scalp maps (previous section).
+
+Note: you can plot 3D scalp maps only if you have selected a spline configuration file during the import process (see section "Project setting / Step 4: Import data"). 
+
+# Stats function
+
+## Average Retrieve
+
+**Aims**: Extract numeric values for each desired subject, condition and channel, computing the average value both in a time window and in a frequency range (via a double average). Numbers are stored in a text-tabulated file (.tab) that can be treated by third-party statistical packages.
+
+**Walkthrough**: To make sure to extract numeric values using all the subjects, WTools first asks if new subjects have been imported and should be included in the computation.
+
+If you click "Ok", WTools will run the "Subjects Manager" routine (see section "Project setting / Step 5: Add new data to existing project").
+If all available subjects have already been added and you are ready to extract the values, click "Cancel":
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/52abedf5-4243-4341-806e-7b84a08eb0f8)
+
+Enter the settings to extract numeric values for the desired subjects, conditions and channels (select them using the buttons at the top of the GUI). Here, we extract values for the time window [280 360] and frequency range [15 30]:
+
+![image](https://github.com/cogdevtools/WTools/assets/139566403/bfd44abe-6517-4573-8567-e46c84d39d64)
+
+A text-tabulated file with extracted values will be saved into the "stat" folder. Rows correspond to subjects, and columns correspond to conditions and channels (see headers).
