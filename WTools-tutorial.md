@@ -1,3 +1,10 @@
+
+***
+_Note: this document is outdated and only partially applies to WTools v2.0._
+
+_---->> Work in progress <<----_
+***
+
 # Intro
 Here, we provide a step-by-step tutorial to execute the WTools pipeline.
 
