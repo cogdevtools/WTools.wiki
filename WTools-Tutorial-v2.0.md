@@ -15,20 +15,20 @@ In general, WTools calls existing EEGLAB plugins to import data. Each plugin tak
 
 Be sure to name the files to be imported into WTools following the format: "0 <number> <space> <anything else>" (e.g. "01 subject", "02 subject", "03 subject", etc…). We provide sample data that already follow this format.
 
-Be sure to know which channel location file applies to your data. This will be requested during data import. You find some of the most common channel location files in the WTools folder "./WTools/chans_splines" (but please double-check that the order of the channel locations matches the one of your data, otherwise all your topographies will be flawed!). Additionally, during data import you can select a spline configuration file for 3D topography plots. You find some commonly used spline configuration files in the same folder (again, please check the channel order). Users can create custom spline configuration files and add them to this folder for their usage.    
+Be sure to know which channel location file applies to your data. This will be requested during data import. You find some of the most common channel location files in the WTools folder "./WTools/chans_splines" (but please double-check that the order of the channel locations matches the one of your data, otherwise all your topographies will be flawed!). Additionally, during data import you will select a spline configuration file for 3D topography plots. You find some commonly used spline configuration files in the same folder (again, please check the channel order). Users can create custom spline configuration files and add them to this folder for their usage.    
 
 ## Step 2: Prepare workspace and open GUI
 
+Download and add the WTools folder to the EEGLAB plugin folder.
+
 Clean the existing variables in the MATLAB workspace:
 `clear; clc;`
-
-Download and add the WTools folder to the EEGLAB plugin folder.
 
 Add EEGLAB to the MATLAB path and open the EEGLAB GUI:
 `addpath('<your path to the eeglab main folder>');`
 `eeglab;`
 
-Then, you can run WTools either via the command `wtools` or via the EEGLAB GUI:
+Then, you can run WTools either by typing the command `wtools` or via the EEGLAB GUI:
 
 <img width="588" alt="Screenshot 2024-06-06 at 15 10 55" src="https://github.com/cogdevtools/WTools/assets/139566403/7ee75ab0-aae2-4490-9084-90950771b4fb">
 
@@ -67,7 +67,7 @@ If you click "Ok", it will automatically launch the Import routine by asking to 
 
 Either directly follow from the previous step, or manually click on "**Import -> EEGLab**".
 
-Select files from your File Explorer. Confirm that you are importing file in EGI format:
+Select files from your File Explorer. Confirm that you are importing files in EGI format:
 
 <img width="345" alt="Screenshot 2024-06-06 at 15 54 23" src="https://github.com/cogdevtools/WTools/assets/139566403/cf342f03-5c3b-4501-a9e9-f471efb127d8">
 
@@ -103,9 +103,9 @@ Select which trials to analyze. Here, we select all trials so we leave the follo
 
 <img width="417" alt="Screenshot 2024-06-06 at 16 43 02" src="https://github.com/cogdevtools/WTools/assets/139566403/a1164ba5-bc45-4438-8f07-f7a93c8c73c3">
 
-Data will be automatically imported into subject-specific folders (here: "04", "11", "27"). You can follow the progress in the MATLAB Command Window.
+Data will be automatically imported into subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder. You can follow the progress in the MATLAB Command Window.
 
-Note: at the end of the WTools import process, we suggest opening the data in EEGLAB (use .set files in the subject-specific folders) to double-check that parameters, channel locations and display of raw data are as expected.
+Note: at the end of the WTools import process, we suggest opening the data in EEGLAB (use .set files in the subject-specific subfolders) to double-check that parameters, channel locations and display of raw data are as expected.
 
 ## Step 5: Add new data to an existing project
 
@@ -113,7 +113,7 @@ Note: at the end of the WTools import process, we suggest opening the data in EE
 
 **Walkthrough**: Click on "**Subjects Manager**".
 
-Important: This step works only after a project has already been created and initial data have already been imported and analysed (i.e. you have performed wavelet transformation on one subject at least). After new subjects have been imported into WTools using the "Import EEG" routine, you can add them to the project. This way, you can later perform group-level analyses and plots using all the subjects included in the project. The corresponding configuration files in the cfg_pop folder will be automatically updated (see settings below).
+Important: This step works only after a project has already been created and initial data have already been imported and analysed (i.e. you have performed wavelet transformation on one subject at least). After new subjects have been imported into WTools using the import routine, you can add them to the project. This way, you can later perform group-level analyses and plots using all the subjects included in the project. The corresponding configuration files in the "Config" folder will be automatically updated (see settings below).
 
 ![image](https://github.com/cogdevtools/WTools/assets/139566403/2769c79c-b0b9-49e7-a5b9-ce050b8b8e2c)
  
