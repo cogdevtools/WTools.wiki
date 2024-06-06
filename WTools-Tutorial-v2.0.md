@@ -15,7 +15,7 @@ In general, WTools calls existing EEGLAB plugins to import data. Each plugin tak
 
 Be sure to name the files to be imported into WTools following the format: "0 <number> <space> <anything else>" (e.g. "01 subject", "02 subject", "03 subject", etc…). We provide sample data that already follow this format.
 
-Be sure to know which channel location file applies to your data. This will be requested during data import. You find some of the most common channel location files in the WTools folder "./WTools/chans_splines" (but please double-check that the order of the channel locations matches the one of your data, otherwise all your topographies will be flawed!). Additionally, during data import you will select a spline configuration file for 3D topography plots. You find some commonly used spline configuration files in the same folder (again, please check the channel order). Users can create custom spline configuration files and add them to this folder for their usage.    
+Be sure to know which channel location file applies to your data. This will be requested during data import. You find some of the most common channel location files in the WTools folder "./WTools/WTResources/WTDevices" (but please double-check that the order of the channel locations matches the one of your data, otherwise all your topographies will be flawed!). Additionally, during data import you will select a spline configuration file for 3D topography plots. You find some commonly used spline configuration files in the same folder (again, please check the channel order). Users can create custom spline configuration files and add them to this folder for their usage.    
 
 ## Step 2: Prepare workspace and open GUI
 
@@ -40,10 +40,10 @@ As a result, the WTools GUI will pop up:
 
 Note: Before this step, please be sure that the data to be imported are stored in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine (rely on EEGLAB guidelines). See section "Project setting / Step 1: Prepare data" for more information.
 
-Outside the WTools folder, create a main folder where you want to save the project (e.g. "WTools_tutorial").
+Outside the WTools folder, create a parent folder where you want to save the project folder (e.g. "WTools_tutorial").
 
 In the WTools GUI, click on "**New**". Name the new project (e.g. "TF_analysis").
-Save the project folder (i.e. "TF_analysis") in the main folder that you previously created (i.e. "WTools_tutorial").
+Save the project folder (i.e. "TF_analysis") in the parent folder that you previously created (i.e. "WTools_tutorial").
 
 A confirmation window will pop up (please click "Ok"):
 
@@ -54,7 +54,7 @@ The project folder (i.e. "TF_analysis") now contains three subfolders:
 * "Import": subfolder where WTools imports the data to analyze. In this tutorial, you will import the sample data (i.e. "04 export.mat", "11  export.mat", "27 export.mat");
 * "Analysis": subfolders where WTools saves the imported data and stores all analysis outputs.
 
-WTools will ask if you need to import the data to analyze:
+WTools will ask if you need to import data:
 
 <img width="320" alt="Screenshot 2024-06-06 at 15 39 43" src="https://github.com/cogdevtools/WTools/assets/139566403/efca236e-eb9e-482c-9d3d-cc5134d6c229">
 
@@ -75,7 +75,7 @@ Confirm which subjects you want to import (here, we click on "Select all"):
 
 <img width="207" alt="Screenshot 2024-06-06 at 17 44 05" src="https://github.com/cogdevtools/WTools/assets/139566403/f36a4b60-4358-4ee0-935a-64320c9111e8">
 
-Note: you can always import more datasets later (see "Subjects Manager").
+Note: you can always import additional subjects later (see "Subjects Manager").
 
 Select conditions. You can select a subset or all (here, we click on "Select all").
 
@@ -113,7 +113,7 @@ Note: at the end of the WTools import process, we suggest opening the data in EE
 
 **Walkthrough**: Click on "**Subjects Manager**".
 
-Important: This step works only after a project has already been created and data from at least one subject have already been imported (using the import routine) and analyzed (using the wavelet transformation routine). After new subjects have been imported and analyzed, you can rebuild the single-subject list (Subjects Analysis) and the group-level list (Subjects Grand Analysis) for later analyses and plots. The corresponding configuration files in the "Config" folder will be automatically updated.
+Important: This step works only after a project has already been created and data from at least one subject have already been imported (using the import routine) and analyzed (using the wavelet transformation routine). After new subjects have been imported and analyzed, you can rebuild the single-subject list (Subjects Analysis) and the group-level list (Subjects Grand Analysis) for subsequent analyses and plots. The corresponding configuration files in the "Config" folder will be automatically updated.
 
 <img width="236" alt="Screenshot 2024-06-06 at 18 46 58" src="https://github.com/cogdevtools/WTools/assets/139566403/efb5fc7c-0525-4c50-a242-8fccd2a11979">
  
@@ -136,9 +136,9 @@ Enter the settings for the wavelet transformation. Here, process the entire temp
 
 The option "Log-10-Transform" applies a (base 10) logarithmic transformation to the data matrix after the wavelet transformation of all epochs and their average. When log-10 data are plotted they are converted back to non-log scale, straight in percent change relative to baseline. Linear (standard) total-induced oscillations data and log-10 transformed total-induced oscillations data cannot co-exist in the same WTools project. 
 
-The option "Compute Evoked-Oscillations" computes evoked oscillations instead of total-induced oscillations. Total-induced oscillations are computed by wavelet transformation of each epoch and then averaging all of them together: in this way, the oscillatory activity non-phase-locked to the onset of the stimulus is preserved. Total-induced oscillations are richer measures compared to evoked oscillations. Evoked oscillations are computed by averaging all the epochs together and then running the wavelet transformation on the average (i.e. it is the wavelet transformation of the ERP): in this way, the oscillatory activity non-phase-locked to the stimulus onset is averaged out and lost before the wavelet transformation. Evoked oscillations are less rich measures compared to total-induced oscillations, and are a bit more sensitive to low-level features of the stimulus. Total-induced oscillations data and evoked oscillations data can co-exist in the same WTools project.
+The option "Compute Evoked-Oscillations" computes evoked oscillations instead of total-induced oscillations. Total-induced oscillations are computed by wavelet transformation of each epoch and then averaging all of them together: in this way, the oscillatory activity non-phase-locked to the onset of the stimulus is preserved. Total-induced oscillations are richer measures compared to evoked oscillations. Evoked oscillations are computed by averaging all the epochs together and then running the wavelet transformation on the average (i.e. it is the wavelet transformation of the ERP): in this way, the oscillatory activity non-phase-locked to the stimulus onset is averaged out and lost before the wavelet transformation. Evoked oscillations are less rich measures compared to total-induced oscillations, and are a bit more sensitive to low-level features of the stimulus. Total-induced oscillations data and evoked oscillations data cannot co-exist in the same WTools project.
 
-Crucially, normalize the wavelets such that their amplitude remains constant throughout the frequency range (tick "Normalize wavelet").  Finally, enter the wavelet cycle (here 7).
+Normalize the wavelets such that their amplitude remains constant throughout the frequency range (tick "Normalize wavelet").  Finally, enter the wavelet cycle (here 7).
 
 <img width="997" alt="Screenshot 2024-06-06 at 19 13 54" src="https://github.com/cogdevtools/WTools/assets/139566403/c8ab8fb8-29b9-440f-8d71-88b7ca63ea0a">
 
