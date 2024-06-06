@@ -129,15 +129,10 @@ The list of available subjects will get longer as you import and analyze more su
 
 **Walkthrough**: Click on "Wavelet Transform".
 
-Select subjects to analyse. You can select a subset or all (here, click on "Select all"):
+Select subjects to analyse. You can select a subset or all (here, click on "Select all").
+Select conditions to analyse. You can select a subset or all (here, click on "Select all").
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/31498f84-f456-4412-bb9c-5ecfedeba34e)
-
-Select conditions to analyse. You can select a subset or all (here, click on "Select all"):
-
-![image](https://github.com/cogdevtools/WTools/assets/139566403/ecfb932e-87b4-43b1-9a86-93f1929f2aba)
-
-Enter the settings for the wavelet transformation. Here, process the entire temporal window that is available (from -500 ms to 1498 ms, in steps of 1ms) in the frequency range between 10 Hz and 90 Hz (in steps of 1 Hz) of all available channels and epochs.
+Enter the settings for the wavelet transformation. Here, process the entire temporal window that is available (from -500 ms to 1498 ms, in steps of 1 ms) in the frequency range between 10 Hz and 90 Hz (in steps of 1 Hz) of all available channels and epochs.
 
 The option "Log-10-Transform" applies a (base 10) logarithmic transformation to the data matrix after the wavelet transformation of all epochs and their average. When log-10 data are plotted they are converted back to non-log scale, straight in percent change relative to baseline. Linear (standard) total-induced oscillations data and log-10 transformed total-induced oscillations data cannot co-exist in the same WTools project. 
 
@@ -145,22 +140,22 @@ The option "Compute Evoked-Oscillations" computes evoked oscillations instead of
 
 Crucially, normalize the wavelets such that their amplitude remains constant throughout the frequency range (tick "Normalize wavelet").  Finally, enter the wavelet cycle (here 7).
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/7f77eeab-d568-4974-bace-a0291d7c8052)
+<img width="997" alt="Screenshot 2024-06-06 at 19 13 54" src="https://github.com/cogdevtools/WTools/assets/139566403/c8ab8fb8-29b9-440f-8d71-88b7ca63ea0a">
 
-You can follow the progress of the wavelet transformation in the MATLAB Command Window. Outputs will be saved into condition-specific subfolders (here: "GD", "GA", "IDS","ADS") of the "Wavelets" folder.
+You can follow the progress of the wavelet transformation in the MATLAB Command Window. For each subject, outputs will be saved into condition-specific subfolders (here: "GD", "GA", "IDS","ADS") of the "WaveletTransform" subfolder.
 
-Let us have a closer look at our example output. The .mat file " 04_ADS-avWT" contains the following variables:
+Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" contains the following variables:
 * Fa = frequency values for wavelet transformation
 * Fs = sampling frequency
 * chanlocs = imported channel locations
 * WT = wavelet transformation matrix with dimensions: channels × frequency × time
-* nepoch = number of epochs for this specific condition and subject
+* nEpochs = number of epochs for this specific condition and subject
 * tim = time values for wavelet transformation
-* wavetyp = wavelet type
+* waveType = wavelet type
 
 ## Step 2: Perform edges chopping and baseline correction
 
-**Aims**: Chop the edges to cut out distortions. Calculates the baseline at each frequency (average amplitude of the specified pre-stimulus time window) and subtracts it from the whole segment.
+**Aims**: Chop the edges to cut out distortions. Calculate the baseline at each frequency (average amplitude of the specified pre-stimulus time window) and subtract it from the whole segment.
 
 **Walkthrough**: Click on "**Chopping & Baseline**".
 
