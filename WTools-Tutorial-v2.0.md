@@ -22,68 +22,86 @@ Be sure to know which channel location file applies to your data. This will be r
 Clean the existing variables in the MATLAB workspace:
 `clear; clc;`
 
+Download and add the WTools folder to the EEGLAB plugin folder.
+
 Add EEGLAB to the MATLAB path and open the EEGLAB GUI:
 `addpath('<your path to the eeglab main folder>');`
 `eeglab;`
 
-Add WTools (specifically the "sh" subfolder) to the MATLAB path and open the WTools GUI:
-`addpath('<your path to the wtools main folder>/sh');`
-`wtools;`
+Then, you can run WTools either via the command `wtools` or via the EEGLAB GUI:
 
-As a result, the Wtools GUI will pop up:
+<img width="588" alt="Screenshot 2024-06-06 at 15 10 55" src="https://github.com/cogdevtools/WTools/assets/139566403/7ee75ab0-aae2-4490-9084-90950771b4fb">
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/0d749cf3-da08-40cc-8066-b02d4f4ff812)
+As a result, the WTools GUI will pop up:
+
+<img width="421" alt="Screenshot 2024-06-06 at 15 18 46" src="https://github.com/cogdevtools/WTools/assets/139566403/90c19576-ad12-4ba6-b863-753ca0e25437">
 
 ## Step 3: Set the project
 
+Note: Before this step, please be sure that the data to be imported are stored in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine (rely on EEGLAB guidelines). See section "Project setting / Step 1: Prepare data" for more information.
+
 Outside the WTools folder, create a main folder where you want to save the project (e.g. "WTools_tutorial").
 
-In the WTools GUI, click on "**New Project**". Name the new project (e.g. "TF_analysis"):
-![image](https://github.com/cogdevtools/WTools/assets/139566403/37187f70-4cb2-46e9-b91e-c50854b5cdfd)
+In the WTools GUI, click on "**New**". Name the new project (e.g. "TF_analysis").
+Save the project folder (i.e. "TF_analysis") in the main folder that you previously created (i.e. "WTools_tutorial").
 
-Save the project folder (i.e. "TF_analysis") in the main folder that you previously created (i.e. "WTools_tutorial"):
-![image](https://github.com/cogdevtools/WTools/assets/139566403/9475e365-1da4-4510-a803-f0d2644f36cf)
+A confirmation window will pop up (please click "Ok"):
 
-As a result, this reminder will pop up (please click "Ok"):
-![image](https://github.com/cogdevtools/WTools/assets/139566403/276be96d-32f5-4ed8-9fae-ee583139729e)
+<img width="717" alt="Screenshot 2024-06-06 at 15 25 48" src="https://github.com/cogdevtools/WTools/assets/139566403/76799ddd-c846-464b-bb78-d14d74de772d">
 
-The project folder (i.e. "TF_analysis") now contains two subfolders:
-* "pop_cfg": configuration subfolder where WTools automatically saves and updates all project settings
-* "Export": subfolder where you must manually copy the data to analyze (as per the reminder above). In this tutorial, please copy the sample data (i.e. "04 export.mat", "11  export.mat", "27 export.mat").
+The project folder (i.e. "TF_analysis") now contains three subfolders:
+* "Config": configuration subfolder where WTools saves and updates all project settings;
+* "Import": subfolder where WTools imports the data to analyze. In this tutorial, you will import the sample data (i.e. "04 export.mat", "11  export.mat", "27 export.mat");
+* "Analysis": subfolders where WTools saves the imported data and stores all analysis outputs.
+
+WTools will ask if you need to import the data to analyze:
+
+<img width="320" alt="Screenshot 2024-06-06 at 15 39 43" src="https://github.com/cogdevtools/WTools/assets/139566403/efca236e-eb9e-482c-9d3d-cc5134d6c229">
+
+If you click "Cancel", it will stop and go into IDLE mode.
+If you click "Ok", it will automatically launch the Import routine by asking to select the correct format (here, EGI):
+
+<img width="248" alt="Screenshot 2024-06-06 at 15 40 09" src="https://github.com/cogdevtools/WTools/assets/139566403/cccd1eef-81fd-4482-9487-739a8cfabd70">
 
 ## Step 4: Import data
 
-Click on "**Import EEG**", select the correct format (here, EGI):
+Either directly follow from the previous step, or manually click on "**Import -> EEGLab**".
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/df5ac337-324c-4bce-b20e-1d7afe2cfda7)
+Select files from your File Explorer. Confirm that you are importing file in EGI format:
 
-Note: Before this step, please be sure that the data to be imported are stored in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine (rely on EEGLAB guidelines). See section "Project setting / Step 1: Prepare data" for more information.
+<img width="345" alt="Screenshot 2024-06-06 at 15 54 23" src="https://github.com/cogdevtools/WTools/assets/139566403/cf342f03-5c3b-4501-a9e9-f471efb127d8">
 
-Select conditions. You can select a subset or all (here, we click on "Select all"):
+Confirm which subjects you want to import (here, we click on "Select all"):
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/f908664a-4e29-41c1-8d76-0ae6708f95e2)
+<img width="207" alt="Screenshot 2024-06-06 at 17 44 05" src="https://github.com/cogdevtools/WTools/assets/139566403/f36a4b60-4358-4ee0-935a-64320c9111e8">
 
-Assign topoplot configuration (here, GSN-HydroCel-129.sfp) and decide if you want to additionally select a spline configuration for 3D scalp maps (here we do, and we select Infant-GSN-HydroCel-129.spl). 
+Note: you can always add more datasets later (see "Subjects Manager").
 
-Decide whether to perform re-referencing (here we do, so click "Ok"):
+Select conditions. You can select a subset or all (here, we click on "Select all").
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/4939846c-dfd8-4fa4-874d-5a49fe45dbf4)
-
-Decide how to re-reference (here we re-reference to average, so click "Ok"):
-
-![image](https://github.com/cogdevtools/WTools/assets/139566403/e75e6458-43cc-4d7e-b717-d359029267cf)
+Assign topoplot configuration (here, GSN-HydroCel-129.sfp) and spline configuration for 3D scalp maps (here, Infant-GSN-HydroCel-129.spl).
 
 Decide if you need to cut some channels (here we do, so click "Ok"):
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/0e5adc6c-0a7b-41b8-b106-73aad15129fd)
+<img width="266" alt="Screenshot 2024-06-06 at 16 29 04" src="https://github.com/cogdevtools/WTools/assets/139566403/e078939e-ea6b-488e-a1a5-805845116223">
 
-Specifically, we need to cut channels 125, 126, 127, 128:
+In this tutorial, we need to cut these channels: 125, 126, 127, 128. Please select those from the list.
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/442f44d7-7c65-4d28-be19-2b8a784919fb)
+Decide whether to perform re-referencing (here we do, so click "Ok"):
+
+<img width="223" alt="Screenshot 2024-06-06 at 16 32 57" src="https://github.com/cogdevtools/WTools/assets/139566403/5f209bde-5ada-4937-b7fa-0bf8f9f568f1">
+
+Decide how to re-reference (here we re-reference to the average):
+
+<img width="271" alt="Screenshot 2024-06-06 at 16 34 06" src="https://github.com/cogdevtools/WTools/assets/139566403/d912ff8d-a990-4ddd-887b-8ab95907c266">
 
 Enter trigger latency (here, 500 ms):
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/709ed2e0-3e4a-4c25-bbe5-e090b172a595)
+<img width="373" alt="Screenshot 2024-06-06 at 16 41 52" src="https://github.com/cogdevtools/WTools/assets/139566403/56c2fae0-0b9b-4de8-94cf-49dbccbf7e7c">
+
+Select which trials to analyze. Here, we select all trials so we leave the following as it is (note: this functionality may be dismissed in future releases of WTools):
+
+<img width="417" alt="Screenshot 2024-06-06 at 16 43 02" src="https://github.com/cogdevtools/WTools/assets/139566403/a1164ba5-bc45-4438-8f07-f7a93c8c73c3">
 
 Data will be automatically imported into subject-specific folders (here: "04", "11", "27"). You can follow the progress in the MATLAB Command Window.
 
