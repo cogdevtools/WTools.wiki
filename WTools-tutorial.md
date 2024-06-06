@@ -38,7 +38,6 @@ Add WTools (specifically the "sh" subfolder) to the MATLAB path and open the WTo
 `wtools;`
 
 As a result, the Wtools GUI will pop up:
-<img width="303" alt="Screenshot 2024-06-06 at 14 23 47" src="https://github.com/cogdevtools/WTools/assets/139566403/f5b6af55-2331-4c3f-a3f6-f053e6c62a95">
 
 ![image](https://github.com/cogdevtools/WTools/assets/139566403/0d749cf3-da08-40cc-8066-b02d4f4ff812)
 
