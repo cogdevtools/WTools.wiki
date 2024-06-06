@@ -2,6 +2,6 @@
 
 This wiki contains the following materials:
 
-* [WTools tutorial](https://github.com/cogdevtools/WTools/wiki/WTools-tutorial)
-* WTools updates (coming soon)
+* [WTools Tutorial](https://github.com/cogdevtools/WTools/wiki/WTools-tutorial)
+* WTools Updates (coming soon)
 
