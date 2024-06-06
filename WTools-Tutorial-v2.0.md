@@ -75,7 +75,7 @@ Confirm which subjects you want to import (here, we click on "Select all"):
 
 <img width="207" alt="Screenshot 2024-06-06 at 17 44 05" src="https://github.com/cogdevtools/WTools/assets/139566403/f36a4b60-4358-4ee0-935a-64320c9111e8">
 
-Note: you can always add more datasets later (see "Subjects Manager").
+Note: you can always import more datasets later (see "Subjects Manager").
 
 Select conditions. You can select a subset or all (here, we click on "Select all").
 
@@ -113,13 +113,13 @@ Note: at the end of the WTools import process, we suggest opening the data in EE
 
 **Walkthrough**: Click on "**Subjects Manager**".
 
-Important: This step works only after a project has already been created and initial data have already been imported and analysed (i.e. you have performed wavelet transformation on one subject at least). After new subjects have been imported into WTools using the import routine, you can add them to the project. This way, you can later perform group-level analyses and plots using all the subjects included in the project. The corresponding configuration files in the "Config" folder will be automatically updated (see settings below).
+Important: This step works only after a project has already been created and data from at least one subject have already been imported (using the import routine) and analyzed (using the wavelet transformation routine). After new subjects have been imported and analyzed, you can rebuild the single-subject list (Subjects Analysis) and the group-level list (Subjects Grand Analysis) for later analyses and plots. The corresponding configuration files in the "Config" folder will be automatically updated.
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/2769c79c-b0b9-49e7-a5b9-ce050b8b8e2c)
+<img width="236" alt="Screenshot 2024-06-06 at 18 46 58" src="https://github.com/cogdevtools/WTools/assets/139566403/efb5fc7c-0525-4c50-a242-8fccd2a11979">
  
-Select all the subjects that you want to include in the project for later group-level analyses and plots. The list of available subjects will get longer as you import more subjects into WTools using "Import EEG". For example, you see the following window after having imported only the first two sample subjects. If you then import the third subject separately, it would also show up here, and you could combine all three subjects.
+The list of available subjects will get longer as you import and analyze more subjects. For example, you see the following window after having imported and analyzed only the first two sample subjects. If you then processed the third sample subject separately, it would also show up here, and you could combine all three subjects.
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/99027ffe-af99-45db-8cfe-06b7824a4a61)
+<img width="205" alt="Screenshot 2024-06-06 at 19 03 15" src="https://github.com/cogdevtools/WTools/assets/139566403/f625ccfe-fa28-446f-ab41-250195196f7a">
 
 # Signal processing functions
 
