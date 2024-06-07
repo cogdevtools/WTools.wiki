@@ -232,6 +232,10 @@ Select the channels to average for the time-frequency graph. Here, we ask for th
 
 <img width="690" alt="Screenshot 2024-06-07 at 19 33 33" src="https://github.com/cogdevtools/WTools/assets/139566403/60c626d7-2cb0-44c1-b559-906a13047967">
 
+## Average + StdErr
+
+## Chans Avg + StdErr
+
 ## 2D Scalp Maps
 
 **Aims**: Plot one scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. Also plot a series of scalp maps, either for time or frequency series.
