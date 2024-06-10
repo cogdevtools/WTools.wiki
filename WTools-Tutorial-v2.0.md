@@ -264,31 +264,31 @@ Plotting two conditions on the same graph and looking at the difference between 
 
 **Walkthrough**: Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
 
-Here, we request the scalp map for time point [300] at frequency [25]: 
+Here, we request the scalp map for time point [300] at frequency [35]: 
 
+<img width="635" alt="Screenshot 2024-06-10 at 17 47 23" src="https://github.com/cogdevtools/WTools/assets/139566403/eff237a9-fcac-4680-bd7b-74dcee8a5550">
 
+Here, we request the scalp map for the average of time points in range [250 350] at frequency [35]:
 
-Here, we request the scalp map for the average of time points in range [280 360] at frequency [25]:
+<img width="635" alt="Screenshot 2024-06-10 at 18 21 08" src="https://github.com/cogdevtools/WTools/assets/139566403/80b1794b-7396-4814-8e72-db0d48dc6862">
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/1d2a6723-a249-4851-af6b-07ea91abff29)
+Here, we request the scalp map for the average of frequencies in range [30 40] at time point [300]:
 
-Here, we request the scalp map for the average of frequencies in range [15 30] at time point [300]:
+<img width="631" alt="Screenshot 2024-06-10 at 18 22 13" src="https://github.com/cogdevtools/WTools/assets/139566403/72b9f5b7-e684-4a80-be48-27e10f063f37">
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/bdbe288c-3993-4ba8-862c-7cd3848be73c)
+Here, we request a series of scalp maps for the time series [200:10:250] at a certain frequency [35]:
 
-Here, we request a series of scalp maps for the time series [280:10:360] at a certain frequency [25]:
+<img width="635" alt="Screenshot 2024-06-10 at 18 23 49" src="https://github.com/cogdevtools/WTools/assets/139566403/d6de1403-0170-4f4d-9c7a-44fa4133877d">
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/1090ced6-ef55-4eaf-809e-79e87ae79dbf)
+Here, we request a series of scalp maps for the frequency series [25:5:50] at a certain time point [300]:
 
-Here, we request a series of scalp maps for the frequency series [10:5:50] at a certain time point [300]:
-
-![image](https://github.com/cogdevtools/WTools/assets/139566403/74cc7867-a9b3-46bc-9260-c4f82eb97b5c)
+<img width="635" alt="Screenshot 2024-06-10 at 18 25 58" src="https://github.com/cogdevtools/WTools/assets/139566403/fe35122a-9c86-4040-bd80-d2446ceb836d">
 
 ## 3D Scalp Maps
 
 **Aims**: Plot one 3D scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. No possibility of scalp map series due to computational load.
 
-**Walkthrough**: Select individual data from the corresponding subject-specific folder or average group data from the "GrandAvg" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
+**Walkthrough**: Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
 
 The GUI follows the same logic as for 2D scalp maps (previous section).
 
@@ -298,7 +298,7 @@ The GUI follows the same logic as for 2D scalp maps (previous section).
 
 **Aims**: Extract numeric values for each desired subject, condition and channel, computing the average value both in a time range and in a frequency range (via a double average). Numbers are stored in a text-tabulated file (.tab) that can be treated by third-party statistical packages.
 
-**Walkthrough**: Enter the desired time range (here, [280 360] ms) and frequency range (here, [15 30] Hz). Select the desired subjects and conditions (by default, all subjects and conditions are included).
+**Walkthrough**: Enter the desired time range (here, [200 400] ms) and frequency range (here, [30 40] Hz). Select the desired subjects and conditions (by default, all subjects and conditions are included).
 
 ![image](https://github.com/cogdevtools/WTools/assets/139566403/bfd44abe-6517-4573-8567-e46c84d39d64)
 
