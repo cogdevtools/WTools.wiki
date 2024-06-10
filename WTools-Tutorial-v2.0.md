@@ -50,9 +50,9 @@ A confirmation window will pop up (please click "Ok"):
 <img width="717" alt="Screenshot 2024-06-06 at 15 25 48" src="https://github.com/cogdevtools/WTools/assets/139566403/76799ddd-c846-464b-bb78-d14d74de772d">
 
 The project folder (i.e. "TF_analysis") now contains three subfolders:
-* "Config": configuration subfolder where WTools saves and updates all project settings;
+* "Config": subfolder where WTools saves and updates all project settings;
 * "Import": subfolder where WTools imports the data to analyze. In this tutorial, you will import the sample data (i.e. "04 export.mat", "11  export.mat", "27 export.mat");
-* "Analysis": subfolders where WTools saves the imported data and stores all analysis outputs.
+* "Analysis": subfolder where WTools saves the imported data and stores all analysis outputs.
 
 WTools will ask if you need to import data:
 
@@ -138,7 +138,7 @@ The option "Log-10-Transform" applies a (base 10) logarithmic transformation to 
 
 The option "Compute Evoked-Oscillations" computes evoked oscillations instead of total-induced oscillations. Total-induced oscillations are computed by wavelet transformation of each epoch and then averaging all of them together: in this way, the oscillatory activity non-phase-locked to the onset of the stimulus is preserved. Total-induced oscillations are richer measures compared to evoked oscillations. Evoked oscillations are computed by averaging all the epochs together and then running the wavelet transformation on the average (i.e. it is the wavelet transformation of the ERP): in this way, the oscillatory activity non-phase-locked to the stimulus onset is averaged out and lost before the wavelet transformation. Evoked oscillations are less rich measures compared to total-induced oscillations, and are a bit more sensitive to low-level features of the stimulus. Total-induced oscillations data and evoked oscillations data cannot co-exist in the same WTools project.
 
-Normalize the wavelets such that their amplitude remains constant throughout the frequency range (tick "Normalize wavelet").  Finally, enter the wavelet cycle (here 7).
+Normalize the wavelets such that their amplitude remains constant throughout the frequency range (tick "Normalize wavelets").  Finally, enter the wavelet cycle (here 7).
 
 <img width="997" alt="Screenshot 2024-06-06 at 19 13 54" src="https://github.com/cogdevtools/WTools/assets/139566403/c8ab8fb8-29b9-440f-8d71-88b7ca63ea0a">
 
@@ -194,7 +194,7 @@ Note: make sure to perform the grand average after you have imported and analyze
 Enter the settings for the grand average.
 Tick "Use all processed subjects" to include all the available subjects (otherwise WTools will ask to select which subjects must be included).
 
-Tick "Compute per subject average (for std err plots)" to compute subject-specific averages. This will allow plotting across-participants' standard errors (see functions "Average + StdErr" and "Chans Avg + StdErr"). For each condition, WTools will store a file (with extension .ss) that contains the individual average for each participant, instead of the average of all participants (i.e. the grand average). Individual data are then used to plot the SE bars for a given condition in a time-frequency window. Plotting two conditions on the same graph and looking at the difference between their SE bars helps to highlight likely significant effects. For example, if the SE bars of the two conditions do not overlap between 300 and 500 ms in the frequency range 8-12 Hz on frontal channels, it suggests that there might be a statistically significant difference there.
+Tick "Compute per subject average (for std err plots)" to compute subject-specific averages. This will allow plotting across-participants' standard errors (see functions "Average + StdErr" and "Chans Avg + StdErr"). For each condition, WTools will store a file (with extension .ss) that contains the individual average for each participant, instead of the average of all participants (i.e. the grand average). Individual data are then used to plot the SE bars for a given condition in a time-frequency window.
 
 ![image](https://github.com/cogdevtools/WTools/assets/139566403/deac7c52-62fb-470c-b853-ff4a0739dab8)
 
@@ -234,7 +234,29 @@ Select the channels to average for the time-frequency graph. Here, we ask for th
 
 ## Average + StdErr
 
+**Aims**: Plot mean +/- SEM graph for all desired channels in a topographical arrangement for max 2 conditions.
+
+**Walkthrough**: Select mean +/- SEM data (.ss files) from the "GrandAvg" subfolder of the "Analysis" folder (here, we select "GD_bc-avWT.ss").
+
+Enter the time and frequency ranges of interest, and tick the box "Plot all channels" if you want to plot the mean +/- SEM graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select):
+
+<img width="452" alt="Screenshot 2024-06-10 at 14 53 16" src="https://github.com/cogdevtools/WTools/assets/139566403/fba617db-f574-4561-b779-45ebcea08b8a">
+
 ## Chans Avg + StdErr
+
+**Aims**: Plot mean +/- SEM graph which represents the average of the desired subset of channels for max 2 conditions.
+
+**Walkthrough**: Select mean +/- SEM data (.ss files) from the "GrandAvg" subfolder of the "Analysis" folder (here, we select "GD_bc-avWT.ss" and "GA_bc-avWT.ss").
+
+Enter the time and frequency ranges of interest.
+
+<img width="448" alt="Screenshot 2024-06-10 at 15 07 49" src="https://github.com/cogdevtools/WTools/assets/139566403/806b1b00-6170-42d9-a5d9-31e32abe6dd2">
+
+Select the channels to average for the mean +/- SEM graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2 respectively.
+
+Plotting two conditions on the same graph and looking at the difference between their SE bars helps to highlight likely significant effects. For example, if the SE bars of the two conditions do not overlap between 250 and 350 ms in the frequency range 20-50 Hz on frontal channels, it suggests that there might be a statistically significant difference there.
+
+<img width="690" alt="Screenshot 2024-06-10 at 15 18 31" src="https://github.com/cogdevtools/WTools/assets/139566403/b9b6f459-c758-4f3a-b9ad-ccbecafdec28">
 
 ## 2D Scalp Maps
 
