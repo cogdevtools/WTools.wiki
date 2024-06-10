@@ -262,11 +262,11 @@ Plotting two conditions on the same graph and looking at the difference between 
 
 **Aims**: Plot one scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. Also plot a series of scalp maps, either for time or frequency series.
 
-**Walkthrough**: Select individual data from the corresponding subject-specific folder or average group data from the "GrandAvg" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
+**Walkthrough**: Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
 
 Here, we request the scalp map for time point [300] at frequency [25]: 
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/e59eeff0-6d4a-4975-b788-d2912c8dc1a2)
+
 
 Here, we request the scalp map for the average of time points in range [280 360] at frequency [25]:
 
