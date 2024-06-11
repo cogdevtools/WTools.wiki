@@ -303,3 +303,19 @@ The GUI follows the same logic as for 2D scalp maps (previous section).
 ![image](https://github.com/cogdevtools/WTools/assets/139566403/bfd44abe-6517-4573-8567-e46c84d39d64)
 
 A text-tabulated file with the extracted values will be saved into the "Statistics" folder. Rows correspond to subjects, columns correspond to conditions and channels (see headers).
+
+# Application functions
+
+**Aims**: Configure and monitor WTools's functionalities
+
+**Walkthrough**: There are multiple subsections:
+
+<img width="399" alt="Screenshot 2024-06-11 at 16 40 38" src="https://github.com/cogdevtools/WTools/assets/139566403/adf3bb47-3291-470d-8c92-b270c51fbd46">
+
+* **Status**: check the status of the toolbox (IDLE or BUSY).
+* **Configure**: define the general configuration settings of the toolbox. Note: you need to restart the toolbox to enable the changes.
+
+<img width="307" alt="Screenshot 2024-06-11 at 16 27 32" src="https://github.com/cogdevtools/WTools/assets/139566403/585b11f1-6ce4-4e62-9864-7ea245772451">
+
+* **Log level**: set the log level in the MATLAB Command Window for the current MATLAB session.
+* **Help**: open the WTools wiki page.
