@@ -9,9 +9,10 @@ Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signal
 
 ## Step 1: Prepare data
 
-Data to be imported into WTools should conform to an event-related within-subject design with one single trigger per segment/epoch indicating the onset of the key event.
+### Constraints
+Data to be imported into WTools **should conform to an event-related within-subject design with one single trigger per segment/epoch indicating the onset of the key event**.
 
-In general, WTools calls existing EEGLAB plugins to import data. Each plugin takes as input a specific data format. Users must save the data in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine (see guidelines: eeglab.org/tutorials/04_Import/Import.html). Alternatively, one can first convert a dataset into EEGLAB format using EEGLAB directly, and then import the resulting files (.set and .fdt for each subject) into WTools.
+In general, WTools relies on certain EEGLAB plugins to import data. Each of such plugin manages a specific data format. Users must save the data in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine ([see guidelines](eeglab.org/tutorials/04_Import/Import.html)). Alternatively, one can first convert a dataset into EEGLAB format using EEGLAB directly, and then import the resulting files (.set and .fdt for each subject) into WTools.
 
 Be sure to name the files to be imported into WTools following the format: "0 <number> <space> <anything else>" (e.g. "01 subject", "02 subject", "03 subject", etc…). We provide sample data that already follow this format.
 
