@@ -20,10 +20,12 @@ In order for WTools to import a data file successfully, the file name must adher
 | System | EEP | EEGLab | EGI | BRV (BrainVision) |
 | --- | --- | --- | --- | --- |
 | RegExp | `^.+_(?<subject>\d+)\.cnt$` | `^([^0-9]\|\d+[^0-9]+)*(?<subject>\d+)\.set$` | `^(?<subject>\d+) .*\.mat$` | `^(?<subject>\d+) .*\.mat$` |
-| Example | `whatever_12.cnt` | `01_whatever12.set` | `30 whatever.mat` | 12whatever.mat |
+| Example | whatever_12.cnt | 01_whatever12.set | 30 whatever.mat | 12whatever.mat |
 
+### Notes
+Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most frequently used channel location files in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices". It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.
 
-Be sure to know which channel location file applies to your data. This will be requested during data import. You find some of the most common channel location files in the WTools folder "./WTools/WTResources/WTDevices" (but please double-check that the order of the channel locations matches the one of your data, otherwise all your topographies will be flawed!). Additionally, during data import you will select a spline configuration file for 3D topography plots. You find some commonly used spline configuration files in the same folder (again, please check the channel order). Users can create custom spline configuration files and add them to this folder for their usage.    
+Furthermore, when importing data, you will need to choose a spline configuration file for 3D topography plots. Commonly used spline configuration files can also be found in the same folder (again, ensure the channel order is correct). Users have the option to create custom spline configuration files and include them in this folder for their specific requirements.    
 
 ## Step 2: Prepare workspace and open GUI
 
