@@ -9,12 +9,19 @@ Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signal
 
 ## Step 1: Prepare data
 
-### Constraints
-Data to be imported into WTools **should conform to an event-related within-subject design with one single trigger per segment/epoch indicating the onset of the key event**.
+WTools depends on specific EEGLAB plugins for data importation. Each plugin is responsible for handling a particular data format, as outlined in the [EEGLAB tutorials](eeglab.org/tutorials/04_Import/Import.html), to which the data must be encoded. Alternatively, users can convert a dataset into EEGLAB format using EEGLAB directly and then import the resulting .set and .fdt files with WTools.
 
-In general, WTools relies on certain EEGLAB plugins to import data. Each of such plugin manages a specific data format. Users must save the data in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine ([see guidelines](eeglab.org/tutorials/04_Import/Import.html)). Alternatively, one can first convert a dataset into EEGLAB format using EEGLAB directly, and then import the resulting files (.set and .fdt for each subject) into WTools.
+### Data format
+ **_The data should adhere to an event-related within-subject design, with a single trigger per segment/epoch indicating the onset of the key event._**
 
-Be sure to name the files to be imported into WTools following the format: "0 <number> <space> <anything else>" (e.g. "01 subject", "02 subject", "03 subject", etc…). We provide sample data that already follow this format.
+### Data file name format
+In order for WTools to import a data file successfully, the file name must adhere to a specific format. For each supported acquisition system, the file name should align with the specified regular expressions:
+ 
+ - EEP: `^.+_(?<subject>\d+)\.cnt$`
+ - EEGLAB: `^([^0-9]|\d+[^0-9]+)*(?<subject>\d+)\.set$`
+ - EGI: `^(?<subject>\d+) .*\.mat$`
+ - BrainVision: `^(?<subject>\d+) .*\.mat$`
+
 
 Be sure to know which channel location file applies to your data. This will be requested during data import. You find some of the most common channel location files in the WTools folder "./WTools/WTResources/WTDevices" (but please double-check that the order of the channel locations matches the one of your data, otherwise all your topographies will be flawed!). Additionally, during data import you will select a spline configuration file for 3D topography plots. You find some commonly used spline configuration files in the same folder (again, please check the channel order). Users can create custom spline configuration files and add them to this folder for their usage.    
 
