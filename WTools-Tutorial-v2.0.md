@@ -17,10 +17,10 @@ WTools depends on specific EEGLAB plugins for data importation. Each plugin is r
 ### Data file name format
 In order for WTools to import a data file successfully, the file name must adhere to a specific format. For each supported acquisition system, the file name should align with the specified regular expressions:
  
-System | EEP | EEGLab | EGI | BRV (BrainVision)
-| --- | --- | --- | ---| --- | --- |
+| System | EEP | EEGLab | EGI | BRV (BrainVision) |
+| --- | --- | --- | --- | --- |
 | RegExp | `^.+_(?<subject>\d+)\.cnt$` | `^([^0-9]|\d+[^0-9]+)*(?<subject>\d+)\.set$` | `^(?<subject>\d+) .*\.mat$` | `^(?<subject>\d+) .*\.mat$` |
-| Example | | | | | |
+| Example | | | | |
 
 
 Be sure to know which channel location file applies to your data. This will be requested during data import. You find some of the most common channel location files in the WTools folder "./WTools/WTResources/WTDevices" (but please double-check that the order of the channel locations matches the one of your data, otherwise all your topographies will be flawed!). Additionally, during data import you will select a spline configuration file for 3D topography plots. You find some commonly used spline configuration files in the same folder (again, please check the channel order). Users can create custom spline configuration files and add them to this folder for their usage.    
