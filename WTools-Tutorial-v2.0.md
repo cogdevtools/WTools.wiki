@@ -214,6 +214,29 @@ Outputs will be saved into the "GrandAvg" subfolder of the "Analysis" folder.
 
 # Plots functions
 
+WTools provides several type of plots to visualise the outcome of the analysis:
+
+- Average
+- Average & standard error
+- Channels average
+- Channels average & standard error
+- 2D scalp maps
+- 3D scalp maps
+
+Some of these involve multiple hierarchically organized figures. For instance, the _Average_ plot generates a number of *main* (or summary plot) Matlab figures equal to the selected experimental conditions. Each of these _main figures_ contains small-format sub-plots (tiles) displaying the average data per channel, arranged in a 2D layout mirroring the electrode distribution. Clicking on any sub-plot tile opens a new _sub-figure_ that magnifies the content of the selected tile. The sub-figure is displayed on the screen in a position corresponding to the sub-plot tile's location on the main figure, adjusted for different aspect ratios between the main figure and the screen. Because multiple figures can be opened simultaneously, the screen can quickly become cluttered. Also rhe tiles on the main figures may overlap when certain channels are in close proximity in the 2D distribution. To enhance navigation across figures, WTools offers basic mouse and keyboard controls:
+
+| Control | Scope | Action | Effect |
+|---|---|---|---|
+| mouse/touch-pad | main figure | central wheel/2 fingers slid | decrease/incresa tile size |
+| mouse/touch-pad | sub-figure | left button click/single touch | changes sub-figure grid type | 
+| keyboard | any main figure | +/- key press | decrease/incresa tile size |
+| keyboard | any main figure | r key press | reset position of sub-figure on screen |
+| keyboard | any main figure | h key press | hide the main figure and all relative sub-figures |
+| keyboard | any main figure | a key press | bring all main figures to front (included hidden ones) |
+| keyboard | any main figure | q key press | close all figures and sub-figures |
+| keyboard | any sub-figure | m key press | bring to from the relative main-figure | 
+
+
 ## Average
 
 **Aims**: Plot time-frequency graphs for all desired channels in a topographical arrangement.
