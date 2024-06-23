@@ -20,10 +20,12 @@ In order for WTools to import a data file successfully, the file name must adher
 
 | System | RegExp | Examples |
 | --- | --- | --- |
-| EEP |  `^.+_(?<subject>\d+)\.cnt$` | whatever_12.cnt |
-| EEGLab |  `^([^0-9]\|\d+[^0-9]+)*(?<subject>\d+)\.set$` | 01_whatever12.set |
-| EGI | `^(?<subject>\d+) .*\.mat$` | 30 whatever.mat | 
-| BRV | `^(?<subject>d+) .*\.mat$` | 12whatever.mat |
+| EEP |  `^.+_(?<subject>\d+)\.cnt$` | whatever_12.cnt, 123whater567_01.cnt |
+| EEGLab |  `^([^0-9]\|\d+[^0-9]+)*(?<subject>\d+)\.set$` | 01_whatever12.set, 11.set, abc_11.set |
+| EGI | `^(?<subject>\d+) .*\.mat$` | 30 whatever.mat, 12 1000.mat | 
+| BRV | `^(?<subject>\d+) .*\.mat$` | 12 whatever.mat, 01 .mat |
+
+Notice that EEP is upported only on MS Windows.  
 
 ### Notes
 Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most frequently used channel location files in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices". It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.
