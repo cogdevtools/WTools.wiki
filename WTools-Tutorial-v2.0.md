@@ -227,7 +227,7 @@ Some of these involve multiple hierarchically organized figures. For instance, t
 
 | Control device | Scope | Action | Effect |
 |---|---|---|---|
-| mouse/touch-pad | any main figure | central wheel/2 fingers slid | decrease/incresa tile size |
+| mouse/touch-pad | any main figure | central wheel/2 fingers slid | decrease/increase the tiles size |
 | mouse/touch-pad | any sub-figure | left button click/single touch | changes sub-figure grid type | 
 | keyboard | any main figure | +/- key press | decrease/increase the tiles size |
 | keyboard | any main figure | r key press | reset position and size of the relative sub-figures on screen |
