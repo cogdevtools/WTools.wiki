@@ -223,7 +223,7 @@ WTools provides several type of plots to visualise the outcome of the analysis:
 - 2D scalp maps
 - 3D scalp maps
 
-Some of these involve multiple hierarchically organized figures. For instance, the _Average_ plot ([see below](./WTools-Tutorial-v2.0.md#Average))generates a number of *main* (or summary plot) Matlab figures equal to the selected experimental conditions. Each of these _main figures_ contains small-format sub-plots (tiles) displaying the average data per channel, arranged in a 2D layout mirroring the electrode distribution. Clicking on any sub-plot tile opens a new _sub-figure_ that magnifies the content of the selected tile. The sub-figure is displayed on the screen in a position corresponding to the sub-plot tile's location on the main figure, adjusted for different aspect ratios between the main figure and the screen. Because multiple figures can be opened simultaneously, the screen can quickly become cluttered. Also rhe tiles on the main figures may overlap when certain channels are in close proximity in the 2D distribution. To enhance navigation across figures, WTools offers basic mouse and keyboard controls:
+Some of these involve multiple hierarchically organized figures. For instance, the _Average_ plot ([see below](#Average)) generates a number of *main* (or summary plot) Matlab figures equal to the selected experimental conditions. Each of these _main figures_ contains small-format sub-plots (tiles) displaying the average data per channel, arranged in a 2D layout mirroring the electrode distribution. Clicking on any sub-plot tile opens a new _sub-figure_ that magnifies the content of the selected tile. The sub-figure is displayed on the screen in a position corresponding to the sub-plot tile's location on the main figure, adjusted for different aspect ratios between the main figure and the screen. Because multiple figures can be opened simultaneously, the screen can quickly become cluttered. Also rhe tiles on the main figures may overlap when certain channels are in close proximity in the 2D distribution. To enhance navigation across figures, WTools offers basic mouse and keyboard controls:
 
 | Control device | Scope | Action | Effect |
 |---|---|---|---|
@@ -236,9 +236,10 @@ Some of these involve multiple hierarchically organized figures. For instance, t
 | keyboard | any main figure | q key press | close all figures and sub-figures |
 | keyboard | any sub-figure | m key press | bring to front the relative main-figure | 
 
-Please be aware that not all the controls mentioned above are universally applicable, as some may not be relevant for certain plots. 
-On MacOS, keyboard controls seem to be functional only after clicking on the top of the window frame of a figure.
-The main-figure of certain plots are resizable but WTools will keep their original aspect ratio: that doesn't apply when a figure window switches to full screen mode or is maximised.
+Notes:
+* Please be aware that not all the controls mentioned above are universally applicable, as some may not be relevant for certain plots. 
+* On MacOS, keyboard controls seem to be functional only after clicking on the top of the window frame of a figure.
+* The main-figure of certain plots are resizable but WTools will keep their original aspect ratio: that doesn't apply when a figure window switches to full screen mode or is maximised.
 
 ## Average
 
