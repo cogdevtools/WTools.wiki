@@ -19,7 +19,7 @@ In order for WTools to import a data file successfully, the file name must adher
  
 | System | EEP | EEGLab | EGI | BRV (BrainVision) |
 | --- | --- | --- | --- | --- |
-| RegExp | `^.+_(?\<subject>\d+)\.cnt$` | `^([^0-9]\|\d+[^0-9]+)*(?\<subject>\d+)\.set$` | `^(?\<subject>\d+) .*\.mat$` | `^(?\<subject>\d+) .*\.mat$` |
+| RegExp | `^.+_(?subject\d+)\.cnt$` | `^([^0-9]\|\d+[^0-9]+)*(?subject\d+)\.set$` | `^(?subject\d+) .*\.mat$` | `^(?<subject>d+) .*\.mat$` |
 | Example | whatever_12.cnt | 01_whatever12.set | 30 whatever.mat | 12whatever.mat |
 
 ### Notes
