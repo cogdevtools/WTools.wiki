@@ -15,7 +15,7 @@ WTools depends on specific EEGLAB plugins for data importation. Each plugin is r
  **_The data should adhere to an event-related within-subject design, with a single trigger per segment/epoch indicating the onset of the key event._**
 
 ### Data file name format
-In order for WTools to import a data file successfully, the file name must adhere to a specific format. For each supported acquisition system, the file name should align with the specified regular expressions:
+For WTools to import a data file successfully, the file name must adhere to a specific format. For each supported acquisition system, the file name should align with the specified regular expressions:
  
 
 | System | RegExp | Examples |
@@ -25,7 +25,7 @@ In order for WTools to import a data file successfully, the file name must adher
 | EGI | `^(?<subject>\d+) .*\.mat$` | 30 whatever.mat, 12 1000.mat | 
 | BRV | `^(?<subject>\d+) .*\.mat$` | 12 whatever.mat, 01 .mat |
 
-Notice that EEP is upported only on MS Windows.  
+Notice that EEP is supported only on MS Windows.  
 
 ### Notes
 Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most frequently used channel location files in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices". It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.
@@ -74,13 +74,13 @@ WTools will ask if you need to import data:
 <img width="320" alt="Screenshot 2024-06-06 at 15 39 43" src="https://github.com/cogdevtools/WTools/assets/139566403/efca236e-eb9e-482c-9d3d-cc5134d6c229">
 
 If you click "Cancel", it will stop and go into IDLE mode.
-If you click "Ok", it will automatically launch the Import routine by asking to select the correct format (here, EGI):
+If you click "Ok", it will automatically launch the Import routine by asking you to select the correct format (here, EGI):
 
 <img width="248" alt="Screenshot 2024-06-06 at 15 40 09" src="https://github.com/cogdevtools/WTools/assets/139566403/cccd1eef-81fd-4482-9487-739a8cfabd70">
 
 ## Step 4: Import data
 
-Either directly follow from the previous step, or manually click on "**Import -> EEGLab**".
+Either directly follow from the previous step or manually click on "**Import -> EEGLab**".
 
 Select files from your File Explorer. Confirm that you are importing files in EGI format:
 
@@ -130,7 +130,7 @@ An analysis should be conducted only once per project. This is because WTools do
 
 For instance, if you opt to include new subjects in the analysis and conduct the analysis solely on these new subjects with different parameters compared to the initial analysis, you may end up with inconsistent output files in the project directories. It can be challenging to differentiate between files generated during the first and second analyses, potentially resulting in errors or inaccurate results. To mitigate this risk, WTools issues repeated warnings and mandates that users revisit the analysis steps, even if parameters remain unchanged.
 
-While this process may be cumbersome and does not entirely eliminate the possibility of inconsistencies, it serves as a deterrent against such practices. Experienced users who are willing to take the risk and find the WTools alerts bothersome can opt to disable some of them through the corresponding option in the application configuration.
+While this process may be cumbersome and does not eliminate the possibility of inconsistencies, it serves as a deterrent against such practices. Experienced users who are willing to take the risk and find the WTools alerts bothersome can opt to disable some of them through the corresponding option in the application configuration (see "Application functions").
 
 ### Add new data to an existing project
 **Aims**: Add new data to the project as they come in. Optional.
@@ -150,7 +150,7 @@ The list of available subjects will get longer as you import and analyze more su
 
 ## Step 1: Perform wavelet transformation
 
-**Aims**: Compute wavelets at all desired frequencies. Perform continuous wavelet transformation by convolving the signals (each EEG channel, each epoch) with each wavelet. Average all transformed epoch for each channel.
+**Aims**: Compute wavelets at all desired frequencies. Perform continuous wavelet transformation by convolving the signals (each EEG channel, each epoch) with each wavelet. Average all transformed epochs for each channel.
 
 **Walkthrough**: Click on "**Wavelet Transform**".
 
@@ -167,7 +167,7 @@ Normalize the wavelets such that their amplitude remains constant throughout the
 
 <img width="997" alt="Screenshot 2024-06-06 at 19 13 54" src="https://github.com/cogdevtools/WTools/assets/139566403/c8ab8fb8-29b9-440f-8d71-88b7ca63ea0a">
 
-You can follow the progress of the wavelet transformation in the MATLAB Command Window. For each subject, outputs will be saved into condition-specific subfolders (here: "GD", "GA", "IDS","ADS") of the "WaveletTransform" subfolder.
+You can follow the progress of the wavelet transformation in the MATLAB Command Window. For each subject, outputs will be saved into condition-specific subfolders (here: "GD", "GA", "IDS", "ADS") of the "WaveletTransform" subfolder.
 
 Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" contains the following variables:
 * Fa = frequency values for wavelet transformation
@@ -178,7 +178,7 @@ Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" co
 * tim = time values for wavelet transformation
 * waveType = wavelet type
 
-## Step 2: Perform edges chopping and baseline correction
+## Step 2: Perform edge chopping and baseline correction
 
 **Aims**: Chop the edges to cut out distortions. Calculate the baseline at each frequency (average amplitude of the specified pre-stimulus time window) and subtract it from the whole segment.
 
@@ -229,7 +229,7 @@ Outputs will be saved into the "GrandAvg" subfolder of the "Analysis" folder.
 
 # Plots functions
 
-WTools provides several type of plots to visualise the outcome of the analysis:
+WTools provides several types of plots to visualise the outcome of the analysis:
 
 - Average
 - Average & standard error
@@ -238,23 +238,23 @@ WTools provides several type of plots to visualise the outcome of the analysis:
 - 2D scalp maps
 - 3D scalp maps
 
-Some of these involve multiple hierarchically organized figures. For instance, the _Average_ plot ([see below](#Average)) generates a number of *main* (or summary plot) Matlab figures equal to the selected experimental conditions. Each of these _main figures_ contains small-format sub-plots (tiles) displaying the average data per channel, arranged in a 2D layout mirroring the electrode distribution. Clicking on any sub-plot tile opens a new _sub-figure_ that magnifies the content of the selected tile. The sub-figure is displayed on the screen in a position corresponding to the sub-plot tile's location on the main figure, adjusted for different aspect ratios between the main figure and the screen. Because multiple figures can be opened simultaneously, the screen can quickly become cluttered. Also rhe tiles on the main figures may overlap when certain channels are in close proximity in the 2D distribution. To enhance navigation across figures, WTools offers basic mouse and keyboard controls:
+Some of these involve multiple hierarchically organized figures. For instance, the _Average_ plot ([see below](#Average)) generates several *main* (or summary plot) Matlab figures equal to the selected experimental conditions. Each of these _main figures_ contains small-format sub-plots (tiles) displaying the average data per channel, arranged in a 2D layout mirroring the electrode distribution. Clicking on any sub-plot tile opens a new _sub-figure_ that magnifies the content of the selected tile. The sub-figure is displayed on the screen in a position corresponding to the sub-plot tile's location on the main figure, adjusted for different aspect ratios between the main figure and the screen. Because multiple figures can be opened simultaneously, the screen can quickly become cluttered. Also, the tiles on the main figures may overlap when certain channels are nearby in the 2D distribution. To enhance navigation across figures, WTools offers basic mouse and keyboard controls:
 
 | Control device | Scope | Action | Effect |
 |---|---|---|---|
 | mouse/touch-pad | any main figure | central wheel/2 fingers slid | decrease/increase the tiles size |
 | mouse/touch-pad | any sub-figure | left button click/single touch | changes sub-figure grid type | 
 | keyboard | any main figure | +/- key press | decrease/increase the tiles size |
-| keyboard | any main figure | r key press | reset position and size of the relative sub-figures on screen |
+| keyboard | any main figure | r key press | reset position and size of the relative sub-figures on-screen |
 | keyboard | any main figure | h key press | hide the main figure and all the relative sub-figures |
-| keyboard | any main figure | a key press | bring all main figures to front (included hidden ones) |
+| keyboard | any main figure | a key press | bring all main figures to front (including hidden ones) |
 | keyboard | any main figure | q key press | close all figures and sub-figures |
 | keyboard | any sub-figure | m key press | bring to front the relative main-figure | 
 
 Notes:
 * Please be aware that not all the controls mentioned above are universally applicable, as some may not be relevant for certain plots. 
 * On MacOS, keyboard controls seem to be functional only after clicking on the top of the window frame of a figure.
-* The main-figure of certain plots are resizable but WTools will keep their original aspect ratio: that doesn't apply when a figure window switches to full screen mode or is maximised.
+* The main figure of certain plots are resizable but WTools will keep their original aspect ratio: that doesn't apply when a figure window switches to full-screen mode or is maximised.
 
 ## Average
 
@@ -366,7 +366,7 @@ The GUI follows the same logic as for 2D scalp maps (previous section). As an ex
 
 ![image](https://github.com/cogdevtools/WTools/assets/139566403/bfd44abe-6517-4573-8567-e46c84d39d64)
 
-A text-tabulated file with the extracted values will be saved into the "Statistics" folder. Rows correspond to subjects, columns correspond to conditions and channels (see headers).
+A text-tabulated file with the extracted values will be saved into the "Statistics" folder. Rows correspond to subjects, and columns correspond to conditions and channels (see headers).
 
 # Application functions
 
