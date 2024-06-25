@@ -122,16 +122,6 @@ Data will be automatically imported into subject-specific subfolders (here: "04"
 
 Note: at the end of the WTools import process, we suggest opening the data in EEGLAB (use .set files in the subject-specific subfolders) to double-check that parameters, channel locations and display of raw data are as expected.
 
-## Optional step: repeating/integrating the analysis
-
-**It is highly recommended to refrain from re-running an analysis or incorporating new subject data into the same project.** 
-
-An analysis should be conducted only once per project. This is because WTools does not retain user-set parameters throughout processing; the data files it produces do not store this information. While the parameters are saved in configuration files, they can be altered if the analysis is repeated, leading to discrepancies between the parameters and the output data that are not overwritten by the new processing.
-
-For instance, if you opt to include new subjects in the analysis and conduct the analysis solely on these new subjects with different parameters compared to the initial analysis, you may end up with inconsistent output files in the project directories. It can be challenging to differentiate between files generated during the first and second analyses, potentially resulting in errors or inaccurate results. To mitigate this risk, WTools issues repeated warnings and mandates that users revisit the analysis steps, even if parameters remain unchanged.
-
-While this process may be cumbersome and does not eliminate the possibility of inconsistencies, it serves as a deterrent against such practices. Experienced users who are willing to take the risk and find the WTools alerts bothersome can opt to disable some of them through the corresponding option in the application configuration (see "Application functions").
-
 ### Add new data to an existing project
 **Aims**: Add new data to the project as they come in. Optional.
 
@@ -144,7 +134,6 @@ Important: This step works only after a project has already been created and dat
 The list of available subjects will get longer as you import and analyze more subjects. For example, you see the following window after having imported and analyzed only the first two sample subjects. If you then processed the third sample subject separately, it would also show up here, and you could combine all three subjects.
 
 <img width="205" alt="Screenshot 2024-06-06 at 19 03 15" src="https://github.com/cogdevtools/WTools/assets/139566403/f625ccfe-fa28-446f-ab41-250195196f7a">
-
 
 # Signal processing functions
 
@@ -226,6 +215,16 @@ Tick "Compute per subject average (for std err plots)" to compute subject-specif
 Select the conditions (and, if computed, the condition differences) for which WTools will calculate the grand average. You can select a subset or all (here, we click on "Select all").
 
 Outputs will be saved into the "GrandAvg" subfolder of the "Analysis" folder.
+
+## Optional step: repeating/integrating the analysis
+
+**Please read below if you need to re-run an analysis or incorporate new subject data into the same project.** 
+
+Ideally, an analysis should be conducted only once per project. This is because WTools does not retain user-set parameters throughout processing; the data files it produces do not store this information. While the parameters are saved in configuration files, they can be altered if the analysis is repeated, leading to discrepancies between the parameters and the output data that are not overwritten by the new processing.
+
+For instance, if you opt to include new subjects in the analysis and conduct the analysis solely on these new subjects with different parameters compared to the initial analysis, you may end up with inconsistent output files in the project directories. It can be challenging to differentiate between files generated during the first and second analyses, potentially resulting in errors or inaccurate results. To mitigate this risk, WTools issues repeated warnings and mandates that users revisit the subsequent signal processing steps (Chop & Baseline, Condition Difference, Grand Average), even if parameters remain unchanged.
+
+While this process may be cumbersome and does not eliminate the possibility of inconsistencies, it serves as a deterrent against such practices. Experienced users who are willing to take the risk and find the WTools alerts bothersome can opt to disable some of them through the corresponding option in the application configuration (see "Application functions").
 
 # Plots functions
 
