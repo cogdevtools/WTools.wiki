@@ -90,8 +90,6 @@ Confirm which subjects you want to import (here, we click on "Select all"):
 
 <img width="207" alt="Screenshot 2024-06-06 at 17 44 05" src="https://github.com/cogdevtools/WTools/assets/139566403/f36a4b60-4358-4ee0-935a-64320c9111e8">
 
-Note: you can always import additional subjects later (see "Subjects Manager").
-
 Select conditions. You can select a subset or all (here, we click on "Select all").
 
 Assign topoplot configuration (here, GSN-HydroCel-129.sfp) and spline configuration for 3D scalp maps (here, Infant-GSN-HydroCel-129.spl).
@@ -120,9 +118,22 @@ Select which trials to analyze. Here, we select all trials so we leave the follo
 
 Data will be automatically imported into subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder. You can follow the progress in the MATLAB Command Window.
 
-Note: at the end of the WTools import process, we suggest opening the data in EEGLAB (use .set files in the subject-specific subfolders) to double-check that parameters, channel locations and display of raw data are as expected.
+### Notes:
 
-### Add new data to an existing project
+* You can always import additional subjects later (see "Subjects Manager" below).
+
+* At the end of the WTools import process, we suggest opening the data in EEGLAB (use .set files in the subject-specific subfolders) to double-check that parameters, channel locations and display of raw data are as expected.
+
+* About the order of the trial segments: they are re-numbered based on their order as returned by `fieldnames(data)`. The order of the original data structure will remain in the imported data. Notice however that you might have datasets with removed segments, like the following:
+
+    * dataset 1: `segment_1, segment_5, segment_6, segment_9`
+    * dataset 2: `segment_3, segment_4, segment_7, segment_8`
+
+For both datasets, trials will be re-numbered as `segment1, segment2, segment3, segment4`.
+
+This choice is based on the following rationale. First, when one gets to import data into WTools, they must have already selected the segments they want to transform in the TF domain, meaning that all the other (noise-contaminated) segments must be already cut out. That's why numbers are not continuous. Thus, one is left with all the segments they want to analyse, and only those. Losing the original segment numbers is, therefore, no real damage. Second, segments are divided per experimental condition (e.g. GD, GA, ... in our example dataset). As far as segments do not mix between conditions as a consequence of renumbering them on a continuum, the user is safe. This is exactly what WTools does. Finally, continuous re-numbering is good for importing data into older versions of EEGLAB, otherwise importing would stop as soon as EEGLAB encounters numerical gaps.
+
+### Optional step: add new data to an existing project
 **Aims**: Add new data to the project as they come in. Optional.
 
 **Walkthrough**: Click on "**Subjects Manager**".
