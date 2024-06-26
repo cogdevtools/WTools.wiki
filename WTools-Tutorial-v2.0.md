@@ -12,11 +12,10 @@ Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signal
 WTools depends on specific EEGLAB plugins for data importation. Each plugin is responsible for handling a particular data format, as outlined in the [EEGLAB tutorials](eeglab.org/tutorials/04_Import/Import.html), to which the data must be encoded. Alternatively, users can convert a dataset into EEGLAB format using EEGLAB directly and then import the resulting .set and .fdt files with WTools.
 
 ### Data format
- **_The data should adhere to an event-related within-subject design, with a single trigger per segment/epoch indicating the onset of the key event._**
+ **_Data must adhere to an event-related within-subject design, with a single trigger per segment/epoch indicating the onset of the key event._**
 
 ### Data file name format
 For WTools to import a data file successfully, the file name must adhere to a specific format. For each supported acquisition system, the file name should align with the specified regular expressions:
- 
 
 | System | RegExp | Examples |
 | --- | --- | --- |
@@ -49,7 +48,7 @@ Then, you can run WTools either by typing the command `wtools` or via the EEGLAB
 
 As a result, the WTools GUI will pop up:
 
-<img width="421" alt="Screenshot 2024-06-06 at 15 18 46" src="https://github.com/cogdevtools/WTools/assets/139566403/90c19576-ad12-4ba6-b863-753ca0e25437">
+<img width="423" alt="Screenshot 2024-06-26 at 17 19 01" src="https://github.com/cogdevtools/WTools/assets/139566403/a22f7510-e94d-4d0a-b8fd-3e9a4621a199">
 
 ## Step 3: Set the project
 
@@ -131,7 +130,7 @@ Data will be automatically imported into subject-specific subfolders (here: "04"
 
 For both datasets, trials will be re-numbered as `segment1, segment2, segment3, segment4`.
 
-This choice is based on the following rationale. First, when one gets to import data into WTools, they must have already selected the segments they want to transform in the TF domain, meaning that all the other (noise-contaminated) segments must be already cut out. That's why numbers are not continuous. Thus, one is left with all the segments they want to analyse, and only those. Losing the original segment numbers is, therefore, no real damage. Second, segments are divided per experimental condition (e.g. GD, GA, ... in our example dataset). As far as segments do not mix between conditions as a consequence of renumbering them on a continuum, the user is safe. This is exactly what WTools does. Finally, continuous re-numbering is good for importing data into older versions of EEGLAB, otherwise importing would stop as soon as EEGLAB encounters numerical gaps.
+This choice is based on the following rationale. First, when one gets to import data into WTools, they must have already selected the segments they want to transform in the TF domain, meaning that all the other (noise-contaminated) segments must be already cut out. That's why numbers are not continuous. Thus, one is left with all the segments they want to analyse, and only those. Losing the original segment numbers is, therefore, no real damage. Second, segments are divided per experimental condition. As far as segments do not mix between conditions as a consequence of renumbering them on a continuum, the user is safe. This is exactly what WTools does. Finally, continuous re-numbering is good for importing data into older versions of EEGLAB, otherwise importing would stop as soon as EEGLAB encounters numerical gaps.
 
 ### Optional step: add new data to an existing project
 **Aims**: Add new data to the project as they come in. Optional.
@@ -188,9 +187,9 @@ Select subjects and conditions to analyse.
 
 Enter the settings for chopping the left and right edges of each epoch to cut out distortions introduced by the wavelet transformation. Here, the segment that we retain for later analysis includes 200 ms before and 1200 ms after stimulus onset, resulting in 1400 ms long segments. Given that the original segment lasted [-500 1500] ms, WTools will chop 300 ms at each edge of the epoch.
 
-Specify the pre-stimulus time window to perform baseline correction (here, 200 ms pre-stimulus window). Leave "No Baseline Correction" unticked to perform the correction.
+Specify the pre-stimulus time window to perform baseline correction (here, 200 ms pre-stimulus window). Leave "No Baseline Correction" unticked to perform the correction. Notice that, since we did not compute evoked oscillations during the previous processing step (Wavelet Transform), the "Evoked Oscillations" option is consequently disabled.
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/6562608e-bf04-48a6-8bcc-35db9213732f)
+<img width="450" alt="Screenshot 2024-06-26 at 17 30 25" src="https://github.com/cogdevtools/WTools/assets/139566403/da314e03-0ec3-49e6-a4e4-5661bd4e6177">
 
 Outputs will be saved into the subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder.
 
@@ -204,7 +203,7 @@ Select subjects to analyse.
 
 Compute the differences of interest. Differences to be computed are added to the list on the right. If you added a difference by mistake, you can select and delete it using the "Delete difference" button. Here, calculate the differences GD-GA and IDS-ADS:
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/a05ecafa-d042-4a9b-a5c1-dbbf28d482f4)
+<img width="731" alt="Screenshot 2024-06-26 at 17 36 56" src="https://github.com/cogdevtools/WTools/assets/139566403/70aecb4c-e7e0-4e2b-ae3c-277609bf0af6">
 
 Outputs will be saved into the subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder.
 
@@ -221,7 +220,7 @@ Tick "Use all processed subjects" to include all the available subjects (otherwi
 
 Tick "Compute per subject average (for std err plots)" to compute subject-specific averages. This will allow plotting across-participants' standard errors (see functions "Average + StdErr" and "Chans Avg + StdErr"). For each condition, WTools will store a file (with extension .ss) that contains the individual average for each participant, instead of the average of all participants (i.e. the grand average). Individual data are then used to plot the SE bars for a given condition in a time-frequency window.
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/deac7c52-62fb-470c-b853-ff4a0739dab8)
+<img width="325" alt="Screenshot 2024-06-26 at 17 39 01" src="https://github.com/cogdevtools/WTools/assets/139566403/f2d83eba-c4f8-43f2-a8cf-1c1225da751b">
 
 Select the conditions (and, if computed, the condition differences) for which WTools will calculate the grand average. You can select a subset or all (here, we click on "Select all").
 
@@ -374,7 +373,7 @@ The GUI follows the same logic as for 2D scalp maps (previous section). As an ex
 
 **Walkthrough**: Enter the desired time range (here, [200 400] ms) and frequency range (here, [30 40] Hz). Select the desired subjects and conditions (by default, all subjects and conditions are included).
 
-![image](https://github.com/cogdevtools/WTools/assets/139566403/bfd44abe-6517-4573-8567-e46c84d39d64)
+<img width="450" alt="Screenshot 2024-06-26 at 17 41 58" src="https://github.com/cogdevtools/WTools/assets/139566403/826b7fe1-404f-4a02-8ccc-95d56b1074e3">
 
 A text-tabulated file with the extracted values will be saved into the "Statistics" folder. Rows correspond to subjects, and columns correspond to conditions and channels (see headers).
 
@@ -388,7 +387,7 @@ A text-tabulated file with the extracted values will be saved into the "Statisti
 
 * **Configure**: define the general configuration settings of the toolbox. Note: you need to restart the toolbox to enable the changes.
 
-<img width="307" alt="Screenshot 2024-06-11 at 16 27 32" src="https://github.com/cogdevtools/WTools/assets/139566403/585b11f1-6ce4-4e62-9864-7ea245772451">
+<img width="504" alt="Screenshot 2024-06-26 at 17 44 03" src="https://github.com/cogdevtools/WTools/assets/139566403/10aec650-4557-41b4-9042-018f5d173864">
 
 * **Log level**: set the log level for the current MATLAB session. About log levels:
     * ERROR: prints errors only
