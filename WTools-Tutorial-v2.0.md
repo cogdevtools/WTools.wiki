@@ -22,9 +22,9 @@ For WTools to import a data file successfully, the file name must adhere to a sp
 | EEP |  `^(?<subject>\d+).*\.cnt$` | At least one digit + any character + '.cnt' | 12.cnt, 01 whatever 12.cnt |
 | EEGLab |  `^(?<subject>\d+).*\.set$` |  At least one digit + any character + '.set' | 12.set, 01_whatever.set |
 | EGI | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 12 1000.mat | 
-| BRV | `^(?<subject>\d+).*\..mat$` |  At least one digit + any character + '.mat' | 12.mat, 3whatver.mat |
+| BRV | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 3whatver.mat |
 
-The digits with which a file of any of the supported formats starts, represents the subject number, so make sure to not have 2 different data file with the same subject number.
+_The digits prefix represents the subject number, so make sure to not have 2 different data files with the same subject number._
 
 Notice that EEP is supported only on MS Windows.  
 
