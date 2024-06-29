@@ -19,7 +19,7 @@ For WTools to import a data file successfully, the file name must adhere to a sp
 
 | System | RegExp | Description | Examples |
 | --- | --- | --- | --- |
-| [EEP](https://www.ant-neuro.com/) |  `^(?<subject>\d+).*\.cnt$` | At least one digit + any character + '.cnt' | 12.cnt, 01 whatever 12.cnt |
+| [EEP](https://www.ant-neuro.com) |  `^(?<subject>\d+).*\.cnt$` | At least one digit + any character + '.cnt' | 12.cnt, 01 whatever 12.cnt |
 | [EEGLab](https://sccn.ucsd.edu/eeglab) |  `^(?<subject>\d+).*\.set$` |  At least one digit + any character + '.set' | 12.set, 01_whatever.set |
 | [EGI](https://www.egi.com/research-division/eeg-systems/geodesic-eeg-systems) | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 12 1000.mat | 
 | [BRV](https://brainvision.com/) | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 3whatver.mat |
