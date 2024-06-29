@@ -18,7 +18,7 @@ WTools depends on specific EEGLAB plugins for data importation. Each plugin is r
 For WTools to import a data file successfully, the file name must adhere to a specific format. For each supported acquisition system, the file name should align with the specified regular expressions:
 
 | System | RegExp | Description | Examples |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | EEP |  `^(?<subject>\d+).*\.cnt$` | At least one digit + any character + '.cnt' | 12.cnt, 01 whatever 12.cnt |
 | EEGLab |  `^(?<subject>\d+).*\.set$` |  At least one digit + any character + '.set' | 12.set, 01_whatever.set |
 | EGI | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 12 1000.mat | 
