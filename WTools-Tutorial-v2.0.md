@@ -17,12 +17,14 @@ WTools depends on specific EEGLAB plugins for data importation. Each plugin is r
 ### Data file name format
 For WTools to import a data file successfully, the file name must adhere to a specific format. For each supported acquisition system, the file name should align with the specified regular expressions:
 
-| System | RegExp | Examples |
+| System | RegExp | Description | Examples |
 | --- | --- | --- |
-| EEP |  `^.+_(?<subject>\d+)\.cnt$` | whatever_12.cnt, 123whater567_01.cnt |
-| EEGLab |  `^([^0-9]\|\d+[^0-9]+)*(?<subject>\d+)\.set$` | 01_whatever12.set, 11.set, abc_11.set |
-| EGI | `^(?<subject>\d+) .*\.mat$` | 30 whatever.mat, 12 1000.mat | 
-| BRV | `^(?<subject>\d+) .*\.mat$` | 12 whatever.mat, 01 .mat |
+| EEP |  `^(?<subject>\d+).*\.cnt$` | At least one digit + any character + '.cnt' | 12.cnt, 01 whatever 12.cnt |
+| EEGLab |  `^(?<subject>\d+).*\.set$` |  At least one digit + any character + '.set' | 12.set, 01_whatever.set |
+| EGI | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 12 1000.mat | 
+| BRV | `^(?<subject>\d+).*\..mat$` |  At least one digit + any character + '.mat' | 12.mat, 3whatver.mat |
+
+The digits with which a file of any of the supported formats starts, represents the subject number, so make sure to not have 2 different data file with the same subject number.
 
 Notice that EEP is supported only on MS Windows.  
 
