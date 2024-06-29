@@ -19,14 +19,13 @@ For WTools to import a data file successfully, the file name must adhere to a sp
 
 | System | RegExp | Description | Examples |
 | --- | --- | --- | --- |
-| EEP |  `^(?<subject>\d+).*\.cnt$` | At least one digit + any character + '.cnt' | 12.cnt, 01 whatever 12.cnt |
-| EEGLab |  `^(?<subject>\d+).*\.set$` |  At least one digit + any character + '.set' | 12.set, 01_whatever.set |
-| EGI | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 12 1000.mat | 
-| BRV | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 3whatver.mat |
+| [EEP](https://www.ant-neuro.com/) |  `^(?<subject>\d+).*\.cnt$` | At least one digit + any character + '.cnt' | 12.cnt, 01 whatever 12.cnt |
+| [EEGLab](https://sccn.ucsd.edu/eeglab) |  `^(?<subject>\d+).*\.set$` |  At least one digit + any character + '.set' | 12.set, 01_whatever.set |
+| [EGI](https://www.egi.com/research-division/eeg-systems/geodesic-eeg-systems) | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 12 1000.mat | 
+| [BRV](https://brainvision.com/) | `^(?<subject>\d+).*\.mat$` |  At least one digit + any character + '.mat' | 12.mat, 3whatver.mat |
 
-_The digits prefix represents the subject number, so make sure to not have 2 different data files with the same subject number._
-
-Notice that EEP is supported only on MS Windows.  
+- _The digits prefix represents the subject number, so avoid having 2 different data files with the same subject number._
+- _EEP is supported only on MS Windows._  
 
 ### Notes
 Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most frequently used channel location files in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices". It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.
