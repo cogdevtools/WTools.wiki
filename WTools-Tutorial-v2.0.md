@@ -126,7 +126,7 @@ Select which trials to analyze. Here, we select all trials so we leave the follo
 
 Data will be automatically imported into subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder. You can follow the progress in the MATLAB Command Window.
 
-### Notes:
+### Notes
 
 * You can always import additional subjects later (see "Subjects Manager" below).
 
@@ -269,7 +269,7 @@ Some of these involve multiple hierarchically organized figures. For instance, t
 | keyboard | any main figure | q key press | close all figures and sub-figures |
 | keyboard | any sub-figure | m key press | bring to front the relative main-figure | 
 
-Notes:
+### Notes
 * Please be aware that not all the controls mentioned above are universally applicable, as some may not be relevant for certain plots. 
 * On MacOS, keyboard controls seem to be functional only after clicking on the top of the window frame of a figure.
 * The main figure of certain plots are resizable but WTools will keep their original aspect ratio: that doesn't apply when a figure window switches to full-screen mode or is maximised.
