@@ -92,7 +92,15 @@ Confirm which subjects you want to import (here, we click on "Select all"):
 
 Select conditions. You can select a subset or all (here, we click on "Select all").
 
-Assign topoplot configuration (here, GSN-HydroCel-129.sfp) and spline configuration for 3D scalp maps (here, Infant-GSN-HydroCel-129.spl).
+Assign topoplot configuration. WTools offers several options (you can locate them in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices"). In this tutorial, the example dataset is from an EGI MEGSTIM system with 128 electrodes + vertex. Therefore, we select `GSN-HydroCel-129.sfp` already included in the "WTDevices" folder. Note that EGI datasets do not have standard channel labels. That is why we provide an EGI-specific configuration file.
+
+WTools includes a few more channel layouts:
+* `standard-10-5-cap385.elp`: standard labels (International 10-5 system) 385-channel layout, it can be used with any recording system with standard labels up to 385 channels
+* `ANT_23Ch.ced`: standard labels (International 10-20 system) 23-channel layout, specific for ANT recording system
+* `Biosemi_35Ch.sfp`: standard labels (International 10-20 system) 35-channel layout, specific for Biosemi recording system
+
+### Good practice
+It is best to preprocess your dataset(s) directly in EEGLab and save it in EEGLab format (.set), then import the EEGLab file(s) in WTools. If your data has standard labels, select `standard-10-5-cap385.elp` (compatible with any recording system) and it will automatically detect the available channels in your dataset. If data does not have standard labels or if not using GSN-HydroCel-129, the user must find a suitable layout for their recording system.
 
 Decide if you need to cut some channels (here we do, so click "Ok"):
 
@@ -360,11 +368,24 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 
 **Aims**: Plot one 3D scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. No possibility of scalp map series due to computational load.
 
-**Walkthrough**: Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
+**Walkthrough**: Select the spline configuration file (you need to select it only once per project, then it is saved in the project configuration settings). Here, we select `Infant-GSN-HydroCel-129.spl`. Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
 
 The GUI follows the same logic as for 2D scalp maps (previous section). As an example, we request the scalp map for time point [300] at frequency [35]:
 
 <img width="485" alt="Screenshot 2024-06-11 at 18 08 02" src="https://github.com/cogdevtools/WTools/assets/139566403/e38bf50c-12df-4a47-95b3-223221012dab">
+
+### Notes
+For adult data, you can select one the following configuration files:
+* `GSN-HydroCel-129.spl`: for 128-channel EGI MEGSTIM recording system
+* `ANT_23Ch.spl`: for 23-channel ANT recording system
+* `Biosemi_35Ch.spl`: for 35-channel Biosemi recording system
+
+For infant data, you can select one the following configuration files:
+* `Infant-GSN-HydroCel-129.spl`: for 128-channel EGI MEGSTIM recording system
+* `Infant-ANT_23Ch.spl`: for 23-channel ANT recording system
+* `Infant-Biosemi_35Ch.spl`: for 35-channel Biosemi recording system
+
+For all infant layouts, we provide a head model of a 9-month infant that has been derived from the [Neurodevelopmental MRI Database](https://jerlab.sc.edu/projects/neurodevelopmental-mri-database/) (file `ANTS9-0Months1-5T_head.nii.gz`). For head models of different developmental ages, the user must derive the head models themselves. Feel free to reach out for more information (see Contact details).
 
 # Statistics function
 
@@ -399,3 +420,13 @@ A text-tabulated file with the extracted values will be saved into the "Statisti
 Important: Here you control what is printed in the MATLAB Command Window for the current MATLAB session. Instead, "Project log level" (under "Configure window", see above) controls what is printed into the log file saved in the "Logs" folder. WTools creates a new log file every time you re-open a project.
 
 * **Help**: open the WTools wiki page.
+
+# Contact details
+
+Eugenio Parise  
+CIMeC, Center for Mind/Brain Sciences  
+University of Trento  
+Corso Bettini 31  
+38068, Rovereto, Italy  
+Telephone: +39 0464 808660  
+E-mail: [eugenio.parise@unitn.it](mailto:eugenio.parise@unitn.it)
