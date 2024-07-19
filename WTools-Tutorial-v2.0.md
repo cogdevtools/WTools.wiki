@@ -28,9 +28,7 @@ For WTools to import a data file successfully, the file name must adhere to a sp
 - _EEP is supported only on MS Windows._  
 
 ### Notes
-Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most frequently used channel location files in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices". It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.
-
-Furthermore, when importing data, you will need to choose a spline configuration file for 3D topography plots. Commonly used spline configuration files can also be found in the same folder (again, ensure the channel order is correct). Users have the option to create custom spline configuration files and include them in this folder for their specific requirements.    
+Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most frequently used channel location files in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices". It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.  
 
 ## Step 2: Prepare workspace and open GUI
 
@@ -368,9 +366,11 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 
 **Aims**: Plot one 3D scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. No possibility of scalp map series due to computational load.
 
-**Walkthrough**: Select the spline configuration file (you need to select it only once per project, then it is saved in the project configuration settings). Here, we select `Infant-GSN-HydroCel-129.spl`. Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
+**Walkthrough**: Select the spline configuration file (you need to select it only once per project, then it is saved in the project configuration settings). Here, we select `Infant-GSN-HydroCel-129.spl`.
 
-The GUI follows the same logic as for 2D scalp maps (previous section). As an example, we request the scalp map for time point [300] at frequency [35]:
+Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD"). The GUI follows the same logic as for 2D scalp maps (previous section). As an example, we request the scalp map for time point [300] at frequency [35]:
+
+<img width="379" alt="Screenshot 2024-07-19 at 12 26 16" src="https://github.com/user-attachments/assets/0ff00c6e-3f4f-4f59-a62b-21d7699825b0">
 
 <img width="485" alt="Screenshot 2024-06-11 at 18 08 02" src="https://github.com/cogdevtools/WTools/assets/139566403/e38bf50c-12df-4a47-95b3-223221012dab">
 
@@ -385,7 +385,7 @@ For infant data, you can select one the following configuration files:
 * `Infant-ANT_23Ch.spl`: for 23-channel ANT recording system
 * `Infant-Biosemi_35Ch.spl`: for 35-channel Biosemi recording system
 
-For all infant layouts, we provide a head model of a 9-month infant that has been derived from the [Neurodevelopmental MRI Database](https://jerlab.sc.edu/projects/neurodevelopmental-mri-database/) (file `ANTS9-0Months1-5T_head.nii.gz`). For head models of different developmental ages, the user must derive the head models themselves. Feel free to reach out for more information (see Contact details).
+For all infant layouts, we provide a head model of a 9-month infant that has been derived from the [Neurodevelopmental MRI Database](https://jerlab.sc.edu/projects/neurodevelopmental-mri-database/) (file `ANTS9-0Months1-5T_head.nii.gz`). For head models of different developmental ages, users have the option to create custom spline configuration files and include them in this folder for their specific requirements. Feel free to reach out for more information (see Contact details).
 
 # Statistics function
 
