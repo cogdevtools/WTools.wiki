@@ -1,8 +1,6 @@
 
 ***
-_Note: this document is outdated and only partially applies to WTools v2.0._
-
-_---->> Work in progress <<----_
+_Note: there's a [new version of WTools (v2.0)](https://github.com/cogdevtools/WTools/wiki/WTools-version-history) which is highly recommended.
 ***
 
 # Intro
