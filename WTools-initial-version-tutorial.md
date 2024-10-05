@@ -1,6 +1,6 @@
 
 ***
-_Note: there's a [new version of WTools (v2.0)](https://github.com/cogdevtools/WTools/wiki/WTools-version-history) which is highly recommended._
+_Note: there's a [new version of WTools (v2.0)](https://github.com/cogdevtools/WTools/wiki/WTools-v2.0-tutorial) which is highly recommended._
 ***
 
 # Intro
