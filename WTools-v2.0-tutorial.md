@@ -90,15 +90,51 @@ Confirm which subjects you want to import (here, we click on "Select all"):
 
 Select conditions. You can select a subset or all (here, we click on "Select all").
 
-Assign topoplot configuration. WTools offers several options (you can locate them in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices"). In this tutorial, the example dataset is from an EGI MEGSTIM system with 128 electrodes + vertex. Therefore, we select `GSN-HydroCel-129.sfp` already included in the "WTDevices" folder. Note that EGI datasets do not have standard channel labels. That is why we provide an EGI-specific configuration file.
+![image](https://github.com/user-attachments/assets/2318d358-3215-422e-b918-336d38b377a2)
 
-WTools includes a few more channel layouts:
-* `standard-10-5-cap385.elp`: standard labels (International 10-5 system) 385-channel layout, it can be used with any recording system with standard labels up to 385 channels
-* `ANT_23Ch.ced`: standard labels (International 10-20 system) 23-channel layout, specific for ANT recording system
-* `Biosemi_35Ch.sfp`: standard labels (International 10-20 system) 35-channel layout, specific for Biosemi recording system
+The following step is to confirm / update the channel locations layout that EEGLab automatically associates to the imported data or, if the data source system is EEGLab itself, has been assigned previously. WTools displays such layout and ask to accept/reject it: 
+
+![image](https://github.com/user-attachments/assets/787158bf-fc50-4f03-9f69-676e240610b1)
+
+![image](https://github.com/user-attachments/assets/3394b680-2316-48e6-b980-cd656fc00485)
+
+![image](https://github.com/user-attachments/assets/049dc45b-2a83-4751-bc07-5dfd31f71888)
+
+![image](https://github.com/user-attachments/assets/beef2b57-f9b0-47da-8e09-e42d22e9284b)
+
+The picture of the layout provides a qualitative description and does not show specific details like the values of the coordinates of each electrode. The title of the picture window, which indicates the name of the layout file, can however help in discriminating between layouts with the same set of channels but different coordinates.
+
+If you reject the layout, WTools proposes you to pick one from its pre-defined internal set. If you want to add your own layout to that set, you have to copy it in the package directory WTools/WTDevices/WTChannelsLayouts.
+
+Once you have made a selection, WTools performs some checks:
+- If the number of channels in the layout is minor than the number of channels in the data, the layout can't be applied and you'll be asked to select another one (or you can quit the import)
+- If the number of channels in the layout matches with the data, WTools applies the layout as it is.
+- If the number of channels is greater than the number of channels in the data, WTools proposes to adjust the layout.
+
+![image](https://github.com/user-attachments/assets/7a305aed-d21f-4738-9a2f-31fa08b2935a)
+
+![image](https://github.com/user-attachments/assets/ea21ab19-f3a7-4d9e-8b83-c433d0480785)
+
+If you accept to adjust the layout, you have 2 possibilities:
+1) You can let WTools do that automatically, by matching thelayout with the one already associated to the data, on the base of channels labels. Clearly this option does make sense only if the 2 layouts have the same "format".
+2) You can edit the layout and select which extra channels to prune.
+
+![image](https://github.com/user-attachments/assets/28b14059-ba0a-4f29-9116-1be39d99ea42)
+
+Whichever your choice, if the operation is successful, the edited layout is displayed for confirmation. If you accept it, it'll be saved in the _Support_ directory of your project. 
+
+***
+> _Note on importing data from EGI_: EEGlab removes the _Cz channel_ (or reference) automatically when it imports data from EGI. WTools reintroduces it (as 0 data) to allow channels re-referencing based on the channels average. 
+
+> WTools internal layouts set include:
+> * `GSN-HydroCel-129.sfp` 
+> * `Standard-10-5-Cap385.elp`: standard labels (International 10-5 system) 385-channel layout, it can be used with any recording system with standard labels up to 385 channels
+> * `ANT-23Ch.ced`: standard labels (International 10-20 system) 23-channel layout, specific for ANT recording system
+> * `Biosemi-35Ch.sfp`: standard labels (International 10-20 system) 35-channel layout, specific for Biosemi recording system
+***
 
 ### Good practice
-It is best to preprocess your dataset(s) directly in EEGLab and save it in EEGLab format (.set), then import the EEGLab file(s) in WTools. If your data has standard labels, select `standard-10-5-cap385.elp` (compatible with any recording system) and it will automatically detect the available channels in your dataset. If data does not have standard labels or if not using GSN-HydroCel-129, the user must find a suitable layout for their recording system.
+It is best to preprocess your dataset(s) directly in EEGLab and save it in EEGLab format (.set), then import the EEGLab file(s) in WTools. If your data has standard labels, select `Standard-10-5-Cap385.elp` (compatible with any recording system) and it will automatically detect the available channels in your dataset. If data does not have standard labels or if not using GSN-HydroCel-129, the user must find a suitable layout for their recording system.
 
 Decide if you need to cut some channels (here we do, so click "Ok"):
 
@@ -123,6 +159,8 @@ Select which trials to analyze. Here, we select all trials so we leave the follo
 <img width="417" alt="Screenshot 2024-06-06 at 16 43 02" src="https://github.com/cogdevtools/WTools/assets/139566403/a1164ba5-bc45-4438-8f07-f7a93c8c73c3">
 
 Data will be automatically imported into subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder. You can follow the progress in the MATLAB Command Window.
+
+> Notice that the import input settings might differ depending on the source data system. In the example above, trigger latency and trials range definition are specific to the import from EGI systems. 
 
 ### Notes
 
