@@ -1,11 +1,7 @@
+Here, we provide a step-by-step tutorial to download, install and execute [WTools v2.0](https://github.com/cogdevtools/WTools/tree/v2.0) 
 
-
-# Intro
-Here, we provide a step-by-step tutorial to execute the [WTools v2.0](https://github.com/cogdevtools/WTools/tree/v2.0) pipeline.
-
-Sample data belong to the following publication:
-
-> Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signals in 5-month-old infants. _PloS one, 8_(8), e72360. doi: 10.1371/journal.pone.0072360
+> Sample data belong to the following publication:
+> - Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signals in 5-month-old infants. _PloS one, 8_(8), e72360. doi: 10.1371/journal.pone.0072360 
 
 ***
 ### Download WTools
