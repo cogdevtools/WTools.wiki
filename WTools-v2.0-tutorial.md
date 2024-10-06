@@ -301,7 +301,7 @@ Select the conditions (and, if computed, the condition differences) for which WT
 
 Outputs will be saved into the "GrandAvg" subfolder of the "Analysis" folder.
 
-## Optional step: repeating/integrating the analysis
+## Optional step: repeat/integrate the analysis
 
 **Please read below if you need to re-run an analysis or incorporate new subject data into the same project.** 
 
