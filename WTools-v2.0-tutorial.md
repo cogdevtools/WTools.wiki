@@ -124,19 +124,24 @@ If you accept to adjust the layout, you have 2 possibilities:
 Whichever your choice, if the operation is successful, the edited layout is displayed for confirmation. If you accept it, it'll be saved in the _Support_ directory of your project. 
 
 ***
-> _Note on importing data from EGI_: EEGlab removes the _Cz channel_ (or reference) automatically when it imports data from EGI. WTools reintroduces it (as a 0 data channel) to allow channels re-referencing based on the average. 
+> ### Import from EGI
+> 
+> EEGlab removes the _Cz channel_ (or reference channel) automatically when it imports data from EGI. WTools reintroduces it (as a 0 data channel) to allow channels re-referencing based on the average. 
 ***
-> WTools internal layouts set include:
+> ### WTools internal layouts set
+>
 > * `GSN-HydroCel-129.sfp` 
 > * `Standard-10-5-Cap385.elp`: standard labels (International 10-5 system) 385-channel layout, it can be used with any recording system with standard labels up to 385 channels
 > * `ANT-23Ch.ced`: standard labels (International 10-20 system) 23-channel layout, specific for ANT recording system
 > * `Biosemi-35Ch.sfp`: standard labels (International 10-20 system) 35-channel layout, specific for Biosemi recording system
 ***
+> ### Good practice
+>
+> It is best to preprocess your dataset(s) directly in EEGLab and save it in EEGLab format (.set), then import the EEGLab file(s) in WTools.
+> If your data has standard labels, select `Standard-10-5-Cap385.elp` (compatible with any recording system) and it will automatically detect the available channels in your dataset. If data does not have standard labels or if not using GSN-HydroCel-129, the user must find a suitable layout for their recording system.
+***
 
-### Good practice
-It is best to preprocess your dataset(s) directly in EEGLab and save it in EEGLab format (.set), then import the EEGLab file(s) in WTools. If your data has standard labels, select `Standard-10-5-Cap385.elp` (compatible with any recording system) and it will automatically detect the available channels in your dataset. If data does not have standard labels or if not using GSN-HydroCel-129, the user must find a suitable layout for their recording system.
-
-Decide if you need to cut some channels (here we do, so click "Ok"):
+Once the channels layout has been assigned/accepted, you might want to cut some channels (here we do, so click "Ok"):
 
 <img width="266" alt="Screenshot 2024-06-06 at 16 29 04" src="https://github.com/cogdevtools/WTools/assets/139566403/e078939e-ea6b-488e-a1a5-805845116223">
 
@@ -149,6 +154,17 @@ Decide whether to perform re-referencing (here we do, so click "Ok"):
 Decide how to re-reference (here we re-reference to the average):
 
 <img width="271" alt="Screenshot 2024-06-06 at 16 34 06" src="https://github.com/cogdevtools/WTools/assets/139566403/d912ff8d-a990-4ddd-887b-8ab95907c266">
+
+***
+> ### Order of channels related operation
+> 
+> The operations related to the channels are performed in the following order
+> 1) Channels layout editing 
+> 2) Removal of unused channels
+> 3) Channels re-referencing
+>
+> That means, for example, that if you cut channel X from the data and later choose to apply a by channels average re-referencing, it won't be part of the channels average calculation. Or if you decide to re-reference based on a channels sub-set, it won't even appear in the list of channels you may select for that purpose. Particular attention must be payed to data imported from EGI systems, for which, as said before, the reference channel (_Cz channel_) is re-introduced by WTools on purpose to perform a proper by channels average re-referencing: you should avoid to cut this channel in such case.   
+***
 
 Enter trigger latency (here, 500 ms):
 
