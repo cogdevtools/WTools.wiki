@@ -13,7 +13,7 @@ Here, we provide a step-by-step tutorial to download, install and execute [WTool
 > 1) Install as standalone application
 >
 >     - Unzip the WTools package
->     - Run Matlab and from its console change directory to the WTools package
+>     - Run Matlab and from the command console change directory to the WTools package
 >     - Type _wtools_
 >
 > 2) Install as an EEGLab plugin
