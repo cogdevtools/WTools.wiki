@@ -20,7 +20,7 @@ Sample data belong to the following publication:
 >     - Run Matlab and from its console change directory to the WTools package
 >     - Type _wtools_
 >
-> 2) Install ss an EEGLab plugin
+> 2) Install as an EEGLab plugin
 >
 >     - Unzip the WTools package
 >     - Copy the unzipped package into the EEGLab plugins directory
