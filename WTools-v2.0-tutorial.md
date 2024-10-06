@@ -1,11 +1,36 @@
+
+
 # Intro
-Here, we provide a step-by-step tutorial to execute the WTools pipeline.
+Here, we provide a step-by-step tutorial to execute the [WTools v2.0](https://github.com/cogdevtools/WTools/tree/v2.0) pipeline.
 
 Sample data belong to the following publication:
 
-Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signals in 5-month-old infants. _PloS one, 8_(8), e72360. doi: 10.1371/journal.pone.0072360
+> Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signals in 5-month-old infants. _PloS one, 8_(8), e72360. doi: 10.1371/journal.pone.0072360
 
-# Project setting
+***
+### Download WTools
+> - Go to [WTools v2.0](https://github.com/cogdevtools/WTools/tree/v2.0) & click on _Download ZIP_
+>
+> ![image](https://github.com/user-attachments/assets/3589a5c4-a00a-40a1-b97b-ea91ac49d40c)
+### Install & execute WTools
+> Let's assume that Matlab is installed together with EEGLab (> 2019) and that the EEGLAb path has been added to the Matlab paths.
+> There are 2 ways to install and then execute WTools:
+>
+> 1) Install as standalone application
+>
+>     - Unzip the WTools package
+>     - Run Matlab and from its console change directory to the WTools package
+>     - Type _wtools_
+>
+> 2) Install ss an EEGLab plugin
+>
+>     - Unzip the WTools package
+>     - Copy the unzipped package into the EEGLab plugins directory
+>     - Run EEGlab     
+>     - From the EEGLab GUI navigate to _Tools->WTools_
+***
+
+# Create a new project
 
 ## Step 1: Prepare data
 
@@ -28,18 +53,12 @@ For WTools to import a data file successfully, the file name must adhere to a sp
 - _EEP is supported only on MS Windows._  
 
 ### Notes
-Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most frequently used channel location files in the "WTDevices" folder within the WTools directory at "./WTools/WTResources/WTDevices". It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.  
+Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most commonly used channel location files within the WTools package directory _WTResources/WTDevices/WTChannelsLayouts_. It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.  
 
 ## Step 2: Prepare workspace and open GUI
 
-Download and add the WTools folder to the EEGLAB plugin folder.
-
 Clean the existing variables in the MATLAB workspace:
 `clear; clc;`
-
-Add EEGLAB to the MATLAB path and open the EEGLAB GUI:
-`addpath('<your path to the eeglab main folder>');`
-`eeglab;`
 
 Then, you can run WTools either by typing the command `wtools` or via the EEGLAB GUI:
 
