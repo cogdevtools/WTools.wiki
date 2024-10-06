@@ -9,9 +9,7 @@ Sample data belong to the following publication:
 
 ***
 ### Download WTools
-> - Go to [WTools v2.0](https://github.com/cogdevtools/WTools/tree/v2.0) & click on _Download ZIP_
->
-> ![image](https://github.com/user-attachments/assets/3589a5c4-a00a-40a1-b97b-ea91ac49d40c)
+> - Click on [WTools v2.0 ZIP](https://github.com/cogdevtools/WTools/archive/refs/heads/v2.0.zip)
 ### Install & execute WTools
 > Let's assume that Matlab is installed together with EEGLab (> 2019) and that the EEGLAb path has been added to the Matlab paths.
 > There are 2 ways to install and then execute WTools:
