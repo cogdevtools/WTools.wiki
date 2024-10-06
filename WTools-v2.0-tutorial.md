@@ -446,19 +446,28 @@ Select individual data from the corresponding subject-specific subfolder or aver
 
 <img width="485" alt="Screenshot 2024-06-11 at 18 08 02" src="https://github.com/cogdevtools/WTools/assets/139566403/e38bf50c-12df-4a47-95b3-223221012dab">
 
-### Notes
-For adult data, you can select one the following configuration files:
-* `GSN-HydroCel-129.spl`: for 128-channel EGI MEGSTIM recording system
-* `ANT_23Ch.spl`: for 23-channel ANT recording system
-* `Biosemi_35Ch.spl`: for 35-channel Biosemi recording system
-
-For infant data, you can select one the following configuration files:
-* `Infant-GSN-HydroCel-129.spl`: for 128-channel EGI MEGSTIM recording system
-* `Infant-ANT_23Ch.spl`: for 23-channel ANT recording system
-* `Infant-Biosemi_35Ch.spl`: for 35-channel Biosemi recording system
-
-For all infant layouts, we provide a head model of a 9-month infant that has been derived from the [Neurodevelopmental MRI Database](https://jerlab.sc.edu/projects/neurodevelopmental-mri-database/) (file `ANTS9-0Months1-5T_head.nii.gz`). For head models of different developmental ages, users have the option to create custom spline configuration files and include them in this folder for their specific requirements. Feel free to reach out for more information (see Contact details).
-
+***
+> ### Available spline specifications
+>
+> For adult data, you can select one the following configuration files:
+> - _GSN-HydroCel-129.spl_: for 128-channels EGI MEGSTIM recording system
+> - _ANT-23Ch.spl_: for 23-channels ANT recording system
+> - _Biosemi_35Ch.spl_: for 35-channels Biosemi recording system
+>
+> For infant data, you can select one the following configuration files:
+> - _Infant-GSN-HydroCel-129.spl_: for 128-channels EGI MEGSTIM recording system
+> - _Infant-ANT-23Ch.spl_: for 23-channels ANT recording system
+> - _Infant-Biosemi-35Ch.spl_: for 35-channels Biosemi recording system
+>
+> For all infant layouts, we provide a head model of a 9-month infant that has been derived from the [Neurodevelopmental MRI Database (https://jerlab.sc.edu/projects/neurodevelopmental-mri-database/) (file `ANTS9-0Months1-5T_head.nii.gz`). For head models of different developmental ages, users have the option to create custom spline configuration files and include them in this folder for their specific requirements. Feel free to reach out for more information (see Contact details).
+>
+> ### Spline pairing
+> The spline files is paired with the imported data through the channels labels (from the channels layout). Prior to apply an spline file, WTools checks if it matches with the data channels layout. If some issues/differences are detected, a report is produced (together with a detailed log). If no channels match, the pairing is not possible and the spline is rejected. In other cases the spline has to be adjusted to fit the channels layout and you are asked to validate/accept the result of the correction applied:
+>
+> ![image](https://github.com/user-attachments/assets/3a0f28a1-a698-4186-a75c-c8716e16f9f0)
+> 
+> By inspecting the report and the log you can realise if you have possibly selected a wrong spline file. If so, you can choose another one. For example, in the example above, the selected spline matches only one data channel out of 125 and it's clearly an error.      
+***
 # Statistics function
 
 ## Export statistics
