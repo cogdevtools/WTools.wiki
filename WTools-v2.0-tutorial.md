@@ -102,9 +102,9 @@ The following step is to confirm / update the channel locations layout that EEGL
 
 ![image](https://github.com/user-attachments/assets/beef2b57-f9b0-47da-8e09-e42d22e9284b)
 
-The picture of the layout provides a qualitative description and does not show specific details like the values of the coordinates of each electrode. The title of the picture window, which indicates the name of the layout file, can however help in discriminating between layouts with the same set of channels but different coordinates.
+The picture of the layout provides a qualitative description and does not show specific details like the values of the coordinates of each electrode. The title of the picture, which indicates the name of the layout file, can however help in discriminating between layouts with the same set of channels but different coordinates. For data imported from a different source than EEGLab, EEGLab associates automatically a layout file, as mentioned before, so its name will refer to one of the layout embedded in EEGLab. When instead the data are imported from EEGLab, you might have already edited the channels layout and replaced it with your own: in such case, to avoid confusion, it's suggested to use different layout names from the ones used by EEGLab.
 
-If you reject the layout, WTools proposes you to pick one from its pre-defined internal set. If you want to add your own layout to that set, you have to copy it in the package directory WTools/WTDevices/WTChannelsLayouts.
+If you reject the layout, WTools asks you to pick one from its pre-defined internal set. If you want to add your own layout to that set, you have to copy it in the WTools package directory WTools/WTDevices/WTChannelsLayouts.
 
 Once you have made a selection, WTools performs some checks:
 - If the number of channels in the layout is minor than the number of channels in the data, the layout can't be applied and you'll be asked to select another one (or you can quit the import)
@@ -116,16 +116,16 @@ Once you have made a selection, WTools performs some checks:
 ![image](https://github.com/user-attachments/assets/ea21ab19-f3a7-4d9e-8b83-c433d0480785)
 
 If you accept to adjust the layout, you have 2 possibilities:
-1) You can let WTools do that automatically, by matching thelayout with the one already associated to the data, on the base of channels labels. Clearly this option does make sense only if the 2 layouts have the same "format".
-2) You can edit the layout and select which extra channels to prune.
+1) You can let WTools do that automatically, by matching the layout with the one already associated to the data, on the base of the channels labels. Clearly this option does make sense only if the 2 layouts have the same _format_. The operation is successful only when all the pre-assigned labels are matched in the new layout. The correspondence between the channels and the data is not modified in this case, but their position is updated with the one defined in the new layout.
+2) You can edit the layout and select which extra channels to prune. WTools displays the channels list and you are asked to make a selection. The relative order of the channels cannot be changed. In such case, the channels labels do not matter for the operation to be successful. The only factor that counts is the number of channels left after the pruning. The channels are then paired with the data through their correspondent index in the adjusted layout. So be careful: you can potentially remove any channel to reach the desired amount, therefore you must not make mistakes. 
 
 ![image](https://github.com/user-attachments/assets/28b14059-ba0a-4f29-9116-1be39d99ea42)
 
 Whichever your choice, if the operation is successful, the edited layout is displayed for confirmation. If you accept it, it'll be saved in the _Support_ directory of your project. 
 
 ***
-> _Note on importing data from EGI_: EEGlab removes the _Cz channel_ (or reference) automatically when it imports data from EGI. WTools reintroduces it (as 0 data) to allow channels re-referencing based on the channels average. 
-
+> _Note on importing data from EGI_: EEGlab removes the _Cz channel_ (or reference) automatically when it imports data from EGI. WTools reintroduces it (as a 0 data channel) to allow channels re-referencing based on the average. 
+***
 > WTools internal layouts set include:
 > * `GSN-HydroCel-129.sfp` 
 > * `Standard-10-5-Cap385.elp`: standard labels (International 10-5 system) 385-channel layout, it can be used with any recording system with standard labels up to 385 channels
@@ -160,8 +160,9 @@ Select which trials to analyze. Here, we select all trials so we leave the follo
 
 Data will be automatically imported into subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder. You can follow the progress in the MATLAB Command Window.
 
-> Notice that the import input settings might differ depending on the source data system. In the example above, trigger latency and trials range definition are specific to the import from EGI systems. 
-
+***
+> Notice that the required import settings might differ slightly depending on the source data system. In the example above, trigger latency and trials range definition are specific to the import from EGI systems. When importing from EEGLab, you are not asked to fill in such details.
+***
 ### Notes
 
 * You can always import additional subjects later (see "Subjects Manager" below).
