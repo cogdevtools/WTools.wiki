@@ -4,9 +4,9 @@ Here, we provide a step-by-step tutorial to download, install and execute [WTool
 > - Parise, E., & Csibra, G. (2013). Neural responses to multimodal ostensive signals in 5-month-old infants. _PloS one, 8_(8), e72360. doi: 10.1371/journal.pone.0072360 
 
 ***
-### Download WTools
+### Download
 > - Click on [WTools v2.0 ZIP](https://github.com/cogdevtools/WTools/archive/refs/heads/v2.0.zip)
-### Install & execute WTools
+### Installation & execution
 > Let's assume that Matlab is installed together with EEGLab (> 2019) and that the EEGLAb path has been added to the Matlab paths.
 > There are 2 ways to install and then execute WTools:
 >
@@ -24,7 +24,7 @@ Here, we provide a step-by-step tutorial to download, install and execute [WTool
 >     - From the EEGLab GUI navigate to _Tools->WTools_
 ***
 
-# Create a new project
+# Create a project
 
 ## Step 1: Prepare data
 
@@ -49,7 +49,7 @@ For WTools to import a data file successfully, the file name must adhere to a sp
 ### Notes
 Ensure that you are aware of the channel location file that corresponds to your data, as this information will be required during the data import process. You can locate some of the most commonly used channel location files within the WTools package directory _WTResources/WTDevices/WTChannelsLayouts_. It is important to verify that the order of the channel locations aligns with your data to avoid inaccuracies in your topographies.  
 
-## Step 2: Prepare workspace and open GUI
+## Step 2: prepare workspace and open GUI
 
 Clean the existing variables in the MATLAB workspace:
 `clear; clc;`
@@ -62,7 +62,7 @@ As a result, the WTools GUI will pop up:
 
 <img width="423" alt="Screenshot 2024-06-26 at 17 19 01" src="https://github.com/cogdevtools/WTools/assets/139566403/a22f7510-e94d-4d0a-b8fd-3e9a4621a199">
 
-## Step 3: Set the project
+## Step 3: set project name & location
 
 Note: Before this step, please be sure that the data to be imported are stored in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine (rely on EEGLAB guidelines). See section "Project setting / Step 1: Prepare data" for more information.
 
@@ -89,7 +89,7 @@ If you click "Ok", it will automatically launch the Import routine by asking you
 
 <img width="248" alt="Screenshot 2024-06-06 at 15 40 09" src="https://github.com/cogdevtools/WTools/assets/139566403/cccd1eef-81fd-4482-9487-739a8cfabd70">
 
-## Step 4: Import data
+## Step 4: import source data
 
 Either directly follow from the previous step or manually click on "**Import -> EEGLab**".
 
@@ -220,9 +220,9 @@ The list of available subjects will get longer as you import and analyze more su
 
 <img width="205" alt="Screenshot 2024-06-06 at 19 03 15" src="https://github.com/cogdevtools/WTools/assets/139566403/f625ccfe-fa28-446f-ab41-250195196f7a">
 
-# Signal processing functions
+# Signal processing
 
-## Step 1: Perform wavelet transformation
+## Step 1: wavelet transformation
 
 **Aims**: Compute wavelets at all desired frequencies. Perform continuous wavelet transformation by convolving the signals (each EEG channel, each epoch) with each wavelet. Average all transformed epochs for each channel.
 
@@ -252,7 +252,7 @@ Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" co
 * tim = time values for wavelet transformation
 * waveType = wavelet type
 
-## Step 2: Perform edge chopping and baseline correction
+## Step 2: edge chopping and baseline correction
 
 **Aims**: Chop the edges to cut out distortions. Calculate the baseline at each frequency (average amplitude of the specified pre-stimulus time window) and subtract it from the whole segment.
 
@@ -282,7 +282,7 @@ Compute the differences of interest. Differences to be computed are added to the
 
 Outputs will be saved into the subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder.
 
-## Step 4: Compute grand average
+## Step 4: grand average
 
 **Aims**: Perform grand average of all measures available (individual conditions, differences between conditions) across subjects. Possible only with two or more subjects.
 
@@ -311,7 +311,7 @@ For instance, if you opt to include new subjects in the analysis and conduct the
 
 While this process may be cumbersome and does not eliminate the possibility of inconsistencies, it serves as a deterrent against such practices. Experienced users who are willing to take the risk and find the WTools alerts bothersome can opt to disable some of them through the corresponding option in the application configuration (see "Application functions").
 
-# Plots functions
+# Plots
 
 WTools provides several types of plots to visualise the outcome of the analysis:
 
@@ -354,7 +354,7 @@ If you plot all channels in topographical arrangement (see below), you can hover
 
 <img width="933" alt="Screenshot 2024-06-07 at 19 15 44" src="https://github.com/cogdevtools/WTools/assets/139566403/3004a794-0ee2-4798-8ffd-b416efef6e7f">
 
-## Channels Average
+## Channels average
 
 **Aims**: Plot one time-frequency graph which is the average of the desired subset of channels.
 
@@ -368,7 +368,7 @@ Select the channels to average for the time-frequency graph. Here, we ask for th
 
 <img width="690" alt="Screenshot 2024-06-07 at 19 33 33" src="https://github.com/cogdevtools/WTools/assets/139566403/60c626d7-2cb0-44c1-b559-906a13047967">
 
-## Average + StdErr
+## Average + standard error
 
 **Aims**: Plot mean +/- SEM graph for all desired channels in a topographical arrangement for max 2 conditions.
 
@@ -378,7 +378,7 @@ Enter the time and frequency ranges of interest, and tick the box "Plot all chan
 
 <img width="452" alt="Screenshot 2024-06-10 at 14 53 16" src="https://github.com/cogdevtools/WTools/assets/139566403/fba617db-f574-4561-b779-45ebcea08b8a">
 
-## Chans Avg + StdErr
+## Channels average + standard error
 
 **Aims**: Plot mean +/- SEM graph which represents the average of the desired subset of channels for max 2 conditions.
 
@@ -394,7 +394,7 @@ Plotting two conditions on the same graph and looking at the difference between 
 
 <img width="690" alt="Screenshot 2024-06-10 at 15 18 31" src="https://github.com/cogdevtools/WTools/assets/139566403/b9b6f459-c758-4f3a-b9ad-ccbecafdec28">
 
-## 2D Scalp Maps
+## 2D scalp maps
 
 **Aims**: Plot one scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. Also plot a series of scalp maps, either for time or frequency series.
 
@@ -425,7 +425,7 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 <img width="635" alt="Screenshot 2024-06-10 at 18 25 58" src="https://github.com/cogdevtools/WTools/assets/139566403/fe35122a-9c86-4040-bd80-d2446ceb836d">
 <img width="862" alt="Screenshot 2024-06-11 at 18 03 11" src="https://github.com/cogdevtools/WTools/assets/139566403/e60c6fef-2232-4c33-8b81-fa6edb65f2c6">
 
-## 3D Scalp Maps
+## 3D scalp maps
 
 **Aims**: Plot one 3D scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. No possibility of scalp map series due to computational load.
 
@@ -458,9 +458,9 @@ Select individual data from the corresponding subject-specific subfolder or aver
 > 
 > By inspecting the report and the log you can realise if you have possibly selected a wrong spline file. If so, you can choose another one. For example, in the example above, the selected spline matches only one data channel out of 125 and it's clearly an error.      
 ***
-# Statistics function
+# Statistics
 
-## Export statistics
+## Data Export
 
 **Aims**: Extract numeric values for each desired subject, condition and channel, computing the average value both in a time range and in a frequency range (via a double average). Numbers are stored in a text-tabulated file (.tab) that can be treated by third-party statistical packages.
 
@@ -470,9 +470,9 @@ Select individual data from the corresponding subject-specific subfolder or aver
 
 A text-tabulated file with the extracted values will be saved into the "Statistics" folder. Rows correspond to subjects, and columns correspond to conditions and channels (see headers).
 
-# Application functions
+# Application control and configuration
 
-**Aims**: Configure and monitor WTools's functionalities
+**Aims**: Configure / monitor WTools
 
 * **Status**: check the status of the toolbox
     * IDLE: toolbox is ready to use
