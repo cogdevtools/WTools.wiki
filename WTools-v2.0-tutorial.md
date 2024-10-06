@@ -407,31 +407,26 @@ Plotting two conditions on the same graph and looking at the difference between 
 Here, we request the scalp map for time point [300] at frequency [35]: 
 
 <img width="635" alt="Screenshot 2024-06-10 at 17 47 23" src="https://github.com/cogdevtools/WTools/assets/139566403/eff237a9-fcac-4680-bd7b-74dcee8a5550">
-
 <img width="403" alt="Screenshot 2024-06-11 at 17 35 40" src="https://github.com/cogdevtools/WTools/assets/139566403/f7940031-8d3e-4902-a325-a26b485ef491">
 
 Here, we request the scalp map for the average of time points in range [250 350] at frequency [35]:
 
 <img width="635" alt="Screenshot 2024-06-10 at 18 21 08" src="https://github.com/cogdevtools/WTools/assets/139566403/80b1794b-7396-4814-8e72-db0d48dc6862">
-
 <img width="400" alt="Screenshot 2024-06-11 at 17 40 14" src="https://github.com/cogdevtools/WTools/assets/139566403/0f66ccb9-bf41-4f6a-82c9-81923a874ae0">
 
 Here, we request the scalp map for the average of frequencies in range [30 40] at time point [300]:
 
 <img width="631" alt="Screenshot 2024-06-10 at 18 22 13" src="https://github.com/cogdevtools/WTools/assets/139566403/72b9f5b7-e684-4a80-be48-27e10f063f37">
-
 <img width="401" alt="Screenshot 2024-06-11 at 17 42 37" src="https://github.com/cogdevtools/WTools/assets/139566403/c99eca96-d8f7-43e4-8306-87b9207c05fb">
 
 Here, we request a series of scalp maps for the time series [250:50:450] at a certain frequency [35]:
 
 <img width="635" alt="Screenshot 2024-06-10 at 18 23 49" src="https://github.com/cogdevtools/WTools/assets/139566403/d6de1403-0170-4f4d-9c7a-44fa4133877d">
-
 <img width="859" alt="Screenshot 2024-06-11 at 17 51 06" src="https://github.com/cogdevtools/WTools/assets/139566403/6a0c0efd-f083-4fe2-b02c-b9be62c2fdb3">
 
 Here, we request a series of scalp maps for the frequency series [25:5:50] at a certain time point [300]:
 
 <img width="635" alt="Screenshot 2024-06-10 at 18 25 58" src="https://github.com/cogdevtools/WTools/assets/139566403/fe35122a-9c86-4040-bd80-d2446ceb836d">
-
 <img width="862" alt="Screenshot 2024-06-11 at 18 03 11" src="https://github.com/cogdevtools/WTools/assets/139566403/e60c6fef-2232-4c33-8b81-fa6edb65f2c6">
 
 ## 3D Scalp Maps
@@ -443,7 +438,6 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD"). The GUI follows the same logic as for 2D scalp maps (previous section). As an example, we request the scalp map for time point [300] at frequency [35]:
 
 <img width="379" alt="Screenshot 2024-07-19 at 12 26 16" src="https://github.com/user-attachments/assets/0ff00c6e-3f4f-4f59-a62b-21d7699825b0">
-
 <img width="485" alt="Screenshot 2024-06-11 at 18 08 02" src="https://github.com/cogdevtools/WTools/assets/139566403/e38bf50c-12df-4a47-95b3-223221012dab">
 
 ***
