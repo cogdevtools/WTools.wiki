@@ -75,17 +75,13 @@ A confirmation window will pop up (please click "Ok"):
 
 <img width="717" alt="Screenshot 2024-06-06 at 15 25 48" src="https://github.com/cogdevtools/WTools/assets/139566403/76799ddd-c846-464b-bb78-d14d74de772d">
 
-The project folder (i.e. "TF_analysis") now contains three subfolders:
+The project folder (i.e. "TF_analysis") now contains four subfolders:
 * "Config": subfolder where WTools saves and updates all project settings;
 * "Import": subfolder where WTools imports the data to analyze. In this tutorial, you will import the sample data (i.e. "04 export.mat", "11  export.mat", "27 export.mat");
 * "Analysis": subfolder where WTools saves the imported data and stores all analysis outputs.
+* "Logs": subfolder where WTools saves log files (see section "Application control and configuration" for more information).
 
-WTools will ask if you need to import data:
-
-<img width="320" alt="Screenshot 2024-06-06 at 15 39 43" src="https://github.com/cogdevtools/WTools/assets/139566403/efca236e-eb9e-482c-9d3d-cc5134d6c229">
-
-If you click "Cancel", it will stop and go into IDLE mode.
-If you click "Ok", it will automatically launch the Import routine by asking you to select the correct format (here, EGI):
+WTools will then ask you to select the correct import format (here, EGI):
 
 <img width="248" alt="Screenshot 2024-06-06 at 15 40 09" src="https://github.com/cogdevtools/WTools/assets/139566403/cccd1eef-81fd-4482-9487-739a8cfabd70">
 
@@ -171,12 +167,12 @@ Decide how to re-reference (here we re-reference to the average):
 ***
 > ### Order of channels related operation
 > 
-> The operations related to the channels are performed in the following order
+> The operations related to the channels are performed in the following order:
 > 1) Channels layout editing 
 > 2) Removal of unused channels
 > 3) Channels re-referencing
 >
-> That means, for example, that if you cut channel X from the data and later choose to apply a by channels average re-referencing, it won't be part of the channels average calculation. Or if you decide to re-reference based on a channels sub-set, it won't even appear in the list of channels you may select for that purpose. Particular attention must be payed to data imported from EGI systems, for which, as said before, the reference channel (_Cz channel_) is re-introduced by WTools on purpose to perform a proper by channels average re-referencing: you should avoid to cut this channel in such case.   
+> Consequently, if you cut channel X from the data and later choose to apply a by channels average re-referencing, channel X will not be part of the channels average calculation. Moreover, if you decide to re-reference based on a channels sub-set, channel X will not even appear in the list of channels you may select for that purpose. Particular attention must be payed to data imported from EGI systems: as said before, the reference channel (_Cz channel_) is re-introduced by WTools on purpose to perform a proper by channels average re-referencing. Thus, you should avoid cutting this channel in such case.   
 ***
 
 Enter trigger latency (here, 500 ms):
@@ -344,7 +340,7 @@ Some of these involve multiple hierarchically organized figures. For instance, t
 
 **Aims**: Plot time-frequency graphs for all desired channels in a topographical arrangement.
 
-**Walkthrough**: Select individual data from the corresponding subject-specific folder or average group data from the "GrandAvg" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
+**Walkthrough**: Select individual data files from the corresponding subject-specific folder or average group data files from the "GrandAvg" folder (here, we select file "04_GD_bc-avWT.mat").
 
 Enter the time and frequency ranges of interest, set the plot scale, tick the box "Draw contours" if you want the plot to show contours, tick the box "Plot all channels" if you want to plot the time-frequency graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select): 
 
@@ -358,7 +354,7 @@ If you plot all channels in topographical arrangement (see below), you can hover
 
 **Aims**: Plot one time-frequency graph which is the average of the desired subset of channels.
 
-**Walkthrough**: Select individual data from the corresponding subject-specific folder or average group data from the "GrandAvg" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
+**Walkthrough**: Select individual data files from the corresponding subject-specific folder or average group data files from the "GrandAvg" folder (here, we select file "04_GD_bc-avWT.mat").
 
 Enter the time and frequency ranges of interest, set the plot scale, and tick the box "Draw contours" if you want the plot to show contours:
 
@@ -398,7 +394,7 @@ Plotting two conditions on the same graph and looking at the difference between 
 
 **Aims**: Plot one scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. Also plot a series of scalp maps, either for time or frequency series.
 
-**Walkthrough**: Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD").
+**Walkthrough**: Select individual data files from the corresponding subject-specific folder or average group data files from the "GrandAvg" folder (here, we select file "04_GD_bc-avWT.mat").
 
 Here, we request the scalp map for time point [300] at frequency [35]: 
 
@@ -452,11 +448,12 @@ Select individual data from the corresponding subject-specific subfolder or aver
 > For all infant layouts, we provide a head model of a 9-month infant that has been derived from the [Neurodevelopmental MRI Database (https://jerlab.sc.edu/projects/neurodevelopmental-mri-database/) (file `ANTS9-0Months1-5T_head.nii.gz`). For head models of different developmental ages, users have the option to create custom spline configuration files and include them in this folder for their specific requirements. Feel free to reach out for more information (see Contact details).
 >
 > ### Spline pairing
-> The spline files is paired with the imported data through the channels labels (from the channels layout). Prior to apply an spline file, WTools checks if it matches with the data channels layout. If some issues/differences are detected, a report is produced (together with a detailed log). If no channels match, the pairing is not possible and the spline is rejected. In other cases the spline has to be adjusted to fit the channels layout and you are asked to validate/accept the result of the correction applied:
+>
+> The spline file is paired with the imported data through the channels labels (from the channels layout). Before applying a spline file, WTools checks whether it fits the data channels layout. If some issues or differences are detected, a report is produced (together with a detailed log). If no channels match, the pairing is not possible and the spline is rejected. In other cases the spline has to be adjusted to fit the channels layout and you are asked to validate/accept the result of the correction applied:
 >
 > ![image](https://github.com/user-attachments/assets/3a0f28a1-a698-4186-a75c-c8716e16f9f0)
 > 
-> By inspecting the report and the log you can realise if you have possibly selected a wrong spline file. If so, you can choose another one. For example, in the example above, the selected spline matches only one data channel out of 125 and it's clearly an error.      
+> By inspecting the report and the log file, you can realize if you have possibly selected a wrong spline file. If so, you can choose another one. In the example above, the selected spline matches only one data channel out of 125, so it is clearly an error.      
 ***
 # Statistics
 
