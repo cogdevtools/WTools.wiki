@@ -179,7 +179,7 @@ Enter trigger latency (here, 500 ms):
 
 <img width="373" alt="Screenshot 2024-06-06 at 16 41 52" src="https://github.com/cogdevtools/WTools/assets/139566403/56c2fae0-0b9b-4de8-94cf-49dbccbf7e7c">
 
-Select which trials to analyze. Here, we select all trials so we leave the following as it is (note: this functionality may be dismissed in future releases of WTools):
+Select which trials to analyze. By default, all trials are considered. However, the user can specify a subset of trials or even a specific single trial. Here, we select all trials so we leave the following as it is:
 
 <img width="417" alt="Screenshot 2024-06-06 at 16 43 02" src="https://github.com/cogdevtools/WTools/assets/139566403/a1164ba5-bc45-4438-8f07-f7a93c8c73c3">
 
