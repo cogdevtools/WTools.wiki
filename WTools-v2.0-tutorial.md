@@ -177,11 +177,11 @@ Decide how to re-reference (here we re-reference to the average):
 
 Enter trigger latency (here, 500 ms):
 
-<img width="373" alt="Screenshot 2024-06-06 at 16 41 52" src="https://github.com/cogdevtools/WTools/assets/139566403/56c2fae0-0b9b-4de8-94cf-49dbccbf7e7c">
+<img width="290" alt="Screenshot 2025-02-25 at 10 13 29" src="https://github.com/user-attachments/assets/0ce8ca41-8ddb-4a8e-b8d3-a001825f0702" />
 
 Select which trials to analyze. By default, all trials are considered. However, the user can specify a subset of trials or even a specific single trial. Here, we select all trials so we leave the following as it is:
 
-<img width="417" alt="Screenshot 2024-06-06 at 16 43 02" src="https://github.com/cogdevtools/WTools/assets/139566403/a1164ba5-bc45-4438-8f07-f7a93c8c73c3">
+<img width="336" alt="Screenshot 2025-02-25 at 09 57 14" src="https://github.com/user-attachments/assets/7fe674c2-dba9-4e75-95cd-e12b2569afc1" />
 
 Data will be automatically imported into subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder. You can follow the progress in the MATLAB Command Window.
 
