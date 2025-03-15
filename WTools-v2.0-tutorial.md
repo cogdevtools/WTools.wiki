@@ -224,7 +224,7 @@ The list of available subjects will get longer as you import and analyze more su
 
 **Walkthrough**: Click on "**Wavelet Transform**".
 
-<img width="997" alt="Screenshot 2024-06-06 at 19 13 54" src="https://github.com/user-attachments/assets/19d5ca16-ceb6-4068-b2f4-91bfb5c84116">
+<img width="997" alt="Wavelet Transform" src="https://github.com/user-attachments/assets/19d5ca16-ceb6-4068-b2f4-91bfb5c84116">
 
 
 Enter the settings for the wavelet transformation. Here, process the entire temporal window that is available (from -500 ms to 1498 ms, in steps of 1 ms) in the frequency range between 10 Hz and 90 Hz (in steps of 1 Hz) of all available channels and epochs. 
@@ -267,6 +267,8 @@ Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" co
 
 ## Step 2: edge chopping and baseline correction
 
+<img width="450" alt="Edge chopping & baseline correction" src="https://github.com/user-attachments/assets/92f2d167-0d04-4aa0-a586-28d282a50d85">
+
 **Aims**: Chop the edges to cut out distortions. Calculate the baseline at each frequency (average amplitude of the specified pre-stimulus time window) and subtract it from the whole segment.
 
 **Walkthrough**: Click on "**Chop & Baseline**".
@@ -276,8 +278,6 @@ Select subjects and conditions to analyse.
 Enter the settings for chopping the left and right edges of each epoch to cut out distortions introduced by the wavelet transformation. Here, the segment that we retain for later analysis includes 200 ms before and 1200 ms after stimulus onset, resulting in 1400 ms long segments. Given that the original segment lasted [-500 1500] ms, WTools will chop 300 ms at each edge of the epoch.
 
 Specify the pre-stimulus time window to perform baseline correction (here, 200 ms pre-stimulus window). Leave "No Baseline Correction" unticked to perform the correction. Notice that, since we did not compute evoked oscillations during the previous processing step (Wavelet Transform), the "Evoked Oscillations" option is consequently disabled.
-
-<img width="450" alt="Screenshot 2024-06-26 at 17 30 25" src="https://github.com/cogdevtools/WTools/assets/139566403/da314e03-0ec3-49e6-a4e4-5661bd4e6177">
 
 Outputs will be saved into the subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder.
 
