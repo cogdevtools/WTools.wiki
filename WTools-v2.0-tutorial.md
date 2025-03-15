@@ -406,9 +406,12 @@ Notice that although the dimension detail is always appended, when the label con
 
 Enter the time and frequency ranges of interest, set the plot scale, tick the box "Draw contours" if you want the plot to show contours, tick the box "Plot all channels" if you want to plot the time-frequency graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select): 
 
-If you plot all channels in topographical arrangement (see below), you can hover your cursor over the individual graphs and see the corresponding channel label highlighted in red in the top right corner of the figure. You can also click on any graph to see it pop up in a zoomed-in window.
+If you plot all channels in topographical arrangement (see below), you can hover your cursor over the individual graphs and see the corresponding channel label highlighted in red in the top right corner of the figure. 
 
-<img width="933" alt="Screenshot 2024-06-07 at 19 15 44" src="https://github.com/cogdevtools/WTools/assets/139566403/3004a794-0ee2-4798-8ffd-b416efef6e7f">
+<img width="933" alt="Average plots panoramic" src="https://github.com/cogdevtools/WTools/assets/139566403/3004a794-0ee2-4798-8ffd-b416efef6e7f">
+
+You can also click on any graph to see it pop up in a zoomed-in window.
+<img width="560" alt="Average plots particular" src="https://github.com/user-attachments/assets/937f5745-a579-444a-8693-9bf85bc740b4">
 
 ## Channels average
 
