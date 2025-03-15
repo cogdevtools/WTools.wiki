@@ -224,6 +224,9 @@ The list of available subjects will get longer as you import and analyze more su
 
 **Walkthrough**: Click on "**Wavelet Transform**".
 
+<img width="997" alt="Screenshot 2024-06-06 at 19 13 54" src="https://github.com/user-attachments/assets/19d5ca16-ceb6-4068-b2f4-91bfb5c84116">
+
+
 Enter the settings for the wavelet transformation. Here, process the entire temporal window that is available (from -500 ms to 1498 ms, in steps of 1 ms) in the frequency range between 10 Hz and 90 Hz (in steps of 1 Hz) of all available channels and epochs. 
 
 _**Edge padding**_ should not be normally performed if you have designed your protocol correctly, so the relative field should be left as by default. However, in case you need to apply some padding, check here below the *FWHM/2* button functionality which brings essential information to make a proper choice of the padding size.
@@ -243,8 +246,6 @@ Above the _Wavelet Cycles_ field, there's a button: _**FWHM/2**_. Press it to ge
 > 
 > Notice that prior to perform the transform the DC component is removed from the signals.
 ***
-
-<img width="997" alt="Screenshot 2024-06-06 at 19 13 54" src="https://github.com/cogdevtools/WTools/assets/139566403/c8ab8fb8-29b9-440f-8d71-88b7ca63ea0a">
 
 Once the transform params have been defined, proceed by:
 
