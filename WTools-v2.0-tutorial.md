@@ -446,9 +446,15 @@ Select the channels to average for the time-frequency graph. Here, we ask for th
 
 **Walkthrough**: Select mean +/- SEM data (.ss files) from the "GrandAvg" subfolder of the "Analysis" folder (here, we select "GD_bc-avWT.ss").
 
-<img width="448" alt="Channels AVG params" src="https://github.com/user-attachments/assets/6ccc6908-92b9-4f0c-843f-afd6ad15f19d">
+<img width="448" alt="AVG + SE params" src="https://github.com/user-attachments/assets/6ccc6908-92b9-4f0c-843f-afd6ad15f19d">
 
-Enter the time and frequency ranges of interest, and tick the box "Plot all channels" if you want to plot the mean +/- SEM graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select).
+Enter the time and frequency ranges of interest, and tick the box "Plot all channels" if you want to plot the mean +/- SEM graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select). Here we selected all channels and files "GD_bc-avWT.ss" and "GA_bc-avWT.ss":
+
+<img width="992" alt="AVG + SE plot panoramic" src="https://github.com/user-attachments/assets/2f1d7679-31af-46fe-93df-d121b4fe75d5">
+
+Below the detail for channel 35:
+
+<img width="992" alt="AVG + SE plot" src="https://github.com/user-attachments/assets/dec7729d-1d11-4bdf-b3e4-504862c70e7b">
 
 ***
 > ### Plot Decibel: note 
