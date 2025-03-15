@@ -389,16 +389,22 @@ The possible dimensions:
 |[μV²]|The power of the transform|Transform parameters|
 
 Notice that although the dimension detail is always appended, when the label contains dB or (Ratio) it refers to the original signal prior to the application of the baseline normalisation or the calculation of the Decibel.  
- 
+
+***
+> ### Plot grayed parameters
+> 
+> You may notice that some checkbox in the plots parameters selection dialogs are grayed and cannot be modified. Such parameters are simply meant to remind the user of the previous choices that have been made during the processing: in fact, so far there can only be one single configuration active for such parameters, per analysis session. Possibly, in the future, they might become accessible and allow to choose the relative option. Unfortunately, currently, that's not possible due to intrinsic limitations of WTools. 
+***
+
 ## Average
 
 **Aims**: Plot time-frequency graphs for all desired channels in a topographical arrangement.
 
 **Walkthrough**: Select individual data files from the corresponding subject-specific folder or average group data files from the "GrandAvg" folder (here, we select file "04_GD_bc-avWT.mat").
 
-Enter the time and frequency ranges of interest, set the plot scale, tick the box "Draw contours" if you want the plot to show contours, tick the box "Plot all channels" if you want to plot the time-frequency graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select): 
+<img width="558" alt="Average plot parameters" src="https://github.com/user-attachments/assets/a47b1ae5-d967-450c-b57d-4adbf90b714f">
 
-<img width="558" alt="Screenshot 2024-06-07 at 19 17 39" src="https://github.com/cogdevtools/WTools/assets/139566403/d06adfa1-9093-43d7-8d44-f9d2b71bad8b">
+Enter the time and frequency ranges of interest, set the plot scale, tick the box "Draw contours" if you want the plot to show contours, tick the box "Plot all channels" if you want to plot the time-frequency graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select): 
 
 If you plot all channels in topographical arrangement (see below), you can hover your cursor over the individual graphs and see the corresponding channel label highlighted in red in the top right corner of the figure. You can also click on any graph to see it pop up in a zoomed-in window.
 
