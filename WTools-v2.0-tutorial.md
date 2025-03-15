@@ -392,7 +392,7 @@ Notice that although the dimension detail is always appended, when the label con
 
 ***
 > ### Plots Decibel option: important note!
-> All plots include the option for visualising data in Decibel. Converting the data into Decibel requires to calculate the log10, then multiply it by 10 or 20 depending on if working with the power or the amplitude of the signals. The wavelet transformed data, might well assume values <= 0 (especially after a baseline subtraction operation), hence, in order to be apply the log10, it might be necessary to SHIFT the signal by adding the minimum constant (DC component) which makes it positive. In such eventuality, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legenda. You will usually see a label like _**DC Shift: <some value>**_. So be aware of what you are looking at. 
+> All plots include the option for visualising data in Decibel. Converting the data into Decibel requires to calculate the log10, then multiply it by 10 or 20 depending on if working with the power or the amplitude of the signals. The processed data, might well assume values <= 0 (especially after a baseline subtraction operation), hence, in order to apply the log10, it might be necessary to SHIFT the signals by adding the minimum constant (DC component) which makes them positive. In such eventuality, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legenda. You will usually see a label like _**DC Shift: <some value>**_. So be aware of what you are looking at. 
 >
 ***
 
