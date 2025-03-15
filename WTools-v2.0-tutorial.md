@@ -358,6 +358,16 @@ Some of these involve multiple hierarchically organized figures. For instance, t
 * On MacOS, keyboard controls seem to be functional only after clicking on the top of the window frame of a figure.
 * The main figure of certain plots are resizable but WTools will keep their original aspect ratio: that doesn't apply when a figure window switches to full-screen mode or is maximised.
 
+***
+
+For plots that exhibit a color bar, WTools provides a convenient way to adjust the relative scale edges through 2 sliders appearing normally to the right of the colormap axes (for 3D scalp map plot, they are on the left of the scalp axes). Such plot also include an extra panel on the top with 3 buttons with the letters **I**, **W** and **D**. Such buttons control the ranges of the sliders:
+- I button: set the ranges to the initial value defined by the user
+- W button: set the ranges to the WTools guess (usually large enough)
+- D button: set the ranges accordingly to the data range
+You can see an example here below:
+
+<img width="558" alt="Slidebars example" src="https://github.com/user-attachments/assets/98503630-633d-4d5b-b57b-d22b12a13a48">
+  
 ## Average
 
 **Aims**: Plot time-frequency graphs for all desired channels in a topographical arrangement.
