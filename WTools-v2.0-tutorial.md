@@ -360,7 +360,7 @@ Some of these involve multiple hierarchically organized figures. For instance, t
 
 ***
 
-For plots that exhibit a color bar, WTools provides a convenient way to adjust the relative scale edges through 2 sliders appearing normally to the right of the colormap axes (for 3D scalp map plot, they are on the left of the scalp axes). Such plot also include an extra panel on the top with 3 buttons with the letters **I**, **W** and **D**. Such buttons control the ranges of the sliders:
+For plots that exhibit a color bar, WTools provides a convenient way to adjust the relative scale edges through 2 sliders appearing normally to the right of the colormap axes (for the 3D scalp map plot, they are placed to the left of the scalp axes). Such plots also include an extra panel on the top of the figure with 3 buttons labelled with the letters **I**, **W** and **D**. They control the ranges of the sliders:
 - I button: set the ranges to the initial value defined by the user
 - W button: set the ranges to the WTools guess (usually large enough)
 - D button: set the ranges accordingly to the data range
