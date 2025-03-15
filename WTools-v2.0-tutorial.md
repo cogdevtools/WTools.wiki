@@ -454,7 +454,7 @@ Enter the time and frequency ranges of interest, and tick the box "Plot all chan
 
 Below the detail for channel 35:
 
-<img width="992" alt="AVG + SE plot" src="https://github.com/user-attachments/assets/dec7729d-1d11-4bdf-b3e4-504862c70e7b">
+<img width="452" alt="AVG + SE plot" src="https://github.com/user-attachments/assets/dec7729d-1d11-4bdf-b3e4-504862c70e7b">
 
 ***
 > ### Plot Decibel: note 
