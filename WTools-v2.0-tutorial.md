@@ -475,7 +475,7 @@ Select the channels to average for the mean +/- SEM graph. Here, we ask for the 
 
 Plotting two conditions on the same graph and looking at the difference between their SE bars helps to highlight likely significant effects. For example, if the SE bars of the two conditions do not overlap between 250 and 350 ms in the frequency range 20-50 Hz on frontal channels, it suggests that there might be a statistically significant difference there.
 
-<img width="690" alt="Channels AVG + SE plot" src="https://github.com/user-attachments/assets/cbc10ea7-de4c-4dcc-80b4-e7ca215011aa">
+<img width="452" alt="Channels AVG + SE plot" src="https://github.com/user-attachments/assets/cbc10ea7-de4c-4dcc-80b4-e7ca215011aa">
 
 ***
 > ### Plot Decibel: note 
