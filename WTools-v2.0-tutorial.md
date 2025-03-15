@@ -391,6 +391,12 @@ The possible dimensions:
 Notice that although the dimension detail is always appended, when the label contains dB or (Ratio) it refers to the original signal prior to the application of the baseline normalisation or the calculation of the Decibel.  
 
 ***
+> ### Plots Decibel option: important note!
+> All plots include the option for visualising data in Decibel. Converting the data into Decibel requires to calculate the log10, then multiply it by 10 or 20 depending on if working with the power or the amplitude of the signals. The wavelet transformed data, might well assume values <= 0 (especially after a baseline subtraction operation), hence, in order to be apply the log10, it might be necessary to SHIFT the signal by adding the minimum constant (DC component) which makes it positive. In such eventuality, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legenda. You will usually see a label like _**DC Shift: <some value>**_. So be aware of what you are looking at. 
+>
+***
+
+***
 > ### Plot grayed parameters
 > 
 > You may notice that some checkbox in the plots parameters selection dialogs are grayed and cannot be modified. Such parameters are simply meant to remind the user of the previous choices that have been made during the processing: in fact, so far there can only be one single configuration active for such parameters, per analysis session. Possibly, in the future, they might become accessible and allow to choose the relative option. Unfortunately, currently, that's not possible due to intrinsic limitations of WTools. 
@@ -411,6 +417,7 @@ If you plot all channels in topographical arrangement (see below), you can hover
 <img width="933" alt="Average plots panoramic" src="https://github.com/cogdevtools/WTools/assets/139566403/3004a794-0ee2-4798-8ffd-b416efef6e7f">
 
 You can also click on any graph to see it pop up in a zoomed-in window.
+
 <img width="560" alt="Average plots particular" src="https://github.com/user-attachments/assets/937f5745-a579-444a-8693-9bf85bc740b4">
 
 ## Channels average
