@@ -411,12 +411,16 @@ Enter the time and frequency ranges of interest, set the plot scale, tick the bo
 
 If you plot all channels in topographical arrangement (see below), you can hover your cursor over the individual graphs and see the corresponding channel label highlighted in red in the top right corner of the figure. 
 
-<img width="933" alt="Average plots panoramic" src="https://github.com/cogdevtools/WTools/assets/139566403/3004a794-0ee2-4798-8ffd-b416efef6e7f">
+<img width="933" alt="Average plots panoramic" src="https://github.com/user-attachments/assets/8d5f31a8-ebf5-4834-aef8-0d2e64662531">
 
 You can also click on any graph to see it pop up in a zoomed-in window.
 
 <img width="560" alt="Average plots particular" src="https://github.com/user-attachments/assets/937f5745-a579-444a-8693-9bf85bc740b4">
 
+***
+> ### Plot Decibel: note 
+> A DC shift, if necessary, is applied on a per channel base.
+***
 ## Channels average
 
 **Aims**: Plot one time-frequency graph which is the average of the desired subset of channels.
@@ -431,6 +435,11 @@ Select the channels to average for the time-frequency graph. Here, we ask for th
 
 <img width="690" alt="Screenshot 2024-06-07 at 19 33 33" src="https://github.com/cogdevtools/WTools/assets/139566403/60c626d7-2cb0-44c1-b559-906a13047967">
 
+***
+> ### Plot Decibel: note 
+> A DC shift, if necessary, is applied on a global base, after the calculation of the average across channels.
+***
+
 ## Average + standard error
 
 **Aims**: Plot mean +/- SEM graph for all desired channels in a topographical arrangement for max 2 conditions.
@@ -440,6 +449,11 @@ Select the channels to average for the time-frequency graph. Here, we ask for th
 Enter the time and frequency ranges of interest, and tick the box "Plot all channels" if you want to plot the mean +/- SEM graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select):
 
 <img width="452" alt="Screenshot 2024-06-10 at 14 53 16" src="https://github.com/cogdevtools/WTools/assets/139566403/fba617db-f574-4561-b779-45ebcea08b8a">
+
+***
+> ### Plot Decibel: note 
+> A DC shift, if necessary, is calculated (on a global base) and applied separately for the average and the standard error, after averaging across frequencies.
+***
 
 ## Channels average + standard error
 
@@ -456,6 +470,11 @@ Select the channels to average for the mean +/- SEM graph. Here, we ask for the 
 Plotting two conditions on the same graph and looking at the difference between their SE bars helps to highlight likely significant effects. For example, if the SE bars of the two conditions do not overlap between 250 and 350 ms in the frequency range 20-50 Hz on frontal channels, it suggests that there might be a statistically significant difference there.
 
 <img width="690" alt="Screenshot 2024-06-10 at 15 18 31" src="https://github.com/cogdevtools/WTools/assets/139566403/b9b6f459-c758-4f3a-b9ad-ccbecafdec28">
+
+***
+> ### Plot Decibel: note 
+> A DC shift, if necessary, is calculated (on a global base) and applied separately for the average and the standard error, after averaging across channels and frequencies.
+***
 
 ## 2D scalp maps
 
