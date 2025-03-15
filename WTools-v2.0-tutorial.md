@@ -374,7 +374,7 @@ The label of the relevant axis is formatted to provide as many information as po
 
 |Token|Description|Dependency|
 |-----|-----------|----------|
-|EO|Evoked Oscillations|Transform paramaters|
+|EO|Evoked Oscillations|Transform parameters|
 |Pw|Power|Transform paramaters|
 |BS|Baseline Subtraction only|Baseline correction & chopping parameters|
 |BN|Baseline Normalisation only|baseline correction & chopping parameters|
@@ -383,10 +383,10 @@ The label of the relevant axis is formatted to provide as many information as po
 |dB|Decibel|Plot parameters|
 
 The possible dimensions:
-|Dimension|Description|
-|----------|-----------|
-|[μV]|The module (amplitude) of the transform|
-|[μV²]|The power of the transform|
+|Dimension|Description|Dependency|
+|---------|-----------|----------|
+|[μV]|The module (amplitude) of the transform|Transform parameters|
+|[μV²]|The power of the transform|Transform parameters|
 
 Notice that although the dimension detail is always appended, when the label contains dB or (Ratio) it refers to the original signal prior to the application of the baseline normalisation or the calculation of the Decibel.  
  
