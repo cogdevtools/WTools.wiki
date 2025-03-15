@@ -366,7 +366,7 @@ For plots that exhibit a color bar, WTools provides a convenient way to adjust t
 - D button: set the ranges accordingly to the data range
 You can see an example here below:
 
-<img width="558" alt="Slidebars example" src="https://github.com/user-attachments/assets/98503630-633d-4d5b-b57b-d22b12a13a48">
+<img width="452" alt="Slidebars example" src="https://github.com/user-attachments/assets/98503630-633d-4d5b-b57b-d22b12a13a48">
 
 ***
 
@@ -415,7 +415,7 @@ If you plot all channels in topographical arrangement (see below), you can hover
 
 You can also click on any graph to see it pop up in a zoomed-in window.
 
-<img width="560" alt="Average plots particular" src="https://github.com/user-attachments/assets/937f5745-a579-444a-8693-9bf85bc740b4">
+<img width="452" alt="Average plots particular" src="https://github.com/user-attachments/assets/937f5745-a579-444a-8693-9bf85bc740b4">
 
 ***
 > ### Plot Decibel: note 
@@ -433,7 +433,7 @@ Enter the time and frequency ranges of interest, set the plot scale, and tick th
 
 Select the channels to average for the time-frequency graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2 respectively. See the output below:
 
-<img width="690" alt="Screenshot 2024-06-07 at 19 33 33" src="https://github.com/user-attachments/assets/94990f95-f920-4cfa-877a-0dc7fd554dee">
+<img width="452" alt="Screenshot 2024-06-07 at 19 33 33" src="https://github.com/user-attachments/assets/94990f95-f920-4cfa-877a-0dc7fd554dee">
 
 ***
 > ### Plot Decibel: note 
