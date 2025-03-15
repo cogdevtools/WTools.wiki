@@ -427,13 +427,13 @@ You can also click on any graph to see it pop up in a zoomed-in window.
 
 **Walkthrough**: Select individual data files from the corresponding subject-specific folder or average group data files from the "GrandAvg" folder (here, we select file "04_GD_bc-avWT.mat").
 
-Enter the time and frequency ranges of interest, set the plot scale, and tick the box "Draw contours" if you want the plot to show contours:
+<img width="562" alt="Channels average plot panoramic" src="https://github.com/user-attachments/assets/94ef1224-3dc5-4cd7-8f3a-7f6979f90f9f">
 
-<img width="562" alt="Screenshot 2024-06-07 at 19 32 19" src="https://github.com/cogdevtools/WTools/assets/139566403/edf24b6f-77ee-4aec-812b-a9183370f857">
+Enter the time and frequency ranges of interest, set the plot scale, and tick the box "Draw contours" if you want the plot to show contours:
 
 Select the channels to average for the time-frequency graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2 respectively. See the output below:
 
-<img width="690" alt="Screenshot 2024-06-07 at 19 33 33" src="https://github.com/cogdevtools/WTools/assets/139566403/60c626d7-2cb0-44c1-b559-906a13047967">
+<img width="690" alt="Screenshot 2024-06-07 at 19 33 33" src="https://github.com/user-attachments/assets/94990f95-f920-4cfa-877a-0dc7fd554dee">
 
 ***
 > ### Plot Decibel: note 
