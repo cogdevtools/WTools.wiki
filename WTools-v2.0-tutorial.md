@@ -273,11 +273,11 @@ Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" co
 
 **Walkthrough**: Click on "**Chop & Baseline**".
 
-Select subjects and conditions to analyse.
-
 Enter the settings for chopping the left and right edges of each epoch to cut out distortions introduced by the wavelet transformation. Here, the segment that we retain for later analysis includes 200 ms before and 1200 ms after stimulus onset, resulting in 1400 ms long segments. Given that the original segment lasted [-500 1500] ms, WTools will chop 300 ms at each edge of the epoch.
 
 Specify the pre-stimulus time window to perform baseline correction (here, 200 ms pre-stimulus window). Leave "No Baseline Correction" unticked to perform the correction. Notice that, since we did not compute evoked oscillations during the previous processing step (Wavelet Transform), the "Evoked Oscillations" option is consequently disabled.
+
+Select subjects and conditions to analyse.
 
 Outputs will be saved into the subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder.
 
@@ -287,11 +287,11 @@ Outputs will be saved into the subject-specific subfolders (here: "04", "11", "2
 
 **Walkthrough**: Click on "**Conditions Difference**".
 
-Select subjects to analyse.
+<img width="731" alt="Conditions difference" src="https://github.com/user-attachments/assets/f530e76a-9e2f-4911-ada7-31d361e8d014">
 
 Compute the differences of interest. Differences to be computed are added to the list on the right. If you added a difference by mistake, you can select and delete it using the "Delete difference" button. Here, calculate the differences GD-GA and IDS-ADS:
 
-<img width="731" alt="Screenshot 2024-06-26 at 17 36 56" src="https://github.com/cogdevtools/WTools/assets/139566403/70aecb4c-e7e0-4e2b-ae3c-277609bf0af6">
+Select subjects to analyse.
 
 Outputs will be saved into the subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder.
 
