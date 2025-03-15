@@ -275,7 +275,11 @@ Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" co
 
 Enter the settings for chopping the left and right edges of each epoch to cut out distortions introduced by the wavelet transformation. Here, the segment that we retain for later analysis includes 200 ms before and 1200 ms after stimulus onset, resulting in 1400 ms long segments. Given that the original segment lasted [-500 1500] ms, WTools will chop 300 ms at each edge of the epoch.
 
-Specify the pre-stimulus time window to perform baseline correction (here, 200 ms pre-stimulus window). Leave "No Baseline Correction" unticked to perform the correction. Notice that, since we did not compute evoked oscillations during the previous processing step (Wavelet Transform), the "Evoked Oscillations" option is consequently disabled.
+You have the possibility to perform a baseline correction by checking either of both of _**Baseline Subtraction**_ and _**Baseline Normalisation**_. In such case, you must define the pre-stimulus time window for the estimation of the baseline (here, 200 ms pre-stimulus window). The baseline correction refers to the temporal domain of the signals prior to the chopping. Depending on the selection the signals (power or module of the transform depending on your initial choice of the transform parameters) are
+
+- subtracted of the baseline
+- divided by the baseline
+- both 
 
 Select subjects and conditions to analyse.
 
