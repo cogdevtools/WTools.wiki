@@ -446,9 +446,9 @@ Select the channels to average for the time-frequency graph. Here, we ask for th
 
 **Walkthrough**: Select mean +/- SEM data (.ss files) from the "GrandAvg" subfolder of the "Analysis" folder (here, we select "GD_bc-avWT.ss").
 
-Enter the time and frequency ranges of interest, and tick the box "Plot all channels" if you want to plot the mean +/- SEM graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select):
+<img width="448" alt="Channels AVG params" src="https://github.com/user-attachments/assets/6ccc6908-92b9-4f0c-843f-afd6ad15f19d">
 
-<img width="452" alt="Screenshot 2024-06-10 at 14 53 16" src="https://github.com/cogdevtools/WTools/assets/139566403/fba617db-f574-4561-b779-45ebcea08b8a">
+Enter the time and frequency ranges of interest, and tick the box "Plot all channels" if you want to plot the mean +/- SEM graph for all channels in topographical arrangement (otherwise, WTools will ask which channels you want to select).
 
 ***
 > ### Plot Decibel: note 
@@ -461,15 +461,15 @@ Enter the time and frequency ranges of interest, and tick the box "Plot all chan
 
 **Walkthrough**: Select mean +/- SEM data (.ss files) from the "GrandAvg" subfolder of the "Analysis" folder (here, we select "GD_bc-avWT.ss" and "GA_bc-avWT.ss").
 
-Enter the time and frequency ranges of interest.
+<img width="448" alt="Channels AVG + SE params" src="https://github.com/user-attachments/assets/d9c60385-589b-435a-b3a5-2f01f9630503">
 
-<img width="448" alt="Screenshot 2024-06-10 at 15 07 49" src="https://github.com/cogdevtools/WTools/assets/139566403/806b1b00-6170-42d9-a5d9-31e32abe6dd2">
+Enter the time and frequency ranges of interest.
 
 Select the channels to average for the mean +/- SEM graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2 respectively.
 
 Plotting two conditions on the same graph and looking at the difference between their SE bars helps to highlight likely significant effects. For example, if the SE bars of the two conditions do not overlap between 250 and 350 ms in the frequency range 20-50 Hz on frontal channels, it suggests that there might be a statistically significant difference there.
 
-<img width="690" alt="Screenshot 2024-06-10 at 15 18 31" src="https://github.com/cogdevtools/WTools/assets/139566403/b9b6f459-c758-4f3a-b9ad-ccbecafdec28">
+<img width="690" alt="Channels AVG + SE plot" src="https://github.com/user-attachments/assets/cbc10ea7-de4c-4dcc-80b4-e7ca215011aa">
 
 ***
 > ### Plot Decibel: note 
