@@ -267,19 +267,20 @@ Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" co
 
 ## Step 2: edge chopping and baseline correction
 
-<img width="450" alt="Edge chopping & baseline correction" src="https://github.com/user-attachments/assets/92f2d167-0d04-4aa0-a586-28d282a50d85">
-
 **Aims**: Chop the edges to cut out distortions. Calculate the baseline at each frequency (average amplitude of the specified pre-stimulus time window) and subtract it from the whole segment.
 
 **Walkthrough**: Click on "**Chop & Baseline**".
 
+<img width="450" alt="Edge chopping & baseline correction" src="https://github.com/user-attachments/assets/92f2d167-0d04-4aa0-a586-28d282a50d85">
+
+
 Enter the settings for chopping the left and right edges of each epoch to cut out distortions introduced by the wavelet transformation. Here, the segment that we retain for later analysis includes 200 ms before and 1200 ms after stimulus onset, resulting in 1400 ms long segments. Given that the original segment lasted [-500 1500] ms, WTools will chop 300 ms at each edge of the epoch.
 
-You have the possibility to perform a baseline correction by checking either of both of _**Baseline Subtraction**_ and _**Baseline Normalisation**_. In such case, you must define the pre-stimulus time window for the estimation of the baseline (here, 200 ms pre-stimulus window). The baseline correction refers to the temporal domain of the signals prior to the chopping. Depending on the selection the signals (power or module of the transform depending on your initial choice of the transform parameters) are
+You have the possibility to perform a baseline correction by checking either of both of _**Baseline Subtraction**_ and _**Baseline Normalisation**_. In such case, you must define the pre-stimulus time window for the estimation of the baseline (here, 200 ms pre-stimulus window). The baseline correction refers to the temporal domain of the signals prior to the chopping. Depending on the selection, the signals whether power or module of the transform (depending on your initial choice of the transform parameters) are
 
 - subtracted of the baseline
-- divided by the baseline
-- both 
+- divided by the absolute value of the baseline
+- both (first subtracted then divided)  
 
 Select subjects and conditions to analyse.
 
@@ -307,12 +308,12 @@ Note: make sure to perform the grand average after you have imported and analyze
 
 **Walkthrough**: Click on "**Grand Average**".
 
+<img width="325" alt="Grand average" src="https://github.com/user-attachments/assets/a953f001-ccec-454c-aeb3-4cde2ac96559">
+
 Enter the settings for the grand average.
 Tick "Use all processed subjects" to include all the available subjects (otherwise WTools will ask to select which subjects must be included).
 
 Tick "Compute per subject average (for std err plots)" to compute subject-specific averages. This will allow plotting across-participants' standard errors (see functions "Average + StdErr" and "Chans Avg + StdErr"). For each condition, WTools will store a file (with extension .ss) that contains the individual average for each participant, instead of the average of all participants (i.e. the grand average). Individual data are then used to plot the SE bars for a given condition in a time-frequency window.
-
-<img width="325" alt="Screenshot 2024-06-26 at 17 39 01" src="https://github.com/cogdevtools/WTools/assets/139566403/f2d83eba-c4f8-43f2-a8cf-1c1225da751b">
 
 Select the conditions (and, if computed, the condition differences) for which WTools will calculate the grand average. You can select a subset or all (here, we click on "Select all").
 
