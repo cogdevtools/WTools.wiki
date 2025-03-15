@@ -394,8 +394,6 @@ Notice that although the dimension detail is always appended, when the label con
 > ### Plots Decibel option: important note!
 > All plots include the option for visualising data in Decibel. Converting the data into Decibel requires to calculate the log10, then multiply it by 10 or 20 depending on if working with the power or the amplitude of the signals. The processed data, might well assume values <= 0 (especially after a baseline subtraction operation), hence, in order to apply the log10, it might be necessary to SHIFT the signals by adding the minimum constant (DC component) which makes them positive. In such eventuality, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legenda. You will usually see a label like **DC Shift: {_some number_}**. So be aware of what you are looking at. 
 ***
-
-***
 > ### Plot grayed parameters
 > 
 > You may notice that some checkbox in the plots parameters selection dialogs are grayed and cannot be modified. Such parameters are simply meant to remind the user of the previous choices that have been made during the processing: in fact, so far there can only be one single configuration active for such parameters, per analysis session. Possibly, in the future, they might become accessible and allow to choose the relative option. Unfortunately, currently, that's not possible due to intrinsic limitations of WTools. 
