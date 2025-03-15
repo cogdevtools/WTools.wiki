@@ -370,21 +370,21 @@ You can see an example here below:
 
 ***
 
-The label of relevant axis is formatted to provide as many information as possible about what's being visualised. That depends on the options of the processing which have been selected in the previous steps. The label is dot separated string of tokens followed by [_dimension_] details. The possible token are:
+The label of the relevant axis is formatted to provide as many information as possible about what's being visualised. That depends on the options of the processing selected in the previous steps. The label is a dot separated string of tokens followed by a [_dimension_] detail. The possible tokens are:
 
 - EO     : Evoked Oscillations (Transform paramaters)
 - Pw     : Power (Transform paramaters)
 - BS     : Baseline Subtraction only applied (baseline correction & chopping parameters)
 - BN     : Baseilne Normalisation only applied  (baseline correction & chopping parameters)
 - BSN    : Baseline Subtraction & Normalisation applied  (baseline correction & chopping parameters)
-- (Ratio): Adimensional measure (in case of BN for example, yet the [_dimension_] detail is still appended)
+- (Ratio): Adimensional measure (like in case of BN, yet the [_dimension_] detail is still appended)
 - dB     : Decibel (when the user choose to plot Decibel)
 
 The possible dimensions:
 - [μV]   : for the module (amplitude) of the transform
-- [μV²]  : for power of the transform
+- [μV²]  : for the power of the transform
 
-Again notice that although the dimension detail is always appended, when the label contains dB or (Ratio) it refers to the original signal nature, prior to the baseline normalisation or the calculation of the Decibel.  
+Again, notice that although the dimension detail is always appended, when the label contains dB or (Ratio) it refers to the original signal prior to the application of the baseline normalisation or the calculation of the Decibel.  
  
 ## Average
 
