@@ -394,7 +394,7 @@ Notice that although the dimension detail is always appended, when the label con
 > ### Plots Decibel option: important note!
 > All plots include the option for visualising data in Decibel. Converting the data into Decibel requires to calculate the log10, then multiply it by 10 or 20 depending on if working with the power or the amplitude of the signals. The processed data, might well assume values <= 0 (especially after a baseline subtraction operation), hence, in order to apply the log10, it might be necessary to SHIFT the signals by adding the minimum constant (DC component) which makes them positive. In such eventuality, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legenda. You will usually see a label like **DC Shift: {_some number_}**. So be aware of what you are looking at. 
 ***
-> ### Plot grayed parameters
+> ### Plots grayed parameters
 > 
 > You may notice that some checkbox in the plots parameters selection dialogs are grayed and cannot be modified. Such parameters are simply meant to remind the user of the previous choices that have been made during the processing: in fact, so far there can only be one single configuration active for such parameters, per analysis session. Possibly, in the future, they might become accessible and allow to choose the relative option. Unfortunately, currently, that's not possible due to intrinsic limitations of WTools. 
 ***
@@ -419,7 +419,7 @@ You can also click on any graph to see it pop up in a zoomed-in window.
 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if necessary, is applied on a per channel base.
+> A DC shift, if necessary, is calculated and applied on a per channel base.
 ***
 ## Channels average
 
@@ -437,7 +437,7 @@ Select the channels to average for the time-frequency graph. Here, we ask for th
 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if necessary, is applied on a global base, after the calculation of the average across channels.
+> A DC shift, if necessary, is calculate and applied on a global base, after the calculation of the average across channels.
 ***
 
 ## Average + standard error
@@ -516,6 +516,14 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 <img width="631" alt="2D scalp maps plot 5" src="https://github.com/user-attachments/assets/f6d6730f-dcaa-4032-a41a-78d0c79bd1df">
 <img width="452" alt="2D scalp maps plot 5 detail" src="https://github.com/user-attachments/assets/cb29974b-93ee-421b-b9d1-4db40e07081d">
 
+***
+> ### Plot Decibel: note 
+> A DC shift, if necessary, it is calculated and applied depending on the definition of the times and frequencies plot parameters:
+> - in case of time series, on a per time base after average across the frequency range
+> - in case of frequency series, on a per frequency base after average across the time range
+> - in case of no series, on a global base, after average across time and frequency range 
+***
+
 ## 3D scalp maps
 
 **Aims**: Plot one 3D scalp map, corresponding to various possibilities: one time point at one certain frequency; average of time points at a certain frequency; average of a frequency range at one time point. No possibility of scalp map series due to computational load.
@@ -526,6 +534,11 @@ Select individual data from the corresponding subject-specific subfolder or aver
 
 <img width="379" alt="3D scalp maps params" src="https://github.com/user-attachments/assets/e3342cac-57b2-4929-b30c-7760e5ce1ba4">
 <img width="485" alt="3D scalp maps plot" src="https://github.com/user-attachments/assets/0e306484-3642-47cf-afb9-b0b712561e16">
+
+***
+> ### Plot Decibel: note 
+> A DC shift, if necessary, is calculated and applied on a global base.
+***
 
 ***
 > ### Available spline specifications
