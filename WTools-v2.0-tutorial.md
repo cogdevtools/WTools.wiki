@@ -524,8 +524,9 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 
 Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD"). The GUI follows the same logic as for 2D scalp maps (previous section). As an example, we request the scalp map for time point [300] at frequency [35]:
 
-<img width="379" alt="Screenshot 2024-07-19 at 12 26 16" src="https://github.com/user-attachments/assets/0ff00c6e-3f4f-4f59-a62b-21d7699825b0">
-<img width="485" alt="Screenshot 2024-06-11 at 18 08 02" src="https://github.com/cogdevtools/WTools/assets/139566403/e38bf50c-12df-4a47-95b3-223221012dab">
+<img width="379" alt="3D scalp maps params" src="https://github.com/user-attachments/assets/3feb6e7a-374b-4f8a-8f26-c99e714fdfed">
+
+<img width="485" alt="3D scalp maps plot" src="https://github.com/user-attachments/assets/37d1663b-2d0d-4890-af6a-6b7026dec724">
 
 ***
 > ### Available spline specifications
