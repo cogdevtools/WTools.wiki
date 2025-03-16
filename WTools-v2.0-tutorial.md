@@ -488,30 +488,35 @@ Plotting two conditions on the same graph and looking at the difference between 
 
 **Walkthrough**: Select individual data files from the corresponding subject-specific folder or average group data files from the "GrandAvg" folder (here, we select file "04_GD_bc-avWT.mat").
 
-Here, we request the scalp map for time point [300] at frequency [35]: 
+<img width="635" alt="2D scalp maps params 1" src="https://github.com/user-attachments/assets/414a0ceb-dc9c-4c67-9ce1-db5c1df66978">
 
-<img width="635" alt="Screenshot 2024-06-10 at 17 47 23" src="https://github.com/cogdevtools/WTools/assets/139566403/eff237a9-fcac-4680-bd7b-74dcee8a5550">
-<img width="403" alt="Screenshot 2024-06-11 at 17 35 40" src="https://github.com/cogdevtools/WTools/assets/139566403/f7940031-8d3e-4902-a325-a26b485ef491">
+And we request the scalp map for time point [300] at frequency [35]: 
+
+![image](https://github.com/user-attachments/assets/9b198148-27ea-4e5a-a506-758630a4d5d4)
+
+<img width="403" alt="2D scalp maps plot 1" src="https://github.com/user-attachments/assets/9b198148-27ea-4e5a-a506-758630a4d5d4">
 
 Here, we request the scalp map for the average of time points in range [250 350] at frequency [35]:
 
-<img width="635" alt="Screenshot 2024-06-10 at 18 21 08" src="https://github.com/cogdevtools/WTools/assets/139566403/80b1794b-7396-4814-8e72-db0d48dc6862">
-<img width="400" alt="Screenshot 2024-06-11 at 17 40 14" src="https://github.com/cogdevtools/WTools/assets/139566403/0f66ccb9-bf41-4f6a-82c9-81923a874ae0">
+<img width="631" alt="2D scalp maps params 2" src="https://github.com/user-attachments/assets/67f11892-c7a5-4106-b1c2-43e78b8b3b01">
+<img width="401" alt="2D scalp maps plot 2" src="https://github.com/user-attachments/assets/3190ae16-5aae-402d-982a-69f36074e47f">
 
 Here, we request the scalp map for the average of frequencies in range [30 40] at time point [300]:
 
-<img width="631" alt="Screenshot 2024-06-10 at 18 22 13" src="https://github.com/cogdevtools/WTools/assets/139566403/72b9f5b7-e684-4a80-be48-27e10f063f37">
-<img width="401" alt="Screenshot 2024-06-11 at 17 42 37" src="https://github.com/cogdevtools/WTools/assets/139566403/c99eca96-d8f7-43e4-8306-87b9207c05fb">
+<img width="631" alt="2D scalp maps params 3" src="https://github.com/user-attachments/assets/876df0eb-4337-4b5f-b359-9c960ce29037">
+<img width="401" alt="2D scalp maps plot 3" src="https://github.com/user-attachments/assets/bdaa5e4d-a78e-40c7-a24e-cf3709267abc">
 
-Here, we request a series of scalp maps for the time series [250:50:450] at a certain frequency [35]:
+Here, we request a series of scalp maps for the time series [200:10:250] at a certain frequency [35] and we inspect specifically the 200ms time by clicking on the relative image in the main plot:
 
-<img width="635" alt="Screenshot 2024-06-10 at 18 23 49" src="https://github.com/cogdevtools/WTools/assets/139566403/d6de1403-0170-4f4d-9c7a-44fa4133877d">
-<img width="859" alt="Screenshot 2024-06-11 at 17 51 06" src="https://github.com/cogdevtools/WTools/assets/139566403/6a0c0efd-f083-4fe2-b02c-b9be62c2fdb3">
+<img width="631" alt="2D scalp maps params 4" src="https://github.com/user-attachments/assets/732f44ea-db95-45e6-a885-af5a3418f080">
+<img width="401" alt="2D scalp maps plot 4" src="https://github.com/user-attachments/assets/78673d32-4441-4cab-9cb2-1d8a240b4e2d">
+<img width="401" alt="2D scalp maps plot detail" src="https://github.com/user-attachments/assets/461bcfb8-c748-43d5-9f0d-6c4cd51156c7">
 
-Here, we request a series of scalp maps for the frequency series [25:5:50] at a certain time point [300]:
+Here, we request a series of scalp maps for the frequency series [25:5:50] at a certain time point [300] and we inspect specifically the 25Hz frequence by clicking on the relative image in the main plot:
 
-<img width="635" alt="Screenshot 2024-06-10 at 18 25 58" src="https://github.com/cogdevtools/WTools/assets/139566403/fe35122a-9c86-4040-bd80-d2446ceb836d">
-<img width="862" alt="Screenshot 2024-06-11 at 18 03 11" src="https://github.com/cogdevtools/WTools/assets/139566403/e60c6fef-2232-4c33-8b81-fa6edb65f2c6">
+<img width="631" alt="2D scalp maps params 5" src="https://github.com/user-attachments/assets/b4fa088a-7743-4663-a4a1-4bfffe05754b">
+<img width="401" alt="2D scalp maps plot 5" src="https://github.com/user-attachments/assets/f6d6730f-dcaa-4032-a41a-78d0c79bd1df">
+<img width="401" alt="2D scalp maps plot 5 detail" src="https://github.com/user-attachments/assets/cb29974b-93ee-421b-b9d1-4db40e07081d">
 
 ## 3D scalp maps
 
