@@ -521,7 +521,7 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 > A DC shift, if necessary, it is calculated and applied depending on the definition of the times and frequencies plot parameters:
 > - in case of time series, on a per time base after average across the frequency range
 > - in case of frequency series, on a per frequency base after average across the time range
-> - in case of no series, on a global base, after average across time and frequency range 
+> - in case of no series, on a global base, after average across frequency and time range 
 ***
 
 ## 3D scalp maps
@@ -579,7 +579,7 @@ A text-tabulated file with the extracted values will be saved into the "Statisti
 
 **Aims**: Configure / monitor WTools 
 
-On the main panel applicatino:
+On the main application panel:
 
 * **Log level**: set the log level for the current MATLAB session. About log levels:
     * ERROR: prints errors only
@@ -599,7 +599,7 @@ On the main panel applicatino:
 
 ***
 > ### Note on the log level settings
-> ith the log level control in the main panel you select the level of detail of what is printed in the MATLAB command console, during the current WTools session. Instead, with _**Project log**_ and  _**Project log level**_ (see picture above) you control whether the log is persisted in the **Logs** project sub-directory and its level of detail (independently from the console level). WTools creates a new log file every time a project is opened or created.
+> With the log level control in the main panel you select the level of detail of what is printed in the MATLAB command console, during the current WTools session. Instead, with _**Project log**_ and  _**Project log level**_ in the application configuration panel (see picture above) you control whether the log is persisted in the **Logs** project sub-directory and its level of detail (independently from the console level). WTools creates a new log file every time a project is opened or created.
 ***
 
 # Contact details
