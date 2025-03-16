@@ -458,7 +458,7 @@ Below the detail for channel 35:
 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if necessary, is calculated (on a global base) and applied separately for the average and the standard error, after averaging across frequencies.
+> A per channel DC shift, if required, is calculated and applied separately for the average and the standard error, after averaging across frequencies. 
 ***
 
 ## Channels average + standard error
@@ -479,7 +479,7 @@ Plotting two conditions on the same graph and looking at the difference between 
 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if necessary, is calculated (on a global base) and applied separately for the average and the standard error, after averaging across channels and frequencies.
+> A DC shift, if required, is calculated and applied separately for the average and the standard error, after averaging first across channels and then across frequencies.
 ***
 
 ## 2D scalp maps
