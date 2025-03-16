@@ -513,7 +513,9 @@ Here, we request a series of scalp maps for the time series [200:10:250] at a ce
 Here, we request a series of scalp maps for the frequency series [25:5:50] at a certain time point [300] and we inspect specifically the 25Hz frequence by clicking on the relative image in the main plot:
 
 <img width="631" alt="2D scalp maps params 5" src="https://github.com/user-attachments/assets/b4fa088a-7743-4663-a4a1-4bfffe05754b">
+\
 <img width="631" alt="2D scalp maps plot 5" src="https://github.com/user-attachments/assets/f6d6730f-dcaa-4032-a41a-78d0c79bd1df">
+\
 <img width="452" alt="2D scalp maps plot 5 detail" src="https://github.com/user-attachments/assets/cb29974b-93ee-421b-b9d1-4db40e07081d">
 
 ## 3D scalp maps
@@ -524,9 +526,9 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 
 Select individual data from the corresponding subject-specific subfolder or average group data from the "GrandAvg" subfolder of the "Analysis" folder (here, we select subject "04"). Select the condition to plot (here, we select "GD"). The GUI follows the same logic as for 2D scalp maps (previous section). As an example, we request the scalp map for time point [300] at frequency [35]:
 
-<img width="379" alt="3D scalp maps params" src="https://github.com/user-attachments/assets/3feb6e7a-374b-4f8a-8f26-c99e714fdfed">
-
-<img width="485" alt="3D scalp maps plot" src="https://github.com/user-attachments/assets/37d1663b-2d0d-4890-af6a-6b7026dec724">
+<img width="379" alt="3D scalp maps params" src="https://github.com/user-attachments/assets/e3342cac-57b2-4929-b30c-7760e5ce1ba4">
+\
+<img width="485" alt="3D scalp maps plot" src="https://github.com/user-attachments/assets/0e306484-3642-47cf-afb9-b0b712561e16">
 
 ***
 > ### Available spline specifications
