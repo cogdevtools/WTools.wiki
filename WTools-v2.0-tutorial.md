@@ -539,8 +539,6 @@ Select individual data from the corresponding subject-specific subfolder or aver
 > ### Plot Decibel: note 
 > A DC shift, if necessary, is calculated and applied on a global base.
 ***
-
-***
 > ### Available spline specifications
 >
 > For adult data, you can select one the following configuration files:
