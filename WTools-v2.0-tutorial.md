@@ -575,13 +575,11 @@ Select individual data from the corresponding subject-specific subfolder or aver
 
 A text-tabulated file with the extracted values will be saved into the "Statistics" folder. Rows correspond to subjects, and columns correspond to conditions and channels (see headers).
 
-# Application control and configuration
+# Application control, configuration and monitoring
 
-**Aims**: Configure / monitor WTools
+**Aims**: Configure / monitor WTools 
 
-* **Configure**: define the general configuration settings of the toolbox. Note: you need to restart the toolbox to enable the changes.
-
-<img width="504" alt="Application configuration params" src="https://github.com/cogdevtools/WTools/assets/139566403/10aec650-4557-41b4-9042-018f5d173864">
+On the main panel applicatino:
 
 * **Log level**: set the log level for the current MATLAB session. About log levels:
     * ERROR: prints errors only
@@ -589,15 +587,20 @@ A text-tabulated file with the extracted values will be saved into the "Statisti
     * INFO: additionally prints processing steps (recommended as default)
     * DEBUG: additionally prints information relevant to debug
 
-Important: Here you control what is printed in the MATLAB Command Window for the current MATLAB session. Instead, "Project log level" (under "Configure window", see above) controls what is printed into the log file saved in the "Logs" folder. WTools creates a new log file every time you re-open a project.
+* **Status** label on the main panel: show the curent status of WTools
+    * IDLE: WTools is ready to accept any user input
+    * BUSY: WTools is performing some processing and you should  wait until it goes back to IDLE
+
+* **Configure**: define the general configuration settings of the toolbox. Note: you need to restart the toolbox to enable the changes.
+
+<img width="504" alt="Application configuration params" src="https://github.com/cogdevtools/WTools/assets/139566403/10aec650-4557-41b4-9042-018f5d173864">
 
 * **Help**: open the WTools wiki page.
 
-# Application status indicator
-
-* **Status**: show the status of the toolbox
-    * IDLE: WTools is ready to use
-    * BUSY: WTools is performing some processing and you should  wait until it goes back to IDLE
+***
+> ### Note on the log level settings
+> ith the log level control in the main panel you select the level of detail of what is printed in the MATLAB command console, during the current WTools session. Instead, with _**Project log**_ and  _**Project log level**_ (see picture above) you control whether the log is persisted in the **Logs** project sub-directory and its level of detail (independently from the console level). WTools creates a new log file every time a project is opened or created.
+***
 
 # Contact details
 
