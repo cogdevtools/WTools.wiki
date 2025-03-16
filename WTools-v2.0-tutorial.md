@@ -571,7 +571,7 @@ Select individual data from the corresponding subject-specific subfolder or aver
 
 **Walkthrough**: Enter the desired time range (here, [200 400] ms) and frequency range (here, [30 40] Hz). Select the desired subjects and conditions (by default, all subjects and conditions are included).
 
-<img width="450" alt="Screenshot 2024-06-26 at 17 41 58" src="https://github.com/cogdevtools/WTools/assets/139566403/826b7fe1-404f-4a02-8ccc-95d56b1074e3">
+<img width="450" alt="Statistics params" src="https://github.com/user-attachments/assets/823df434-9abd-4d9b-a776-0ee159230f75">
 
 A text-tabulated file with the extracted values will be saved into the "Statistics" folder. Rows correspond to subjects, and columns correspond to conditions and channels (see headers).
 
@@ -579,13 +579,9 @@ A text-tabulated file with the extracted values will be saved into the "Statisti
 
 **Aims**: Configure / monitor WTools
 
-* **Status**: check the status of the toolbox
-    * IDLE: toolbox is ready to use
-    * BUSY: toolbox is processing, wait until it goes back to IDLE
-
 * **Configure**: define the general configuration settings of the toolbox. Note: you need to restart the toolbox to enable the changes.
 
-<img width="504" alt="Screenshot 2024-06-26 at 17 44 03" src="https://github.com/cogdevtools/WTools/assets/139566403/10aec650-4557-41b4-9042-018f5d173864">
+<img width="504" alt="Application configuration params" src="https://github.com/cogdevtools/WTools/assets/139566403/10aec650-4557-41b4-9042-018f5d173864">
 
 * **Log level**: set the log level for the current MATLAB session. About log levels:
     * ERROR: prints errors only
@@ -596,6 +592,12 @@ A text-tabulated file with the extracted values will be saved into the "Statisti
 Important: Here you control what is printed in the MATLAB Command Window for the current MATLAB session. Instead, "Project log level" (under "Configure window", see above) controls what is printed into the log file saved in the "Logs" folder. WTools creates a new log file every time you re-open a project.
 
 * **Help**: open the WTools wiki page.
+
+# Application status indicator
+
+* **Status**: show the status of the toolbox
+    * IDLE: WTools is ready to use
+    * BUSY: WTools is performing some processing and you should  wait until it goes back to IDLE
 
 # Contact details
 
