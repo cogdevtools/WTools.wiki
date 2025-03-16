@@ -490,33 +490,31 @@ Plotting two conditions on the same graph and looking at the difference between 
 
 <img width="635" alt="2D scalp maps params 1" src="https://github.com/user-attachments/assets/414a0ceb-dc9c-4c67-9ce1-db5c1df66978">
 
-And we request the scalp map for time point [300] at frequency [35]: 
+We request the scalp map for time point [300] at frequency [35]: 
 
-![image](https://github.com/user-attachments/assets/9b198148-27ea-4e5a-a506-758630a4d5d4)
-
-<img width="403" alt="2D scalp maps plot 1" src="https://github.com/user-attachments/assets/9b198148-27ea-4e5a-a506-758630a4d5d4">
+<img width="452" alt="2D scalp maps plot 1" src="https://github.com/user-attachments/assets/9b198148-27ea-4e5a-a506-758630a4d5d4">
 
 Here, we request the scalp map for the average of time points in range [250 350] at frequency [35]:
 
 <img width="631" alt="2D scalp maps params 2" src="https://github.com/user-attachments/assets/67f11892-c7a5-4106-b1c2-43e78b8b3b01">
-<img width="401" alt="2D scalp maps plot 2" src="https://github.com/user-attachments/assets/3190ae16-5aae-402d-982a-69f36074e47f">
+<img width="452" alt="2D scalp maps plot 2" src="https://github.com/user-attachments/assets/3190ae16-5aae-402d-982a-69f36074e47f">
 
 Here, we request the scalp map for the average of frequencies in range [30 40] at time point [300]:
 
 <img width="631" alt="2D scalp maps params 3" src="https://github.com/user-attachments/assets/876df0eb-4337-4b5f-b359-9c960ce29037">
-<img width="401" alt="2D scalp maps plot 3" src="https://github.com/user-attachments/assets/bdaa5e4d-a78e-40c7-a24e-cf3709267abc">
+<img width="452" alt="2D scalp maps plot 3" src="https://github.com/user-attachments/assets/bdaa5e4d-a78e-40c7-a24e-cf3709267abc">
 
 Here, we request a series of scalp maps for the time series [200:10:250] at a certain frequency [35] and we inspect specifically the 200ms time by clicking on the relative image in the main plot:
 
 <img width="631" alt="2D scalp maps params 4" src="https://github.com/user-attachments/assets/732f44ea-db95-45e6-a885-af5a3418f080">
-<img width="401" alt="2D scalp maps plot 4" src="https://github.com/user-attachments/assets/78673d32-4441-4cab-9cb2-1d8a240b4e2d">
-<img width="401" alt="2D scalp maps plot detail" src="https://github.com/user-attachments/assets/461bcfb8-c748-43d5-9f0d-6c4cd51156c7">
+<img width="631" alt="2D scalp maps plot 4" src="https://github.com/user-attachments/assets/78673d32-4441-4cab-9cb2-1d8a240b4e2d">
+<img width="452" alt="2D scalp maps plot detail" src="https://github.com/user-attachments/assets/461bcfb8-c748-43d5-9f0d-6c4cd51156c7">
 
 Here, we request a series of scalp maps for the frequency series [25:5:50] at a certain time point [300] and we inspect specifically the 25Hz frequence by clicking on the relative image in the main plot:
 
 <img width="631" alt="2D scalp maps params 5" src="https://github.com/user-attachments/assets/b4fa088a-7743-4663-a4a1-4bfffe05754b">
-<img width="401" alt="2D scalp maps plot 5" src="https://github.com/user-attachments/assets/f6d6730f-dcaa-4032-a41a-78d0c79bd1df">
-<img width="401" alt="2D scalp maps plot 5 detail" src="https://github.com/user-attachments/assets/cb29974b-93ee-421b-b9d1-4db40e07081d">
+<img width="631" alt="2D scalp maps plot 5" src="https://github.com/user-attachments/assets/f6d6730f-dcaa-4032-a41a-78d0c79bd1df">
+<img width="452" alt="2D scalp maps plot 5 detail" src="https://github.com/user-attachments/assets/cb29974b-93ee-421b-b9d1-4db40e07081d">
 
 ## 3D scalp maps
 
