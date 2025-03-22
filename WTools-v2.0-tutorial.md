@@ -458,12 +458,15 @@ Below the detail for channel 35:
 
 ***
 > ### SE matlab formula detail
+> \text{ChansStdDev, ChansAvg} = \text{std}\left( \text{mean}\left( \text{mean}\left(\text{DATA}(\text{selectedChannels}, \text{selectedFrequencies}, \text{selectedTimes}, :), 2 \right), 0, 4 \right) \right);
+
 > - ChansStdDev, ChansAvg = std(mean(mean(DATA(selectedChannels, selectedFrequencies, selectedTimes, :), 2), 0, 4);
 > - ChansStdErr = squeeze(ChansStdDev./sqrt(size(DATA, 4)));
+>
 > Where DATA is a 4D matrix (channels, frequencies, times, subjects) 
 ***
 > ### Plot Decibel: note 
-> A per channel DC shift, if required, is calculated and applied (on a global base) separately for the average and the standard error, after averaging across frequencies. 
+> A per channel DC shift, if required, is calculated and applied separately (on a global base) for the average and the standard error, after averaging across frequencies. 
 ***
 
 ## Channels average + standard error
@@ -486,10 +489,11 @@ Plotting two conditions on the same graph and looking at the difference between 
 > ### SE formula detail
 > - ChansStdDev, ChansAvg = std(mean(mean(DATA(selectedChannels, selectedFrequencies, selectedTimes, :), 1), 2), 0, 4);
 > - ChansStdErr = squeeze(ChansStdDev./sqrt(size(DATA, 4)));
+>
 > Where DATA is a 4D matrix (channels, frequencies, times, subjects) 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if required, is calculated and applied separately for the average and the standard error, after averaging first across channels and then across frequencies.
+> A DC shift, if required, is calculated and applied separately (on a global base) for the average and the standard error, after averaging first across channels and then across frequencies.
 ***
 
 ## 2D scalp maps
