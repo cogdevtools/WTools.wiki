@@ -457,8 +457,13 @@ Below the detail for channel 35:
 <img width="452" alt="AVG + SE plot" src="https://github.com/user-attachments/assets/dec7729d-1d11-4bdf-b3e4-504862c70e7b">
 
 ***
+> ### SE matlab formula detail
+> - ChansStdDev, ChansAvg = std(mean(mean(DATA(selectedChannels, selectedFrequencies, selectedTimes, :), 2), 0, 4);
+> - ChansStdErr = squeeze(ChansStdDev./sqrt(size(DATA, 4)));
+> Where DATA is a 4D matrix (channels, frequencies, times, subjects) 
+***
 > ### Plot Decibel: note 
-> A per channel DC shift, if required, is calculated and applied separately for the average and the standard error, after averaging across frequencies. 
+> A per channel DC shift, if required, is calculated and applied (on a global base) separately for the average and the standard error, after averaging across frequencies. 
 ***
 
 ## Channels average + standard error
@@ -477,6 +482,11 @@ Plotting two conditions on the same graph and looking at the difference between 
 
 <img width="452" alt="Channels AVG + SE plot" src="https://github.com/user-attachments/assets/cbc10ea7-de4c-4dcc-80b4-e7ca215011aa">
 
+***
+> ### SE formula detail
+> - ChansStdDev, ChansAvg = std(mean(mean(DATA(selectedChannels, selectedFrequencies, selectedTimes, :), 1), 2), 0, 4);
+> - ChansStdErr = squeeze(ChansStdDev./sqrt(size(DATA, 4)));
+> Where DATA is a 4D matrix (channels, frequencies, times, subjects) 
 ***
 > ### Plot Decibel: note 
 > A DC shift, if required, is calculated and applied separately for the average and the standard error, after averaging first across channels and then across frequencies.
@@ -537,7 +547,7 @@ Select individual data from the corresponding subject-specific subfolder or aver
 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if necessary, is calculated and applied on a global base.
+> A DC shift, if necessary, is calculated and applied on a global base, after averaging across time & frequencies.
 ***
 > ### Available spline specifications
 >
