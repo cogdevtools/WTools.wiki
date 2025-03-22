@@ -464,7 +464,7 @@ Below the detail for channel 35:
 > Where DATA is a 4D matrix (channels, frequencies, times, subjects) 
 ***
 > ### Plot Decibel: note 
-> A per channel DC shift, if required, is calculated and applied separately (on a global base) for the average and the standard error, after averaging across frequencies. 
+> A per channel DC shift, if required, is calculated and applied separately (on a per channel base) for the average and the standard error, after averaging across frequencies. 
 ***
 
 ## Channels average + standard error
