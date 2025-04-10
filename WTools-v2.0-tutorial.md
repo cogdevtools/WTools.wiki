@@ -231,20 +231,20 @@ Enter the settings for the wavelet transformation. Here, process the entire temp
 
 _**Edge padding**_ should not be normally performed if you have designed your protocol correctly, so the relative field should be left as by default. However, in case you need to apply some padding, check here below the *FWHM/2* button functionality which brings essential information to make a proper choice of the padding size.
 
-Check _**Compute Evoked-Oscillations**_ to compute evoked oscillations instead of total-induced oscillations. Total-induced oscillations are computed by wavelet transformation of each epoch and then averaging all of them together: in this way, the oscillatory activity non-phase-locked to the onset of the stimulus is preserved. Total-induced oscillations are richer measures compared to evoked oscillations. Evoked oscillations are computed by averaging all the epochs together and then running the wavelet transformation on the average (i.e. it is the wavelet transformation of the ERP): in this way, the oscillatory activity non-phase-locked to the stimulus onset is averaged out and lost before the wavelet transformation. Evoked oscillations are less rich measures compared to total-induced oscillations, and are a bit more sensitive to low-level features of the stimulus. Total-induced oscillations data and evoked oscillations data cannot co-exist in the same WTools project.
+Set_**Compute Evoked-Oscillations**_ to compute evoked oscillations instead of total-induced oscillations. Total-induced oscillations are computed by wavelet transformation of each epoch and then averaging all of them together: in this way, the oscillatory activity non-phase-locked to the onset of the stimulus is preserved. Total-induced oscillations are richer measures compared to evoked oscillations. Evoked oscillations are computed by averaging all the epochs together and then running the wavelet transformation on the average (i.e. it is the wavelet transformation of the ERP): in this way, the oscillatory activity non-phase-locked to the stimulus onset is averaged out and lost before the wavelet transformation. Evoked oscillations are less rich measures compared to total-induced oscillations, and are a bit more sensitive to low-level features of the stimulus. Total-induced oscillations data and evoked oscillations data cannot co-exist in the same WTools project.
 
-Check _**Transform Power**_ if you want WTools to perform the analysis based on the power of the wavelet transform rather than on its module (which is the default). When working with the power the Morlet wavelets are automatically normalised to unit energy.
+Set_**Transform Power**_ if you want WTools to perform the analysis based on the power of the wavelet transform rather than on its module (which is the default). When working with the power the Morlet wavelets are automatically normalised to unit energy.
 
-Check _**Save Re/Im Components**_ to save the Real and Imaginary components of the wavelet transform: that might be useful if you plan to run on your own some analysis where the phase of the transform matters.
+Set_**Save Re/Im Components**_ to save the Real and Imaginary components of the wavelet transform: that might be useful if you plan to run on your own some analysis where the phase of the transform matters.
 
-Select the number of _**Wavelet Cycles**_. Usually th default value, 7 is good enough for the analysis. However, you have the choice to choose a different value, if you need (please check the literature to know the impact of your choice). 
+Select the number of _**Wavelet Cycles**_. Usually the default value, 7, is good enough for the analysis. However, you have the choice to choose a different value if you need (please check the literature to know the impact of your choice). 
 
 Above the _Wavelet Cycles_ field, there's a button: _**FWHM/2**_. Press it to get a plot of the Wavelet Full Width at Half Maximum (FWHM). Such plot depends not only on the number of cycles but also, though very minimally, on if you are running the analysis on the transform power or not. It shows how the temporal extension of the wavelets at half of their maximum varies across frequencies. You'll be usually interested in the value at the lower frequencies, because it affects the minimum padding size necessary to avoid to introduce distortions in the transform at the edges of the signal, if any padding is applied at all.
 
 ***
 > ### Wavelet transform details
 > 
-> Notice that prior to perform the transform the DC component is removed from the signals.
+> Notice that prior to performing the transform the DC component is removed from the signals.
 ***
 
 Once the transform params have been defined, proceed by:
