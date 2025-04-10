@@ -276,7 +276,7 @@ Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" co
 
 Enter the settings for chopping the left and right edges of each epoch to cut out distortions introduced by the wavelet transformation. Here, the segment that we retain for later analysis includes 200 ms before and 1200 ms after stimulus onset, resulting in 1400 ms long segments. Given that the original segment lasted [-500 1500] ms, WTools will chop 300 ms at each edge of the epoch.
 
-You have the possibility to perform a baseline correction by checking one or both of _**Baseline Subtraction**_ and _**Baseline Normalisation**_. In such case, you must define the pre-stimulus time window for the estimation of the baseline (here, 200 ms pre-stimulus window). The baseline correction refers to the temporal domain of the signals prior to the chopping. Depending on the selection, the signals whether power or module of the transform (depending on your initial choice of the transform parameters) are
+You have the possibility to perform a baseline correction by checking one or both of _**Baseline Subtraction**_ and _**Baseline Normalisation**_. In such case, you must define the pre-stimulus time window for the estimation of the baseline (here, 200 ms pre-stimulus window). The baseline correction refers to the temporal domain of the signals prior to the chopping. Depending on the selection, the signals (either the power or the module of the transform, depending on your initial choice of the transform parameters) are
 
 - subtracted of the baseline
 - divided by the absolute value of the baseline
@@ -325,7 +325,7 @@ Outputs will be saved into the "GrandAvg" subfolder of the "Analysis" folder.
 
 Ideally, an analysis should be conducted only once per project. This is because WTools does not retain user-set parameters throughout processing; the data files it produces do not store this information. While the parameters are saved in configuration files, they can be altered if the analysis is repeated, leading to discrepancies between the parameters and the output data that are not overwritten by the new processing.
 
-For instance, if you opt to include new subjects in the analysis and conduct the analysis solely on these new subjects with different parameters compared to the initial analysis, you may end up with inconsistent output files in the project directories. It can be challenging to differentiate between files generated during the first and second analyses, potentially resulting in errors or inaccurate results. To mitigate this risk, WTools issues repeated warnings and mandates that users revisit the subsequent signal processing steps (Chop & Baseline, Condition Difference, Grand Average), even if parameters remain unchanged.
+For instance, if you opt to include new subjects in the analysis and conduct the analysis solely on these new subjects with different parameters compared to the initial analysis, you may end up with inconsistent output files in the project directories. It can be challenging to differentiate between files generated during the first and second analysis, potentially resulting in errors or inaccurate results. To mitigate this risk, WTools issues repeated warnings and mandates that users revisit the subsequent signal processing steps (Chop & Baseline, Condition Difference, Grand Average), even if parameters remain unchanged.
 
 While this process may be cumbersome and does not eliminate the possibility of inconsistencies, it serves as a deterrent against such practices. Experienced users who are willing to take the risk and find the WTools alerts bothersome can opt to disable some of them through the corresponding option in the application configuration (see "Application functions").
 
@@ -388,11 +388,11 @@ The possible dimensions:
 |[μV]|The module (amplitude) of the transform|Transform parameters|
 |[μV²]|The power of the transform|Transform parameters|
 
-Notice that although the dimension detail is always appended, when the label contains dB or (Ratio) it refers to the original signal prior to the application of the baseline normalisation or the calculation of the Decibel.  
+Notice that although the dimension detail is always appended, when the label contains (Ratio) or dB it refers to the original signal prior to the application of the baseline normalisation or the calculation of the Decibel.  
 
 ***
 > ### Plots Decibel option: important note!
-> All plots include the option for visualising data in Decibel. Converting the data into Decibel requires to calculate the log10, then multiply it by 10 or 20 depending on if working with the power or the amplitude of the signals. The processed data, might well assume values <= 0 (especially after a baseline subtraction operation), hence, in order to apply the log10, it might be necessary to SHIFT the signals by adding the minimum constant (DC component) which makes them positive. In such eventuality, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legenda. You will usually see a label like **DC Shift: {_some number_}**. So be aware of what you are looking at. 
+> All plots include the option for visualising data in Decibel. Converting the data into Decibel requires to calculate the log10, then multiply it by 10 or 20 depending on whether you are working with the power or the amplitude of the signals. The processed data might well assume values <= 0 (especially after a baseline subtraction operation), hence, in order to apply the log10, it might be necessary to SHIFT the signals by adding the minimum constant (DC component) which makes them positive. In such eventuality, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legenda. You will usually see a label like **DC Shift: {_some number_}**. So be aware of what you are looking at. 
 ***
 > ### Plots grayed parameters
 > 
