@@ -7,13 +7,13 @@ Here, we provide a step-by-step tutorial to download, install and execute [WTool
 ### Download
 > - Click on [WTools v2.0 ZIP](https://github.com/cogdevtools/WTools/archive/refs/heads/v2.0.zip)
 ### Installation & execution
-> Let's assume that Matlab is installed together with EEGLab (> 2019) and that the EEGLAb path has been added to the Matlab paths.
+> Let's assume that Matlab is installed together with EEGLab (> 2019) and that the EEGLAB path has been added to the Matlab paths.
 > There are 2 ways to install and then execute WTools:
 >
-> 1) Install as standalone application
+> 1) Install as a standalone application
 >
 >     - Unzip the WTools package
->     - Run Matlab and from the command console change directory to the WTools package
+>     - Run Matlab and, from the command console, change directory to the WTools package
 >     - Type _wtools_
 >
 > 2) Install as an EEGLab plugin
@@ -64,7 +64,7 @@ As a result, the WTools GUI will pop up:
 
 ## Step 3: set project name & location
 
-Note: Before this step, please be sure that the data to be imported are stored in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine (rely on EEGLAB guidelines). See section "Project setting / Step 1: Prepare data" for more information.
+Note: Before this step, please be sure that the data to be imported is stored in a format that is compatible with the EEGLAB plugin of interest, which is called by the WTools import routine (rely on EEGLAB guidelines). See section "Project setting / Step 1: Prepare data" for more information.
 
 Outside the WTools folder, create a parent folder where you want to save the project folder (e.g. "WTools_tutorial").
 
@@ -101,7 +101,7 @@ Select conditions. You can select a subset or all (here, we click on "Select all
 
 ![image](https://github.com/user-attachments/assets/2318d358-3215-422e-b918-336d38b377a2)
 
-The following step is to confirm / update the channel locations layout that EEGLab automatically associates to the imported data or, if the data source system is EEGLab itself, has been assigned previously. WTools displays such layout and ask to accept/reject it: 
+The following step is to confirm/update the channel locations layout that EEGLab automatically associates with the imported data or, if the data source system is EEGLab itself, has been assigned previously. WTools displays such a layout and asks to accept/reject it: 
 
 ![image](https://github.com/user-attachments/assets/787158bf-fc50-4f03-9f69-676e240610b1)
 
@@ -111,22 +111,22 @@ The following step is to confirm / update the channel locations layout that EEGL
 
 ![image](https://github.com/user-attachments/assets/beef2b57-f9b0-47da-8e09-e42d22e9284b)
 
-The picture of the layout provides a qualitative description and does not show specific details like the values of the coordinates of each electrode. The title of the picture, which indicates the name of the layout file, can however help in discriminating between layouts with the same set of channels but different coordinates. For data imported from a different source than EEGLab, EEGLab associates automatically a layout file, as mentioned before, so its name will refer to one of the layout embedded in EEGLab. When instead the data are imported from EEGLab, you might have already edited the channels layout and replaced it with your own: in such case, to avoid confusion, it's suggested to use different layout names from the ones used by EEGLab.
+The picture of the layout provides a qualitative description and does not show specific details like the values of the coordinates of each electrode. The title of the picture, which indicates the name of the layout file, can however help in discriminating between layouts with the same set of channels but different coordinates. For data imported from a different source, EEGLAB automatically associates a layout file, as mentioned before, so its name will refer to one of the layouts embedded in EEGLAB. When instead the data are imported from EEGLab, you might have already edited the channels layout and replaced it with your own: in such a case, to avoid confusion, it's suggested to use different layout names from the ones used by EEGLAB.
 
-If you reject the layout, WTools asks you to pick one from its pre-defined internal set. If you want to add your own layout to that set, you have to copy it in the WTools package directory WTools/WTDevices/WTChannelsLayouts.
+If you reject the layout, WTools asks you to pick one from its pre-defined internal set. If you want to add your layout to that set, you have to copy it to the WTools package directory WTools/WTDevices/WTChannelsLayouts.
 
 Once you have made a selection, WTools performs some checks:
 - If the number of channels in the layout is minor than the number of channels in the data, the layout can't be applied and you'll be asked to select another one (or you can quit the import)
-- If the number of channels in the layout matches with the data, WTools applies the layout as it is.
+- If the number of channels in the layout matches the data, WTools applies the layout as it is.
 - If the number of channels is greater than the number of channels in the data, WTools proposes to adjust the layout.
 
 ![image](https://github.com/user-attachments/assets/7a305aed-d21f-4738-9a2f-31fa08b2935a)
 
 ![image](https://github.com/user-attachments/assets/ea21ab19-f3a7-4d9e-8b83-c433d0480785)
 
-If you accept to adjust the layout, you have 2 possibilities:
-1) You can let WTools do that automatically, by matching the layout with the one already associated to the data, on the base of the channels labels. Clearly this option does make sense only if the 2 layouts have the same _format_. The operation is successful only when all the pre-assigned labels are matched in the new layout. The correspondence between the channels and the data is not modified in this case, but their position on the scalp is updated with the one defined in the new layout.
-2) You can edit the layout and select which extra channels to prune. WTools displays the list of the layout channels and you have to make a selection. The relative order of the channels in the list, that determines how they are paired with the data, cannot be changed. In such case, the channels labels do not matter for the operation to be successful. The only factor that counts is the number of channels left after the pruning. The channels are paired with the data through their correspondent index in the adjusted layout. So be careful: you can potentially remove any channel to reach the desired amount, therefore you must not make mistakes. 
+If you agree to adjust the layout, you have 2 possibilities:
+1) You can let WTools do that automatically, by matching the layout with the one already associated with the data, based on the channel labels. This option makes sense only if the 2 layouts have the same _format_. The operation is successful only when all the pre-assigned labels are matched in the new layout. The correspondence between the channels and the data is not modified in this case, but their position on the scalp is updated with the one defined in the new layout.
+2) You can edit the layout and select which extra channels to prune. WTools displays the list of the layout channels, and you have to make a selection. The relative order of the channels in the list, which determines how they are paired with the data, cannot be changed. In such a case, the channel labels do not matter for the operation to be successful. The only factor that counts is the number of channels left after the pruning. The channels are paired with the data through their corresponding index in the adjusted layout. So be careful: you can potentially remove any channel to reach the desired amount, therefore, you must not make mistakes. 
 
 ![image](https://github.com/user-attachments/assets/28b14059-ba0a-4f29-9116-1be39d99ea42)
 
@@ -146,11 +146,11 @@ Whichever your choice, if the operation is successful, the edited layout is disp
 ***
 > ### Good practice
 >
-> It is best to preprocess your dataset(s) directly in EEGLab and save it in EEGLab format (.set), then import the EEGLab file(s) in WTools.
-> If your data has standard labels, select `Standard-10-5-Cap385.elp` (compatible with any recording system) and it will automatically detect the available channels in your dataset. If data does not have standard labels or if not using GSN-HydroCel-129, the user must find a suitable layout for their recording system.
+> It is best to preprocess your dataset(s) directly in EEGLab and save them in EEGLab format (.set), then import the EEGLab file(s) in WTools.
+> If your data has standard labels, select `Standard-10-5-Cap385.elp` (compatible with any recording system), and it will automatically detect the available channels in your dataset. If data does not have standard labels or if not using GSN-HydroCel-129, the user must find a suitable layout for their recording system.
 ***
 
-Once the channels layout has been assigned/accepted, you might want to cut some channels (here we do, so click "Ok"):
+Once the channel layout has been assigned/accepted, you might want to cut some channels (here we do, so click "Ok"):
 
 <img width="266" alt="Screenshot 2024-06-06 at 16 29 04" src="https://github.com/cogdevtools/WTools/assets/139566403/e078939e-ea6b-488e-a1a5-805845116223">
 
@@ -168,18 +168,18 @@ Decide how to re-reference (here we re-reference to the average):
 > ### Order of channels related operation
 > 
 > The operations related to the channels are performed in the following order:
-> 1) Channels layout editing 
+> 1) Channel layout editing 
 > 2) Removal of unused channels
 > 3) Channels re-referencing
 >
-> Consequently, if you cut channel X from the data and later choose to apply a by channels average re-referencing, channel X will not be part of the channels average calculation. Moreover, if you decide to re-reference based on a channels sub-set, channel X will not even appear in the list of channels you may select for that purpose. Particular attention must be payed to data imported from EGI systems: as said before, the reference channel (_Cz channel_) is re-introduced by WTools on purpose to perform a proper by channels average re-referencing. Thus, you should avoid cutting this channel in such case.   
+> Consequently, if you cut channel X from the data and later choose to apply a by-channel average re-referencing, channel X will not be part of the channel average calculation. Moreover, if you decide to re-reference based on a subset of channels, channel X will not even appear in the list of channels you may select for that purpose. Particular attention must be paid to data imported from EGI systems: as said before, the reference channel (_Cz channel_) is re-introduced by WTools on purpose to perform a proper channel-by-channel average re-referencing. Thus, you should avoid cutting this channel in such a case.   
 ***
 
 Enter trigger latency (here, 500 ms):
 
 <img width="290" alt="Screenshot 2025-02-25 at 10 13 29" src="https://github.com/user-attachments/assets/0ce8ca41-8ddb-4a8e-b8d3-a001825f0702" />
 
-Select which trials to analyze. By default, all trials are considered. However, the user can specify a subset of trials or even a specific single trial. Here, we select all trials so we leave the following as it is:
+Select which trials to analyze. By default, all trials are considered. However, the user can specify a subset of trials or even a specific single trial. Here, we select all trials, so we leave the following as it is:
 
 <img width="336" alt="Screenshot 2025-02-25 at 09 57 14" src="https://github.com/user-attachments/assets/7fe674c2-dba9-4e75-95cd-e12b2569afc1" />
 
@@ -194,21 +194,21 @@ Data will be automatically imported into subject-specific subfolders (here: "04"
 
 * At the end of the WTools import process, we suggest opening the data in EEGLAB (use .set files in the subject-specific subfolders) to double-check that parameters, channel locations and display of raw data are as expected.
 
-* About the order of the trial segments: they are re-numbered based on their order as returned by `fieldnames(data)`. The order of the original data structure will remain in the imported data. Notice however that you might have datasets with removed segments, like the following:
+* About the order of the trial segments: they are re-numbered based on their order as returned by `fieldnames(data)`. The order of the original data structure will remain in the imported data. Notice, however, that you might have datasets with removed segments, like the following:
 
     * dataset 1: `segment_1, segment_5, segment_6, segment_9`
     * dataset 2: `segment_3, segment_4, segment_7, segment_8`
 
 For both datasets, trials will be re-numbered as `segment1, segment2, segment3, segment4`.
 
-This choice is based on the following rationale. First, when one gets to import data into WTools, they must have already selected the segments they want to transform in the TF domain, meaning that all the other (noise-contaminated) segments must be already cut out. That's why numbers are not continuous. Thus, one is left with all the segments they want to analyse, and only those. Losing the original segment numbers is, therefore, no real damage. Second, segments are divided per experimental condition. As far as segments do not mix between conditions as a consequence of renumbering them on a continuum, the user is safe. This is exactly what WTools does. Finally, continuous re-numbering is good for importing data into older versions of EEGLAB, otherwise importing would stop as soon as EEGLAB encounters numerical gaps.
+This choice is based on the following rationale. First, when one gets to import data into WTools, they must have already selected the segments they want to transform in the TF domain, meaning that all the other (noise-contaminated) segments must have already been cut out. That's why numbers are not continuous. Thus, one is left with all the segments they want to analyse, and only those. Losing the original segment numbers is, therefore, no real damage. Second, segments are divided per experimental condition. As long as segments do not mix between conditions as a consequence of renumbering them on a continuum, the user is safe. This is exactly what WTools does. Finally, continuous re-numbering is good for importing data into older versions of EEGLAB; otherwise, importing would stop as soon as EEGLAB encounters numerical gaps.
 
 ### Optional step: add new data to an existing project
-**Aims**: Add new data to the project as they come in. Optional.
+**Aims**: Add new data to the project as it comes in. Optional.
 
 **Walkthrough**: Click on "**Subjects Manager**".
 
-Important: This step works only after a project has already been created and data from at least one subject have already been imported (using the import routine) and analyzed (using the wavelet transformation routine). After new subjects have been imported and analyzed, you can rebuild the single-subject list (Subjects Analysis) and the group-level list (Subjects Grand Analysis) for subsequent analyses and plots. The corresponding configuration files in the "Config" folder will be automatically updated.
+Important: This step works only after a project has already been created and data from at least one subject has already been imported (using the import routine) and analyzed (using the wavelet transformation routine). After new subjects have been imported and analyzed, you can rebuild the single-subject list (Subjects Analysis) and the group-level list (Subjects Grand Analysis) for subsequent analyses and plots. The corresponding configuration files in the "Config" folder will be automatically updated.
 
 <img width="236" alt="Screenshot 2024-06-06 at 18 46 58" src="https://github.com/cogdevtools/WTools/assets/139566403/efb5fc7c-0525-4c50-a242-8fccd2a11979">
  
@@ -229,22 +229,22 @@ The list of available subjects will get longer as you import and analyze more su
 
 Enter the settings for the wavelet transformation. Here, process the entire temporal window that is available (from -500 ms to 1498 ms, in steps of 1 ms) in the frequency range between 10 Hz and 90 Hz (in steps of 1 Hz) of all available channels and epochs. 
 
-_**Edge padding**_ should not be normally performed if you have designed your protocol correctly, so the relative field should be left as by default. However, in case you need to apply some padding, check here below the *FWHM/2* button functionality which brings essential information to make a proper choice of the padding size.
+_**Edge padding**_ should not be normally performed if you have designed your protocol correctly, so the relative field should be left as by default. However, in case you need to apply some padding, check below the *FWHM/2* button functionality, which brings essential information to make a proper choice of the padding size.
 
 Set_**Compute Evoked-Oscillations**_ to compute evoked oscillations instead of total-induced oscillations. Total-induced oscillations are computed by wavelet transformation of each epoch and then averaging all of them together: in this way, the oscillatory activity non-phase-locked to the onset of the stimulus is preserved. Total-induced oscillations are richer measures compared to evoked oscillations. Evoked oscillations are computed by averaging all the epochs together and then running the wavelet transformation on the average (i.e. it is the wavelet transformation of the ERP): in this way, the oscillatory activity non-phase-locked to the stimulus onset is averaged out and lost before the wavelet transformation. Evoked oscillations are less rich measures compared to total-induced oscillations, and are a bit more sensitive to low-level features of the stimulus. Total-induced oscillations data and evoked oscillations data cannot co-exist in the same WTools project.
 
-Set_**Transform Power**_ if you want WTools to perform the analysis based on the power of the wavelet transform rather than on its module (which is the default). When working with the power the Morlet wavelets are automatically normalised to unit energy.
+Set_**Transform Power**_ if you want WTools to perform the analysis based on the power of the wavelet transform rather than on its module (which is the default). When working with the power, the Morlet wavelets are automatically normalised to unit energy.
 
 Set_**Save Re/Im Components**_ to save the Real and Imaginary components of the wavelet transform: that might be useful if you plan to run on your own some analysis where the phase of the transform matters.
 
-Select the number of _**Wavelet Cycles**_. Usually the default value, 7, is good enough for the analysis. However, you have the choice to choose a different value if you need (please check the literature to know the impact of your choice). 
+Select the number of _**Wavelet Cycles**_. Usually, the default value, 7, is good enough for the analysis. However, you have the choice to choose a different value if you need (please check the literature to know the impact of your choice). 
 
-Above the _Wavelet Cycles_ field, there's a button: _**FWHM/2**_. Press it to get a plot of the Wavelet Full Width at Half Maximum (FWHM). Such plot depends not only on the number of cycles but also, though very minimally, on if you are running the analysis on the transform power or not. It shows how the temporal extension of the wavelets at half of their maximum varies across frequencies. You'll be usually interested in the value at the lower frequencies, because it affects the minimum padding size necessary to avoid to introduce distortions in the transform at the edges of the signal, if any padding is applied at all.
+Above the _Wavelet Cycles_ field, there's a button: _**FWHM/2**_. Press it to get a plot of the Wavelet Full Width at Half Maximum (FWHM). Such a plot depends not only on the number of cycles but also, though very minimally, on whether you are running the analysis on the transform power or not. It shows how the temporal extension of the wavelets at half of their maximum varies across frequencies. You will usually be interested in the value at the lower frequencies, because it affects the minimum padding size necessary to avoid introducing distortions in the transform at the edges of the signal, if any padding is applied at all.
 
 ***
 > ### Wavelet transform details
 > 
-> Notice that prior to performing the transform the DC component is removed from the signals.
+> Notice that before performing the transform, the DC component is removed from the signals.
 ***
 
 Once the transform params have been defined, proceed by:
@@ -276,17 +276,17 @@ Let us have a closer look at one example output. The .mat file " 04_ADS-avWT" co
 
 Enter the settings for chopping the left and right edges of each epoch to cut out distortions introduced by the wavelet transformation. Here, the segment that we retain for later analysis includes 200 ms before and 1200 ms after stimulus onset, resulting in 1400 ms long segments. Given that the original segment lasted [-500 1500] ms, WTools will chop 300 ms at each edge of the epoch.
 
-You have the possibility to perform a baseline correction by checking one or both of _**Baseline Subtraction**_ and _**Baseline Normalisation**_. In such case, you must define the pre-stimulus time window for the estimation of the baseline (here, 200 ms pre-stimulus window). The baseline correction refers to the temporal domain of the signals prior to the chopping. Depending on the selection, the signals (either the power or the module of the transform, depending on your initial choice of the transform parameters) are
+You can perform a baseline correction by checking one or both of _**Baseline Subtraction**_ and _**Baseline Normalisation**_. In such a case, you must define the pre-stimulus time window for the estimation of the baseline (here, a 200-ms pre-stimulus window). The baseline correction refers to the temporal domain of the signals before the chopping. Depending on the selection, the signals (either the power or the module of the transform, depending on your initial choice of the transform parameters) are
 
-- subtracted of the baseline
+- subtracted from the baseline
 - divided by the absolute value of the baseline
-- both (first subtracted then divided)  
+- both (first subtracted, then divided)  
 
 Select subjects and conditions to analyse.
 
 Outputs will be saved into the subject-specific subfolders (here: "04", "11", "27") of the "Analysis" folder.
 
-## Step 3: Compute difference between conditions
+## Step 3: Compute the difference between conditions
 
 **Aims**: Calculate the difference between two conditions. Optional.
 
@@ -311,7 +311,7 @@ Note: make sure to perform the grand average after you have imported and analyze
 <img width="325" alt="Grand average" src="https://github.com/user-attachments/assets/a953f001-ccec-454c-aeb3-4cde2ac96559">
 
 Enter the settings for the grand average.
-Tick "Use all processed subjects" to include all the available subjects (otherwise WTools will ask to select which subjects must be included).
+Tick "Use all processed subjects" to include all the available subjects (otherwise, WTools will ask to select which subjects must be included).
 
 Tick "Compute per subject average (for std err plots)" to compute subject-specific averages. This will allow plotting across-participants' standard errors (see functions "Average + StdErr" and "Chans Avg + StdErr"). For each condition, WTools will store a file (with extension .ss) that contains the individual average for each participant, instead of the average of all participants (i.e. the grand average). Individual data are then used to plot the SE bars for a given condition in a time-frequency window.
 
@@ -325,9 +325,9 @@ Outputs will be saved into the "GrandAvg" subfolder of the "Analysis" folder.
 
 Ideally, an analysis should be conducted only once per project. This is because WTools does not retain user-set parameters throughout processing; the data files it produces do not store this information. While the parameters are saved in configuration files, they can be altered if the analysis is repeated, leading to discrepancies between the parameters and the output data that are not overwritten by the new processing.
 
-For instance, if you opt to include new subjects in the analysis and conduct the analysis solely on these new subjects with different parameters compared to the initial analysis, you may end up with inconsistent output files in the project directories. It can be challenging to differentiate between files generated during the first and second analysis, potentially resulting in errors or inaccurate results. To mitigate this risk, WTools issues repeated warnings and mandates that users revisit the subsequent signal processing steps (Chop & Baseline, Condition Difference, Grand Average), even if parameters remain unchanged.
+For instance, if you opt to include new subjects in the analysis and conduct the analysis solely on those with different parameters compared to the initial analysis, you may end up with inconsistent output files in the project directories. It can be challenging to differentiate between files generated during the first and second analysis, potentially resulting in errors or inaccurate results. To mitigate this risk, WTools issues repeated warnings and mandates that users revisit the subsequent signal processing steps (Chop & Baseline, Condition Difference, Grand Average), even if parameters remain unchanged.
 
-While this process may be cumbersome and does not eliminate the possibility of inconsistencies, it serves as a deterrent against such practices. Experienced users who are willing to take the risk and find the WTools alerts bothersome can opt to disable some of them through the corresponding option in the application configuration (see "Application functions").
+While this process may be cumbersome and does not eliminate the possibility of inconsistencies, it serves as a deterrent against such practices. Experienced users willing to take the risk and find the WTools alerts bothersome can disable some of them through the corresponding option in the application configuration (see "Application functions").
 
 # Plots
 
@@ -349,14 +349,14 @@ Some of these involve multiple hierarchically organized figures. For instance, t
 | keyboard | any main figure | +/- key press | decrease/increase the tiles size |
 | keyboard | any main figure | r key press | reset position and size of the relative sub-figures on-screen |
 | keyboard | any main figure | h key press | hide the main figure and all the relative sub-figures |
-| keyboard | any main figure | a key press | bring all main figures to front (including hidden ones) |
+| keyboard | any main figure | a key press | bring all main figures to the front (including hidden ones) |
 | keyboard | any main figure | q key press | close all figures and sub-figures |
 | keyboard | any sub-figure | m key press | bring to front the relative main-figure | 
 
 ### Notes
 * Please be aware that not all the controls mentioned above are universally applicable, as some may not be relevant for certain plots. 
 * On MacOS, keyboard controls seem to be functional only after clicking on the top of the window frame of a figure.
-* The main figure of certain plots are resizable but WTools will keep their original aspect ratio: that doesn't apply when a figure window switches to full-screen mode or is maximised.
+* The main figure of certain plots is resizable, but WTools will keep their original aspect ratio; that does not apply when a figure window switches to full-screen mode or is maximised.
 
 ***
 
@@ -364,13 +364,13 @@ For plots that exhibit a color bar, WTools provides a convenient way to adjust t
 - I button: set the ranges to the initial value defined by the user
 - W button: set the ranges to the WTools guess (usually large enough)
 - D button: set the ranges accordingly to the data range
-You can see an example here below:
+You can see an example below:
 
 <img width="452" alt="Slidebars example" src="https://github.com/user-attachments/assets/98503630-633d-4d5b-b57b-d22b12a13a48">
 
 ***
 
-The label of the relevant axis is formatted to provide as many information as possible about what's being visualised. That depends on the options of the processing selected in the previous steps. The label is a dot separated string of tokens followed by a [_dimension_] detail. The possible tokens are:
+The label of the relevant axis is formatted to provide as much information as possible about what's being visualised. That depends on the options for processing in the previous steps. The label is a dot-separated string of tokens followed by a [_dimension_] detail. The possible tokens are:
 
 |Token|Description|Dependency|
 |-----|-----------|----------|
@@ -388,15 +388,15 @@ The possible dimensions:
 |[μV]|The module (amplitude) of the transform|Transform parameters|
 |[μV²]|The power of the transform|Transform parameters|
 
-Notice that although the dimension detail is always appended, when the label contains (Ratio) or dB it refers to the original signal prior to the application of the baseline normalisation or the calculation of the Decibel.  
+Notice that although the dimension detail is always appended, when the label contains (Ratio) or dB, it refers to the original signal before the application of the baseline normalisation or the calculation of the Decibel.  
 
 ***
 > ### Plots Decibel option: important note!
-> All plots include the option for visualising data in Decibel. Converting the data into Decibel requires to calculate the log10, then multiply it by 10 or 20 depending on whether you are working with the power or the amplitude of the signals. The processed data might well assume values <= 0 (especially after a baseline subtraction operation), hence, in order to apply the log10, it might be necessary to SHIFT the signals by adding the minimum constant (DC component) which makes them positive. In such eventuality, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legenda. You will usually see a label like **DC Shift: {_some number_}**. So be aware of what you are looking at. 
+> All plots include the option for visualising data in decibels. Converting the data into decibels requires calculating the log10, then multiplying it by 10 or 20, depending on whether you are working with the power or the amplitude of the signals. The processed data might well assume values <= 0 (especially after a baseline subtraction operation), hence, to apply the log10, it might be necessary to SHIFT the signals by adding the minimum constant (DC component), which makes them positive. In such an event, each concerned plot will report the additional detail of the entity of the shift either in the title or in the legend. You will usually see a label like **DC Shift: {_some number_}**. So be aware of what you are looking at. 
 ***
 > ### Plots grayed parameters
 > 
-> You may notice that some checkbox in the plots parameters selection dialogs are grayed and cannot be modified. Such parameters are simply meant to remind the user of the previous choices that have been made during the processing: in fact, so far there can only be one single configuration active for such parameters, per analysis session. Possibly, in the future, they might become accessible and allow to choose the relative option. Unfortunately, currently, that's not possible due to intrinsic limitations of WTools. 
+> You may notice that some checkboxes in the plot parameters selection dialogs are grayed and cannot be modified. Such parameters are simply meant to remind the user of the previous choices that have been made during the processing: so far, there can only be one single configuration active for such parameters, per analysis session. Possibly, in the future, they might become accessible and allow us to choose the relevant option. 
 ***
 
 ## Average
@@ -419,11 +419,11 @@ You can also click on any graph to see it pop up in a zoomed-in window.
 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if necessary, is calculated and applied on a per channel base.
+> A DC shift, if necessary, is calculated and applied on a per-channel basis.
 ***
 ## Channels average
 
-**Aims**: Plot one time-frequency graph which is the average of the desired subset of channels.
+**Aims**: Plot a time-frequency graph which is the average of the desired subset of channels.
 
 **Walkthrough**: Select individual data files from the corresponding subject-specific folder or average group data files from the "GrandAvg" folder (here, we select file "04_GD_bc-avWT.mat").
 
@@ -431,13 +431,13 @@ You can also click on any graph to see it pop up in a zoomed-in window.
 
 Enter the time and frequency ranges of interest, set the plot scale, and tick the box "Draw contours" if you want the plot to show contours:
 
-Select the channels to average for the time-frequency graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2 respectively. See the output below:
+Select the channels to average for the time-frequency graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2, respectively. See the output below:
 
 <img width="452" alt="Screenshot 2024-06-07 at 19 33 33" src="https://github.com/user-attachments/assets/94990f95-f920-4cfa-877a-0dc7fd554dee">
 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if necessary, is calculate and applied on a global base, after the calculation of the average across channels.
+> A DC shift, if necessary, is calculated and applied on a global base, after the calculation of the average across channels.
 ***
 
 ## Average + standard error
@@ -452,19 +452,19 @@ Enter the time and frequency ranges of interest, and tick the box "Plot all chan
 
 <img width="992" alt="AVG + SE plot panoramic" src="https://github.com/user-attachments/assets/2f1d7679-31af-46fe-93df-d121b4fe75d5">
 
-Below the detail for channel 35:
+Below is the detail for channel 35:
 
 <img width="452" alt="AVG + SE plot" src="https://github.com/user-attachments/assets/dec7729d-1d11-4bdf-b3e4-504862c70e7b">
 
 ***
-> ### SE matlab formula detail
-> - ChansStdDev, ChansAvg = std(mean(mean(DATA, 2), 0, 4);
+> ### SE MATLAB formula detail
+> - ChansStdDev, ChansAvg = std(mean(DATA, 2), 0, 4);
 > - ChansStdErr = squeeze(ChansStdDev./sqrt(size(DATA, 4)));
 >
 > Where DATA is a 4D matrix (channels, frequencies, times, subjects) 
 ***
 > ### Plot Decibel: note 
-> A per channel DC shift, if required, is calculated and applied separately (on a per channel base) for the average and the standard error, after averaging across frequencies. 
+> A per-channel DC shift, if required, is calculated and applied separately (on a per-channel base) for the average and the standard error, after averaging across frequencies. 
 ***
 
 ## Channels average + standard error
@@ -477,7 +477,7 @@ Below the detail for channel 35:
 
 Enter the time and frequency ranges of interest.
 
-Select the channels to average for the mean +/- SEM graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2 respectively.
+Select the channels to average for the mean +/- SEM graph. Here, we ask for the average of channels 15 and 22, corresponding to Fpz and Fp2, respectively.
 
 Plotting two conditions on the same graph and looking at the difference between their SE bars helps to highlight likely significant effects. For example, if the SE bars of the two conditions do not overlap between 250 and 350 ms in the frequency range 20-50 Hz on frontal channels, it suggests that there might be a statistically significant difference there.
 
@@ -522,7 +522,7 @@ Here, we request a series of scalp maps for the time series [200:10:250] at a ce
 <img width="631" alt="2D scalp maps plot 4" src="https://github.com/user-attachments/assets/78673d32-4441-4cab-9cb2-1d8a240b4e2d">
 <img width="452" alt="2D scalp maps plot detail" src="https://github.com/user-attachments/assets/461bcfb8-c748-43d5-9f0d-6c4cd51156c7">
 
-Here, we request a series of scalp maps for the frequency series [25:5:50] at a certain time point [300] and we inspect specifically the 25Hz frequence by clicking on the relative image in the main plot:
+Here, we request a series of scalp maps for the frequency series [25:5:50] at a certain time point [300] and we inspect specifically the 25Hz frequency by clicking on the relative image in the main plot:
 
 <img width="631" alt="2D scalp maps params 5" src="https://github.com/user-attachments/assets/b4fa088a-7743-4663-a4a1-4bfffe05754b">
 <img width="631" alt="2D scalp maps plot 5" src="https://github.com/user-attachments/assets/f6d6730f-dcaa-4032-a41a-78d0c79bd1df">
@@ -530,7 +530,7 @@ Here, we request a series of scalp maps for the frequency series [25:5:50] at a 
 
 ***
 > ### Plot Decibel: note 
-> A DC shift, if necessary, it is calculated and applied depending on the definition of the times and frequencies plot parameters:
+> A DC shift, if necessary, is calculated and applied depending on the definition of the times and frequencies plot parameters:
 > - in case of time series, on a per time base after average across the frequency range
 > - in case of frequency series, on a per frequency base after average across the time range
 > - in case of no series, on a global base, after average across frequency and time range 
@@ -553,12 +553,12 @@ Select individual data from the corresponding subject-specific subfolder or aver
 ***
 > ### Available spline specifications
 >
-> For adult data, you can select one the following configuration files:
+> For adult data, you can select one of the following configuration files:
 > - _GSN-HydroCel-129.spl_: for 128-channels EGI MEGSTIM recording system
 > - _ANT-23Ch.spl_: for 23-channels ANT recording system
 > - _Biosemi_35Ch.spl_: for 35-channels Biosemi recording system
 >
-> For infant data, you can select one the following configuration files:
+> For infant data, you can select one of the following configuration files:
 > - _Infant-GSN-HydroCel-129.spl_: for 128-channels EGI MEGSTIM recording system
 > - _Infant-ANT-23Ch.spl_: for 23-channels ANT recording system
 > - _Infant-Biosemi-35Ch.spl_: for 35-channels Biosemi recording system
@@ -567,11 +567,11 @@ Select individual data from the corresponding subject-specific subfolder or aver
 >
 > ### Spline pairing
 >
-> The spline file is paired with the imported data through the channels labels (from the channels layout). Before applying a spline file, WTools checks whether it fits the data channels layout. If some issues or differences are detected, a report is produced (together with a detailed log). If no channels match, the pairing is not possible and the spline is rejected. In other cases the spline has to be adjusted to fit the channels layout and you are asked to validate/accept the result of the correction applied:
+> The spline file is paired with the imported data through the channel labels (from the channels layout). Before applying a spline file, WTools checks whether it fits the data channels layout. If some issues or differences are detected, a report is produced (together with a detailed log). If no channels match, the pairing is not possible, and the spline is rejected. In other cases, the spline has to be adjusted to fit the channel layout, and you are asked to validate/accept the result of the correction applied:
 >
 > ![image](https://github.com/user-attachments/assets/3a0f28a1-a698-4186-a75c-c8716e16f9f0)
 > 
-> By inspecting the report and the log file, you can realize if you have possibly selected a wrong spline file. If so, you can choose another one. In the example above, the selected spline matches only one data channel out of 125, so it is clearly an error.      
+> By inspecting the report and the log file, you can determine if you have possibly selected the wrong spline file. If so, you can choose another one. In the example above, the selected spline matches only one data channel out of 125, so it is an error.      
 ***
 # Statistics
 
@@ -583,11 +583,11 @@ Select individual data from the corresponding subject-specific subfolder or aver
 
 <img width="450" alt="Statistics params" src="https://github.com/user-attachments/assets/823df434-9abd-4d9b-a776-0ee159230f75">
 
-A text-tabulated file with the extracted values will be saved into the "Statistics" folder. Rows correspond to subjects, and columns correspond to conditions and channels (see headers).
+A text-tabulated file with the extracted values will be saved in the "Statistics" folder. Rows correspond to subjects, and columns correspond to conditions and channels (see headers).
 
 # Application control, configuration and monitoring
 
-**Aims**: Configure / monitor WTools 
+**Aims**: Configure/monitor WTools 
 
 On the main application panel:
 
@@ -595,11 +595,11 @@ On the main application panel:
     * ERROR: prints errors only
     * WARNING: additionally prints warnings
     * INFO: additionally prints processing steps (recommended as default)
-    * DEBUG: additionally prints information relevant to debug
+    * DEBUG: additionally prints information relevant to debugging
 
-* **Status** label on the main panel: show the curent status of WTools
+* **Status** label on the main panel: show the current status of WTools
     * IDLE: WTools is ready to accept any user input
-    * BUSY: WTools is performing some processing and you should  wait until it goes back to IDLE
+    * BUSY: WTools is performing some processing, and you should  wait until it goes back to IDLE
 
 * **Configure**: define the general configuration settings of the toolbox. Note: you need to restart the toolbox to enable the changes.
 
@@ -609,7 +609,7 @@ On the main application panel:
 
 ***
 > ### Note on the log level settings
-> With the log level control in the main panel you select the level of detail of what is printed in the MATLAB command console, during the current WTools session. Instead, with _**Project log**_ and  _**Project log level**_ in the application configuration panel (see picture above) you control whether the log is persisted in the **Logs** project sub-directory and its level of detail (independently from the console level). WTools creates a new log file every time a project is opened or created.
+> With the log level control in the main panel, you select the level of detail of what is printed in the MATLAB command console during the current WTools session. Instead, with _**Project log**_ and  _**Project log level**_ in the application configuration panel (see picture above), you control whether the log is persisted in the **Logs** project sub-directory and its level of detail (independently from the console level). WTools creates a new log file every time a project is opened or created.
 ***
 
 # Contact details
